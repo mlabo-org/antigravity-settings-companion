@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0e0e0e" />
+    <title>Antigravity Settings</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icons/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="app" class="native-shell">
+      <aside id="sidebar" class="native-sidebar" aria-label="Settings Navigation">
+        <div class="sidebar-top">
+          <div class="sidebar-search">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="7" />
+              <path d="M20 20l-3.5-3.5" />
+            </svg>
+            <input id="searchInput" type="search" autocomplete="off" spellcheck="false" />
+            <button id="clearSearchBtn" type="button" class="search-clear" hidden>×</button>
+          </div>
+        </div>
+
+        <nav id="sidebarNav" class="sidebar-scroll"></nav>
+
+        <div class="sidebar-bottom">
+          <div id="sidebarFooterNav" class="sidebar-footer-nav"></div>
+          <div class="companion-mini-bar">
+            <select id="langSelect" class="mini-select" aria-label="Language"></select>
+            <button type="button" id="themeCycleBtn" class="mini-btn" title="Theme"></button>
+            <button type="button" id="openRecipesBtn" class="mini-btn" data-view="recipes"></button>
+            <button type="button" id="openConfigBtn" class="mini-btn" data-view="config"></button>
+            <button type="button" id="openSyncBtn" class="mini-btn" data-view="updates">
+              <span class="sync-dot" id="syncDot"></span>
+              <span id="versionMini">v2.38.0</span>
+            </button>
+          </div>
+        </div>
+      </aside>
+
+      <div id="sidebarBackdrop" class="sidebar-backdrop"></div>
+
+      <main class="native-main" id="mainPane">
+        <button id="mobileMenuBtn" class="mobile-menu-fab" type="button" aria-label="Menu">☰</button>
+        <button id="topCloseBtn" class="native-close-btn" type="button" aria-label="Back to Settings" title="Settings">×</button>
+        <div id="viewHost" class="native-content"></div>
+      </main>
+    </div>
+
+    <div id="draftTray" class="draft-tray" hidden></div>
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

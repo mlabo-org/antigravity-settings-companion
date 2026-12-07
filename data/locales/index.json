@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "defaultLocale": "en",
+  "locales": [
+    { "code": "en", "nativeName": "English", "shortLabel": "EN", "file": "data/locales/en.json" },
+    { "code": "ja", "nativeName": "日本語", "shortLabel": "JA", "file": "data/locales/ja.json" },
+    { "code": "zh-CN", "nativeName": "简体中文", "shortLabel": "中文", "file": "data/locales/zh-CN.json" },
+    { "code": "ko", "nativeName": "한국어", "shortLabel": "한국어", "file": "data/locales/ko.json" },
+    { "code": "es", "nativeName": "Español", "shortLabel": "ES", "file": "data/locales/es.json" }
+  ]
+}

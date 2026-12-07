@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "product": "Google Antigravity",
+  "docsBaseUrl": "https://antigravity.google/docs/",
+  "sources": [
+    {
+      "id": "settings",
+      "title": "Settings",
+      "url": "https://antigravity.google/docs/settings.md",
+      "htmlUrl": "https://antigravity.google/docs/settings",
+      "role": "core"
+    },
+    {
+      "id": "agent-settings",
+      "title": "Agent settings",
+      "url": "https://antigravity.google/docs/agent-settings.md",
+      "htmlUrl": "https://antigravity.google/docs/agent-settings",
+      "role": "permissions"
+    },
+    {
+      "id": "permissions",
+      "title": "Agent permissions",
+      "url": "https://antigravity.google/docs/permissions.md",
+      "htmlUrl": "https://antigravity.google/docs/permissions",
+      "role": "permissions"
+    },
+    {
+      "id": "sandbox",
+      "title": "Terminal sandbox",
+      "url": "https://antigravity.google/docs/sandbox.md",
+      "htmlUrl": "https://antigravity.google/docs/sandbox",
+      "role": "permissions"
+    },
+    {
+      "id": "models",
+      "title": "Choose a model",
+      "url": "https://antigravity.google/docs/models.md",
+      "htmlUrl": "https://antigravity.google/docs/models",
+      "role": "models"
+    },
+    {
+      "id": "browser",
+      "title": "Browser use",
+      "url": "https://antigravity.google/docs/browser.md",
+      "htmlUrl": "https://antigravity.google/docs/browser",
+      "role": "browser"
+    },
+    {
+      "id": "remote-control",
+      "title": "Remote Control",
+      "url": "https://antigravity.google/docs/remote-control.md",
+      "htmlUrl": "https://antigravity.google/docs/remote-control",
+      "role": "application"
+    },
+    {
+      "id": "voice-mode",
+      "title": "Voice mode",
+      "url": "https://antigravity.google/docs/voice-mode.md",
+      "htmlUrl": "https://antigravity.google/docs/voice-mode",
+      "role": "voice"
+    },
+    {
+      "id": "projects",
+      "title": "Projects",
+      "url": "https://antigravity.google/docs/projects.md",
+      "htmlUrl": "https://antigravity.google/docs/projects",
+      "role": "projects"
+    },
+    {
+      "id": "ssh",
+      "title": "Connect over SSH",
+      "url": "https://antigravity.google/docs/ssh.md",
+      "htmlUrl": "https://antigravity.google/docs/ssh",
+      "role": "projects"
+    },
+    {
+      "id": "changelog",
+      "title": "Changelog",
+      "url": "https://antigravity.google/docs/changelog.md",
+      "htmlUrl": "https://antigravity.google/docs/changelog",
+      "role": "changelog"
+    }
+  ]
+}

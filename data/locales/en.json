@@ -1,0 +1,874 @@
+{
+  "locale": "en",
+  "ui": {
+    "appTitle": "Antigravity Settings Companion",
+    "appSubtitle": "Interactive multilingual mirror of Antigravity Desktop Settings",
+    "unofficialNotice": "Unofficial read-only companion synced with official Antigravity Markdown docs.",
+    "searchPlaceholder": "Search English labels (e.g. Sandbox, Actuation) or goals (e.g. privacy, phone)...",
+    "clearSearch": "Clear",
+    "navSettings": "Settings Mirror",
+    "navRecipes": "Setup Recipes",
+    "navUpdates": "Official Sync",
+    "modeBarTitle": "Match Your Antigravity Screen",
+    "riskFilterAll": "All Risk",
+    "riskSafe": "Safe",
+    "riskCaution": "Caution",
+    "riskHigh": "High Risk",
+    "labelDefault": "Default",
+    "labelOptions": "Options in App",
+    "labelGuidance": "Recommendation",
+    "labelOfficialDoc": "Official Doc",
+    "labelCopyPath": "Copy Path",
+    "labelCopied": "Copied!",
+    "labelEnglishLabel": "Exact UI Label",
+    "labelAdvancedTucked": "Inside Advanced Settings in Knowledge Work layout",
+    "labelAdvancedToggle": "Advanced Settings",
+    "labelShowAdvanced": "Show Advanced Settings",
+    "labelHideAdvanced": "Hide Advanced Settings",
+    "labelUntranslated": "NEW / Untranslated",
+    "labelOpenShortcut": "Open in Antigravity",
+    "labelSyncButton": "Sync Official Docs",
+    "labelSyncModalTitle": "Official Docs Sync & On-Demand Fetch",
+    "labelSyncNow": "Fetch Latest Official Docs Now",
+    "labelSyncing": "Fetching official docs...",
+    "labelSyncLocalReady": "Local Sync Server detected: direct fetch from antigravity.google/docs/*.md is enabled.",
+    "labelSyncStaticNote": "Static hosting mode: browsers block direct cross-origin fetch from antigravity.google (no CORS header). Reload updated repository data, configure an optional CORS proxy URL below, or run the bundled CLI locally.",
+    "labelProxyUrl": "Optional CORS Proxy Prefix (e.g. https://your-worker.example/?url=)",
+    "labelSaveProxy": "Save Proxy",
+    "labelTestProxy": "Fetch via Proxy",
+    "labelReloadBundle": "Reload Bundled Snapshot",
+    "labelLastSynced": "Last synced",
+    "labelDetectedVersion": "Detected App version",
+    "labelSourcesTracked": "Official docs tracked",
+    "labelChangelogFeed": "Recent Settings Changes in Official Changelog",
+    "labelCatalogMatched": "In Mirror",
+    "labelCatalogUnmatched": "Review / Unmatched",
+    "labelJumpToSetting": "Open in Mirror",
+    "labelNoResults": "No matching settings in the current view mode.",
+    "labelResetFilters": "Reset search & filters",
+    "labelShowAllModesHint": "Some items may be hidden by your selected Interface Layout, Account Type, or Remote Agents mode.",
+    "labelThemeSystem": "Auto",
+    "labelThemeLight": "Light",
+    "labelThemeDark": "Dark",
+    "labelLangSystem": "Auto",
+    "labelMobileMenu": "Menu",
+    "labelClose": "Close",
+    "labelItemsCount": "items",
+    "labelHiddenByMode": "hidden by mode",
+    "navConfig": "My Config",
+    "labelCurrentValue": "Your Current Value",
+    "labelConfigTitle": "Local Config Inspector & Safe Selective Apply",
+    "labelConfigSubtitle": "Inspect your real ~/.gemini/config/config.json read-only, compare against recipes, and safely preview or apply selected settings with automatic backup.",
+    "labelLoadLocalConfig": "Inspect Local ~/.gemini/config/config.json (Read-Only)",
+    "labelUploadConfigFile": "Open config.json File (In-Browser Only)",
+    "labelClearLoadedConfig": "Clear Loaded Snapshot",
+    "labelConfigLoaded": "Loaded config snapshot",
+    "labelConfigNotLoaded": "No config.json loaded yet. Load your local config to overlay current values onto the Settings Mirror.",
+    "labelSafeApplyTitle": "Selective Patch Builder (Allowlisted Safe Keys)",
+    "labelSafeApplyNote": "Unknown keys, plugins, sidecars, and permission grants are always preserved verbatim. Writes always create a timestamped .bak backup first.",
+    "labelWriteLockedNote": "Direct apply is locked (safe read-only server mode). Preview diffs & copy the CLI command below, or restart with --enable-write.",
+    "labelWriteEnabledNote": "Guarded write mode is enabled (--enable-write + CSRF token). Confirm diff before applying.",
+    "labelPreviewDiff": "Preview Diff",
+    "labelApplyNow": "Apply Selected with Backup",
+    "labelCopyCliCmd": "Copy CLI Command",
+    "labelDetectedKeysCount": "Detected userSettings keys",
+    "labelUnchanged": "No change",
+    "labelDiffPreview": "Change Preview (Before → After)",
+    "labelRestartHint": "Note: Restart Antigravity App if a modified setting does not hot-reload immediately.",
+    "labelLearnMore": "Learn more.",
+    "labelAdvancedRow": "Advanced",
+    "labelSearchShort": "Search settings",
+    "labelGeneralSubtitle": "Configure agent execution, queued message delivery, and permissions.",
+    "labelClickForGuide": "Click row for detailed explanation & official link"
+  },
+  "modes": {
+    "layout": {
+      "label": "Interface Layout",
+      "options": {
+        "software-engineering": "Software Engineering",
+        "knowledge-work": "Knowledge Work"
+      }
+    },
+    "account": {
+      "label": "Account",
+      "options": {
+        "personal": "Personal Account",
+        "enterprise": "Business / Enterprise"
+      }
+    },
+    "remoteAgents": {
+      "label": "Remote Agents",
+      "options": {
+        "disabled": "Local Only",
+        "enabled": "Remote Enabled"
+      }
+    }
+  },
+  "scopes": {
+    "global": "Settings",
+    "project": "Projects",
+    "standalone": "Not in Project",
+    "footer": "Account"
+  },
+  "tabs": {
+    "general": "General",
+    "account": "Account",
+    "appearance": "Appearance",
+    "models": "Models",
+    "browser": "Browser",
+    "application": "Application",
+    "shortcuts": "Shortcuts",
+    "feedback": "Give Feedback",
+    "project-folders": "Folders & Environment",
+    "project-permissions": "Agent & Permissions",
+    "project-customizations": "Customizations",
+    "standalone-settings": "Conversations",
+    "notifications": "Notifications",
+    "environment": "Environment"
+  },
+  "sections": {
+    "interface-layout-sec": "Interface Layout",
+    "global-permissions-sec": "Global Permissions",
+    "input-box-sec": "Input Box",
+    "voice-mode-sec": "Voice Mode",
+    "notifications-sec": "Notifications",
+    "developer-advanced-sec": "Developer & Advanced Settings",
+    "account-profile-sec": "Account & License",
+    "appearance-visual-sec": "Theme & Typography",
+    "appearance-chat-sec": "Conversation Display & Accessibility",
+    "models-apikey-sec": "API Keys",
+    "models-quota-sec": "Model Quota & Orchestrator",
+    "browser-builtin-sec": "Built-in Browser",
+    "browser-subagent-sec": "Browser Subagent",
+    "app-remote-sec": "Remote Control",
+    "app-runtime-sec": "Desktop Runtime & Updates",
+    "shortcuts-main-sec": "Keyboard Shortcuts",
+    "feedback-sec": "Feedback",
+    "project-folders-sec": "Folders & Remote Hosts",
+    "project-perms-sec": "Per-Project Overrides",
+    "project-custom-sec": "Active Customizations",
+    "standalone-sec": "Conversations Outside Projects"
+  },
+  "items": {
+    "general.interface_layout": {
+      "title": "Interface Layout",
+      "summary": "Switches between the simplified Knowledge Work view and the full Software Engineering developer UI.",
+      "detail": "Does not change the underlying AI agent, models, skills, or permissions—only hides or exposes developer tools like Git worktrees, inline diffs, terminals, and Advanced Settings. Updates immediately without restarting. Personal Google Accounts only.",
+      "guidance": "Use Knowledge Work for writing/research, or Software Engineering if you inspect diffs, Git branches, and terminals.",
+      "keywords": [
+        "simple",
+        "developer",
+        "ui",
+        "clean",
+        "hide code"
+      ]
+    },
+    "general.permission_preset": {
+      "title": "Permission Preset",
+      "summary": "Sets the global approval and sandbox level for agent commands, files, MCP tools, and web access.",
+      "detail": "Request Review asks for every command with sandbox off. Default runs commands in the isolated terminal sandbox and asks before running outside. Auto runs in sandbox and automatically evaluates safe reversible commands outside it. Turbo removes all prompts and sandbox restrictions.",
+      "guidance": "Start with Default, move to Auto for smooth daily coding, and avoid Turbo unless running in a disposable environment.",
+      "keywords": [
+        "security",
+        "approval",
+        "sandbox",
+        "auto",
+        "turbo",
+        "safe"
+      ]
+    },
+    "general.remote_permissions": {
+      "title": "Remote Agent Permissions",
+      "summary": "Separate global permission policy applied to cloud-hosted Remote Agents.",
+      "detail": "Because Remote Agents execute inside an isolated Google-managed remote environment, they use their own permission section under Permissions > Remote and default to Always Proceed.",
+      "guidance": "Keep Always Proceed for isolated cloud sandboxes, or switch to Request Review if connected to sensitive repositories.",
+      "keywords": [
+        "cloud",
+        "remote",
+        "sandbox"
+      ]
+    },
+    "general.permission_rules": {
+      "title": "Fine-Grained Permission Rules",
+      "summary": "Custom Deny, Ask, and Allow rules that always override the active Permission Preset.",
+      "detail": "Rules are strictly evaluated in Deny > Ask > Allow priority across read_file, write_file, read_url, execute_url, download_url, command, and mcp. In Knowledge Work layout, this editor is tucked under Advanced Settings.",
+      "guidance": "Add explicit Deny rules for destructive commands (e.g. rm -rf or production deploys) and Allow rules for frequent read-only commands.",
+      "keywords": [
+        "allowlist",
+        "denylist",
+        "rules",
+        "override",
+        "command",
+        "mcp"
+      ]
+    },
+    "general.legacy_terminal_execution": {
+      "title": "Terminal Command Auto Execution (Enterprise)",
+      "summary": "Controls whether shell commands require approval, run in sandbox, or always proceed.",
+      "detail": "Shown for Business and Gemini Enterprise accounts instead of Permission Presets. Require Review prompts on every command except Allow list; Proceed in Sandbox runs safely inside sandbox; Always Proceed runs without prompts except Deny list.",
+      "guidance": "Choose Proceed in Sandbox for the best balance of safety and speed.",
+      "keywords": [
+        "shell",
+        "terminal",
+        "enterprise",
+        "auto run"
+      ]
+    },
+    "general.legacy_non_workspace_access": {
+      "title": "Non-Workspace File Access (Enterprise)",
+      "summary": "Controls whether the agent can read or modify files outside active project folders.",
+      "detail": "By default the agent can only access project folders and ~/.gemini/antigravity/. Allowing unrestricted access exposes personal files outside your workspace.",
+      "guidance": "Keep Always Ask or Always Deny to prevent accidental edits outside your repository.",
+      "keywords": [
+        "files",
+        "outside folder",
+        "privacy",
+        "enterprise"
+      ]
+    },
+    "general.legacy_sandbox_mode": {
+      "title": "Terminal Sandbox Mode (Enterprise)",
+      "summary": "Enables OS-level isolation for agent shell commands.",
+      "detail": "Uses Seatbelt on macOS, Kernel Namespaces on Linux, and AppContainer on Windows to block access to sensitive paths like ~/.ssh or .env and restrict unapproved network access.",
+      "guidance": "Keep On unless a specific local tool cannot operate inside the OS sandbox.",
+      "keywords": [
+        "isolation",
+        "seatbelt",
+        "security",
+        "enterprise"
+      ]
+    },
+    "general.input_send_key": {
+      "title": "Send Message Key",
+      "summary": "Choose whether Enter or Cmd+Enter (Ctrl+Enter) sends your chat prompt.",
+      "detail": "Useful if you frequently press Enter for multi-line prompts or Japanese/Chinese IME confirmation and want to avoid accidental sends.",
+      "guidance": "Switch to Cmd+Enter / Ctrl+Enter if you write multi-line prompts or use IME conversion heavily.",
+      "keywords": [
+        "enter",
+        "newline",
+        "ime",
+        "mistake",
+        "send"
+      ]
+    },
+    "general.voice_speaker": {
+      "title": "Voice (Gemini Live)",
+      "summary": "Selects the speaking voice used by the agent during Voice Mode.",
+      "detail": "Click Change to preview voices powered by Gemini Live (use Left/Right arrows and Enter to pick). Also used by Antigravity CLI if no CLI voice is set.",
+      "guidance": "Pick whichever voice is easiest to listen to during hands-free sessions.",
+      "keywords": [
+        "audio",
+        "speak",
+        "talk",
+        "tts",
+        "live"
+      ]
+    },
+    "general.voice_microphone": {
+      "title": "Microphone Input",
+      "summary": "Selects which microphone device is used for Voice Mode and Voice Dictation.",
+      "detail": "Defaults to System default and dynamically follows OS default input changes. Both live Voice Mode and push-to-dictate use this microphone.",
+      "guidance": "Keep System default unless you want to lock onto a specific USB or headset microphone.",
+      "keywords": [
+        "mic",
+        "dictation",
+        "input",
+        "headset"
+      ]
+    },
+    "general.voice_volume": {
+      "title": "Voice Volume",
+      "summary": "Adjusts the playback loudness of the agent's spoken responses.",
+      "detail": "Independent slider (0%–100%) controlling only Antigravity's spoken voice output. Voice speed can be adjusted directly in the Voice Mode controls.",
+      "guidance": "Adjust to match your system media volume; default 100%.",
+      "keywords": [
+        "sound",
+        "loudness",
+        "speaker"
+      ]
+    },
+    "general.notifications": {
+      "title": "System Notifications",
+      "summary": "Sends desktop notifications when long-running agent tasks finish or wait for approval.",
+      "detail": "Helps you switch to other apps while agents work without constantly checking the Antigravity window. Also coordinates with mobile push notifications so active desktop views do not spam your phone.",
+      "guidance": "Keep On so you never miss permission prompts or completed background tasks.",
+      "keywords": [
+        "alerts",
+        "desktop",
+        "bell",
+        "background"
+      ]
+    },
+    "general.dev_terminal": {
+      "title": "Terminal (Developer Subsection)",
+      "summary": "Developer options governing integrated terminal and shell execution behavior.",
+      "detail": "Visible directly in Software Engineering layout; tucked inside Advanced Settings when using Knowledge Work layout.",
+      "guidance": "Leave defaults unless customizing shell environment behavior.",
+      "keywords": [
+        "shell",
+        "developer",
+        "advanced"
+      ]
+    },
+    "general.dev_workspaces": {
+      "title": "Workspaces (Developer Subsection)",
+      "summary": "Developer options for multi-folder workspaces and Git worktree handling.",
+      "detail": "Visible directly in Software Engineering layout; tucked inside Advanced Settings in Knowledge Work layout.",
+      "guidance": "Useful when running parallel branches via Git worktrees.",
+      "keywords": [
+        "git",
+        "worktree",
+        "folder",
+        "advanced"
+      ]
+    },
+    "general.dev_labs": {
+      "title": "Labs (Experimental Features)",
+      "summary": "Opt-in toggles for early experimental Antigravity features.",
+      "detail": "Hidden behind Advanced Settings in Knowledge Work layout. Features here may change or be removed between rapid releases.",
+      "guidance": "Keep Off on mission-critical work; enable selectively if testing new capabilities.",
+      "keywords": [
+        "beta",
+        "preview",
+        "experimental"
+      ]
+    },
+    "account.sign_in_license": {
+      "title": "Account & License Picker",
+      "summary": "Manages your signed-in Google Account, plan tier, organization name, or GCP Pay-As-You-Go project.",
+      "detail": "Workspace and Gemini Enterprise SaaS licenses display your owning organization's name instead of raw project IDs. Pay-As-You-Go setup suggests discoverable Google Cloud projects in a searchable dropdown.",
+      "guidance": "Verify the active license here if model quotas or enterprise policies do not match expectations.",
+      "keywords": [
+        "login",
+        "billing",
+        "gcp",
+        "workspace",
+        "plan"
+      ]
+    },
+    "account.hide_name_email": {
+      "title": "Hide Name and Email",
+      "summary": "Masks your display name, email address, and profile photo across the entire app.",
+      "detail": "Added in v2.38.0 specifically for screen-sharing, live streaming, and recording demos without leaking personal account identity.",
+      "guidance": "Turn On whenever taking screenshots, streaming, or sharing your screen in meetings.",
+      "keywords": [
+        "privacy",
+        "stream",
+        "screenshot",
+        "mask",
+        "demo"
+      ]
+    },
+    "account.telemetry": {
+      "title": "Enable Telemetry (Data Collection)",
+      "summary": "Controls whether interaction logs are shared with Google to evaluate and improve models.",
+      "detail": "Located under Settings > Account. Turning this Off stops sharing interaction logs for model evaluation and improvement on supported plans.",
+      "guidance": "Turn Off if you handle confidential code, client data, or private notes.",
+      "keywords": [
+        "privacy",
+        "training",
+        "logs",
+        "opt-out",
+        "data"
+      ]
+    },
+    "account.admin_policies": {
+      "title": "Organization Admin Policies",
+      "summary": "Shows IT-managed lockouts and security ceilings enforced via admin_settings.json.",
+      "detail": "Enterprise administrators can lock sign-in and project settings, cap permission presets, disable Remote Control, and restrict plugins or Marketplace access.",
+      "guidance": "Read-only for end users; contact your Workspace admin if a setting is locked.",
+      "keywords": [
+        "enterprise",
+        "locked",
+        "it",
+        "policy",
+        "admin"
+      ]
+    },
+    "appearance.theme": {
+      "title": "Theme",
+      "summary": "Changes the color palette of the Antigravity UI and code blocks.",
+      "detail": "Defaults to Onyx. Includes Nord Dark (v2.33.0+), Everforest Light/Dark for softer warm contrast, and standard light/dark themes. Code previews inside theme cards are collapsible in Software Engineering layout.",
+      "guidance": "Try Everforest or Nord Dark if standard high-contrast dark themes tire your eyes.",
+      "keywords": [
+        "dark mode",
+        "light mode",
+        "color",
+        "onyx",
+        "nord",
+        "everforest"
+      ]
+    },
+    "appearance.font": {
+      "title": "Interface Font",
+      "summary": "Switches UI typography between Google Sans, System UI, and Inter.",
+      "detail": "Defaults to Google Sans. Choosing System UI aligns Antigravity with your OS native fonts (helpful for crisp CJK rendering on macOS/Windows).",
+      "guidance": "Switch to System UI if you prefer native OS Japanese/Chinese/Korean typography.",
+      "keywords": [
+        "typography",
+        "text",
+        "japanese",
+        "cjk"
+      ]
+    },
+    "appearance.font_size": {
+      "title": "Interface Font Size",
+      "summary": "Sets UI text scale to 12px, 14px, or 16px.",
+      "detail": "Adjusts readability across sidebars, settings, and conversations without zooming the whole OS display.",
+      "guidance": "14px is balanced; pick 16px for larger monitors or easier reading.",
+      "keywords": [
+        "zoom",
+        "text size",
+        "small",
+        "large"
+      ]
+    },
+    "appearance.conversation_width": {
+      "title": "Conversation Width",
+      "summary": "Expands the chat canvas to Fill the entire center pane instead of a narrow column.",
+      "detail": "Setting this to Fill gives wide code diffs, Markdown tables, and long logs much more horizontal breathing room.",
+      "guidance": "Turn on Fill if you work on wide screens or inspect lots of code diffs and tables.",
+      "keywords": [
+        "wide",
+        "full width",
+        "layout",
+        "tables"
+      ]
+    },
+    "appearance.conversation_steps": {
+      "title": "Conversation Steps",
+      "summary": "Shows or hides expandable tool-execution step groups inside the conversation thread.",
+      "detail": "Only available in Software Engineering layout (hidden in Knowledge Work layout, where steps fold into a single live status line).",
+      "guidance": "Keep On when debugging agent tool calls; turn Off for cleaner chat reading.",
+      "keywords": [
+        "worked for",
+        "tool calls",
+        "verbose",
+        "clean"
+      ]
+    },
+    "appearance.context_quota_indicator": {
+      "title": "Message Box Context & Quota Indicator",
+      "summary": "Displays live context-window and quota usage right inside the message composer.",
+      "detail": "Added in v2.38.0 for personal plans (off by default). Also accessible via Advanced Settings.",
+      "guidance": "Turn On—it makes it immediately obvious when a thread is getting long or quota is running low.",
+      "keywords": [
+        "context window",
+        "tokens",
+        "quota",
+        "composer",
+        "usage"
+      ]
+    },
+    "appearance.screen_reader": {
+      "title": "Screen Reader Mode",
+      "summary": "Improves ARIA announcements and keyboard navigation for screen readers.",
+      "detail": "Located under Appearance > Accessibility. Ensures settings toggles and live agent updates announce cleanly.",
+      "guidance": "Enable if using VoiceOver, NVDA, or JAWS.",
+      "keywords": [
+        "a11y",
+        "voiceover",
+        "accessibility"
+      ]
+    },
+    "models.gemini_api_key": {
+      "title": "Personal Gemini API Key (BYOK)",
+      "summary": "Lets personal accounts bill local Gemini model calls directly to their own Google AI Studio key.",
+      "detail": "Added in v2.38.0 for personal Google Accounts only (not Workspace/Enterprise/Pay-As-You-Go). Paste key, press Enter, and click Relaunch. While active, your API key takes precedence over your Antigravity plan quota; to revert, delete the key and relaunch.",
+      "guidance": "Only configure this if you intentionally want direct Gemini API billing instead of your Antigravity plan quota.",
+      "keywords": [
+        "byok",
+        "api key",
+        "ai studio",
+        "billing",
+        "quota"
+      ]
+    },
+    "models.quota": {
+      "title": "Model Quota",
+      "summary": "Displays your remaining 5-hour and weekly usage quotas across model families.",
+      "detail": "Read-only dashboard inside Settings > Models showing how much plan allowance remains.",
+      "guidance": "Check here before starting large multi-agent or /swarm runs.",
+      "keywords": [
+        "limit",
+        "usage",
+        "weekly",
+        "rate limit"
+      ]
+    },
+    "models.credit_overages": {
+      "title": "AI Credit Overages",
+      "summary": "Allows continuing past included plan limits using extra AI credits.",
+      "detail": "Prevents hard stops during heavy work at the cost of consuming additional AI credits.",
+      "guidance": "Keep Off if you want strict budget caps; turn On only if uninterrupted work matters more than credit spend.",
+      "keywords": [
+        "credits",
+        "billing",
+        "extra",
+        "limit"
+      ]
+    },
+    "models.orchestrator_settings": {
+      "title": "Orchestrator & Executor Models",
+      "summary": "Configures default planner (Orchestrator) and worker (Executor) models plus thinking effort.",
+      "detail": "Available on Google AI Pro and Ultra. Since v2.35.0, defaults start at High thinking effort when available instead of maximum effort to balance quality and speed.",
+      "guidance": "Keep High thinking effort for everyday coding; raise effort only for deep architecture or tough bugs.",
+      "keywords": [
+        "planner",
+        "executor",
+        "thinking",
+        "effort",
+        "pro",
+        "ultra"
+      ]
+    },
+    "browser.open_links_in": {
+      "title": "Open Links In",
+      "summary": "Chooses whether clicking links in chat opens Antigravity's Built-in Browser or your external OS browser.",
+      "detail": "Built-in Browser opens in the side panel right next to your conversation. You can still right-click any link to open it in the other browser.",
+      "guidance": "Keep Built-in Browser for seamless side-by-side previews, or External Browser if you rely on your main browser's passwords and extensions.",
+      "keywords": [
+        "links",
+        "safari",
+        "chrome",
+        "brave",
+        "side panel"
+      ]
+    },
+    "browser.download_location": {
+      "title": "Download Location",
+      "summary": "Sets the folder where files downloaded in the Built-in Browser are saved.",
+      "detail": "Defaults to ~/Downloads. Click Change… to choose a custom directory or Reset to restore default.",
+      "guidance": "Keep ~/Downloads unless you want agent downloads separated into a dedicated folder.",
+      "keywords": [
+        "downloads",
+        "folder",
+        "save"
+      ]
+    },
+    "browser.browsing_history": {
+      "title": "Browsing History",
+      "summary": "Clears visited URLs and address-bar autocomplete history for the Built-in Browser.",
+      "detail": "Does not touch your external Chrome/Safari/Brave history—only Antigravity's isolated built-in browser.",
+      "guidance": "Click Clear whenever cleaning up sensitive test URLs or before demos.",
+      "keywords": [
+        "history",
+        "clear",
+        "privacy",
+        "urls"
+      ]
+    },
+    "browser.cookies_site_data": {
+      "title": "Cookies & Built-in Browser Data",
+      "summary": "Inspect cookies per site, delete a single site's session, or wipe all built-in browser storage.",
+      "detail": "Added in v2.38.0. The built-in browser keeps an isolated persistent login profile per Antigravity account; use this to sign out of test sites cleanly.",
+      "guidance": "Review periodically and remove cookies for sensitive production consoles after finishing a task.",
+      "keywords": [
+        "cookies",
+        "logout",
+        "session",
+        "cache",
+        "privacy"
+      ]
+    },
+    "browser.actuation_rules": {
+      "title": "Browser Actuation Rules",
+      "summary": "Controls which websites the browser subagent is allowed to visit or download files from.",
+      "detail": "Click Edit to configure Allow, Ask, and Deny rules separately for Execute URLs and Download files. Protects against untrusted navigation or unwanted downloads.",
+      "guidance": "Allow localhost and trusted docs domains; keep Ask or Deny for financial, admin, or unknown origins.",
+      "keywords": [
+        "allowlist",
+        "denylist",
+        "domains",
+        "browser agent",
+        "security"
+      ]
+    },
+    "browser.js_execution_policy": {
+      "title": "Browser JavaScript Execution Policy",
+      "summary": "Controls whether Chrome DevTools MCP browser agents can run custom in-page JavaScript.",
+      "detail": "Only visible when using Chrome DevTools MCP (hidden for the personal built-in browser agent, which does not run arbitrary page JS). Options: Request Review, Always Proceed, Disabled.",
+      "guidance": "Keep Request Review or Disabled unless actively automating local dev pages.",
+      "keywords": [
+        "javascript",
+        "evaluate_script",
+        "chrome",
+        "devtools",
+        "security"
+      ]
+    },
+    "application.enable_remote_control": {
+      "title": "Enable Remote Control",
+      "summary": "Lets you monitor and drive this desktop Antigravity instance from any phone or web browser.",
+      "detail": "Connects your desktop host to https://antigravity.google.com using your same Google Account—no VPN or port forwarding needed. Your Mac/PC must remain awake and online.",
+      "guidance": "Turn On if you want to approve tasks or chat with your local machine from your iPhone/Android.",
+      "keywords": [
+        "mobile",
+        "iphone",
+        "android",
+        "phone",
+        "remote",
+        "pwa"
+      ]
+    },
+    "application.device_name": {
+      "title": "Device Name",
+      "summary": "Custom display name identifying this machine in the Remote Control instance switcher.",
+      "detail": "Stored as remoteControlHostname (separate from cliRemoteControlHostname for the CLI daemon). Helps distinguish multiple Macs/PCs.",
+      "guidance": "Set a clear name like macbook-home or studio-main if you use more than one computer.",
+      "keywords": [
+        "hostname",
+        "machine",
+        "remote",
+        "switcher"
+      ]
+    },
+    "application.keep_awake": {
+      "title": "Keep Computer Awake",
+      "summary": "Prevents your Mac/PC from sleeping while background agents or Remote Control sessions are active.",
+      "detail": "If your computer goes to sleep, Remote Control disconnects and running local tasks pause.",
+      "guidance": "Turn On when using Remote Control from mobile or running long unattended tasks on AC power.",
+      "keywords": [
+        "sleep",
+        "battery",
+        "remote",
+        "overnight",
+        "background"
+      ]
+    },
+    "application.run_in_background": {
+      "title": "Run in Background",
+      "summary": "Keeps the Antigravity agent host running even after you close the desktop window.",
+      "detail": "Allows scheduled automations and Remote Control access to remain reachable without leaving a window open on screen.",
+      "guidance": "Keep On if you use Automations or Remote Control; turn Off to save RAM when not using Antigravity.",
+      "keywords": [
+        "tray",
+        "background",
+        "daemon",
+        "memory"
+      ]
+    },
+    "application.auto_updates": {
+      "title": "Auto-Check for Updates",
+      "summary": "Automatically checks for new Antigravity releases.",
+      "detail": "Antigravity ships frequent feature and security updates (often weekly).",
+      "guidance": "Keep On so you receive sandbox, permission, and model fixes promptly.",
+      "keywords": [
+        "update",
+        "version",
+        "upgrade"
+      ]
+    },
+    "shortcuts.search_and_nav": {
+      "title": "Navigation & Layout Shortcuts",
+      "summary": "Customize keyboard shortcuts for Settings, terminals, prompts, pinning, and automations.",
+      "detail": "Press Cmd+F / Ctrl+F inside Settings to jump straight to shortcut search. In v2.35.0, the default Cmd+U binding for Automations was removed so you can rebind it freely.",
+      "guidance": "Memorize Cmd+, (Settings) and Cmd+J (Side Panel Terminal) first; customize anything that clashes with your OS.",
+      "keywords": [
+        "hotkeys",
+        "keybindings",
+        "cmd",
+        "ctrl",
+        "automations"
+      ]
+    },
+    "shortcuts.submit_prompt": {
+      "title": "Submit Prompt Shortcut",
+      "summary": "Optional dedicated shortcut to submit drafted or voice-dictated prompts without pressing Enter.",
+      "detail": "Helpful when Enter is reserved for newlines or when finishing voice dictation hands-on.",
+      "guidance": "Bind a comfortable combo if you use dictation or multi-line editing heavily.",
+      "keywords": [
+        "dictation",
+        "send",
+        "hotkey"
+      ]
+    },
+    "shortcuts.voice_mute": {
+      "title": "Voice Mode Mute Shortcuts",
+      "summary": "Quick keys to mute/unmute your microphone (Option+M) or the agent's voice (Shift+Option+M).",
+      "detail": "Listed under Settings > Shortcuts > Conversation as Mute Voice Mic and Mute Voice Speaker.",
+      "guidance": "Keep defaults unless Option+M conflicts with special-character input on your keyboard.",
+      "keywords": [
+        "mute",
+        "voice",
+        "mic",
+        "speaker"
+      ]
+    },
+    "feedback.send_report": {
+      "title": "Send Feedback",
+      "summary": "Opens the built-in form to send bug reports or feature requests (like native i18n!) to Google.",
+      "detail": "Located at the bottom of Settings under Miscellaneous.",
+      "guidance": "Use this to request official multilingual UI support or report setting bugs.",
+      "keywords": [
+        "bug",
+        "report",
+        "feature request",
+        "i18n"
+      ]
+    },
+    "project.folders_worktree": {
+      "title": "Project Folders (Local vs Worktree)",
+      "summary": "Configures which folders belong to a project and whether chats edit locally or in isolated Git worktrees.",
+      "detail": "Local edits files directly in your existing folder. Worktree creates an isolated Git branch/worktree so multiple agents can work in parallel without stepping on each other. Knowledge Work layout runs directly in Local mode without prompting.",
+      "guidance": "Use Local for single-track work and Worktree when running parallel coding agents on the same repo.",
+      "keywords": [
+        "git",
+        "branch",
+        "parallel",
+        "folder"
+      ]
+    },
+    "project.environment_setup": {
+      "title": "Environment Setup Routine (env-setup.sh)",
+      "summary": "Defines the post-clone setup script run automatically in cloud/remote project environments.",
+      "detail": "Labeled Environment in Project Settings (v2.33.0+). Installs dependencies or configures toolchains when spinning up a remote agent container.",
+      "guidance": "Keep setup scripts idempotent and fast; never hardcode plaintext secrets inside env-setup.sh.",
+      "keywords": [
+        "setup",
+        "remote",
+        "cloud",
+        "bootstrap",
+        "script"
+      ]
+    },
+    "project.ssh_host": {
+      "title": "SSH Host Connection",
+      "summary": "Opens a remote 64-bit Linux machine directly in an Antigravity window over OpenSSH.",
+      "detail": "Reads concrete Host aliases from ~/.ssh/config and automatically installs the remote server. Closing the window leaves remote agents running on the host.",
+      "guidance": "Ideal for beefy remote Linux workstations; ensure ~/.ssh/config has chmod 600 permissions.",
+      "keywords": [
+        "linux",
+        "remote",
+        "openssh",
+        "server"
+      ]
+    },
+    "project.permission_preset": {
+      "title": "Project Permission Preset",
+      "summary": "Overrides your global Permission Preset for one specific repository.",
+      "detail": "Defaults to Inherit Global. You can also toggle it from the message box permissions picker; choose Use Global Settings to clear the override.",
+      "guidance": "Use stricter presets (Request Review / Default) on production repos and looser presets (Auto) on personal sandboxes.",
+      "keywords": [
+        "override",
+        "per-project",
+        "inherit",
+        "security"
+      ]
+    },
+    "project.legacy_overrides": {
+      "title": "Project Legacy Agent Policies (Enterprise)",
+      "summary": "Per-project overrides for terminal execution, outside-folder file access, and sandbox mode.",
+      "detail": "Shown for Business and Enterprise accounts using previous permission settings. Cannot exceed ceilings locked by organization admin policies.",
+      "guidance": "Restrict sensitive repositories even if your global policy is permissive.",
+      "keywords": [
+        "enterprise",
+        "override",
+        "sandbox",
+        "file access"
+      ]
+    },
+    "project.permission_grants": {
+      "title": "Project Permission Grants",
+      "summary": "Allow, Ask, and Deny rules scoped strictly to this single project.",
+      "detail": "Prevents repository-specific build/test commands from being whitelisted globally across every other project on your machine. Tucked under Advanced Settings in Knowledge Work layout.",
+      "guidance": "Put project-specific build/test commands here instead of Global Permissions.",
+      "keywords": [
+        "grants",
+        "allowlist",
+        "scoped",
+        "rules"
+      ]
+    },
+    "project.customizations_view": {
+      "title": "Project Customizations Overview",
+      "summary": "Inspects which global and project-level skills, rules, MCP servers, and plugins are active here.",
+      "detail": "Note: Installing, enabling, or editing customizations is done from the Customizations item in the main left sidebar—not inside Settings.",
+      "guidance": "Check here when verifying why a specific skill or rule triggered inside a project.",
+      "keywords": [
+        "skills",
+        "rules",
+        "mcp",
+        "plugins"
+      ]
+    },
+    "standalone.scratch_behavior": {
+      "title": "Standalone Conversations Behavior",
+      "summary": "Chats started outside any project run in a local scratch folder with independent settings.",
+      "detail": "Standalone conversations have no configurable repository folder and can override terminal execution, file access, and permission rules independently of your projects.",
+      "guidance": "Great for quick prototypes, one-off questions, or research without touching a real repo.",
+      "keywords": [
+        "scratch",
+        "no project",
+        "quick chat",
+        "override"
+      ]
+    },
+    "general.queued_messages": {
+      "title": "Queued messages",
+      "summary": "Configure when follow-up messages are sent while an agent is busy.",
+      "detail": "Choose Queue to wait until the current turn finishes, or Send Immediately (MESSAGE_DELIVERY_STRATEGY_NEXT_INVOCATION) to steer the active turn right away.",
+      "guidance": "Send Immediately is great for quick mid-turn corrections; Queue keeps multi-step instructions orderly.",
+      "keywords": [
+        "queue",
+        "follow-up",
+        "send immediately",
+        "interrupt"
+      ]
+    }
+  },
+  "recipes": {
+    "safe-starter": {
+      "title": "Safe First-Time Setup",
+      "summary": "Recommended baseline when opening Antigravity for the first time without risking accidental file or shell changes.",
+      "steps": [
+        "Pick Knowledge Work for clean writing/research, or Software Engineering if you code.",
+        "Keep Default so shell commands stay inside the OS terminal sandbox and ask before escaping.",
+        "Review Enable Telemetry and turn it Off if working with private notes or code.",
+        "Leave Browser Actuation Rules on Ask so browser agents never visit sensitive sites uninvited."
+      ]
+    },
+    "balanced-daily": {
+      "title": "Smooth Daily Driver",
+      "summary": "Reduces repetitive approval clicks while keeping OS sandbox protection intact.",
+      "steps": [
+        "Switch Permission Preset to Auto so safe, reversible commands outside the sandbox proceed smoothly.",
+        "Set Input Box send key to Cmd+Enter / Ctrl+Enter if you write multi-line prompts or use IME.",
+        "Enable Message Box Context & Quota Indicator (v2.38.0+) to watch context size and quota live.",
+        "Keep Open Links In on Built-in Browser for side-by-side previewing."
+      ]
+    },
+    "privacy-streaming": {
+      "title": "Privacy & Screen-Share Shield",
+      "summary": "Lock down personal identity, logs, and browser sessions before streaming, recording, or handling confidential work.",
+      "steps": [
+        "Turn On Hide name and email (v2.38.0+) to mask your identity across the whole UI.",
+        "Turn Off Enable Telemetry to disable interaction log sharing.",
+        "Keep Permission Preset at Request Review or Default.",
+        "Audit Cookies & Built-in Browser Data and clear any logged-in production sessions."
+      ]
+    },
+    "mobile-remote": {
+      "title": "Phone & Remote Control Ready",
+      "summary": "Control your desktop Antigravity from iPhone/Android via antigravity.google.com without disconnects.",
+      "steps": [
+        "Turn On Enable Remote Control under Settings > Application.",
+        "Give your Mac/PC a memorable Device Name for the remote instance switcher.",
+        "Turn On Keep Computer Awake so your host machine stays reachable while you step away.",
+        "Keep Run in Background On so closing the desktop window does not drop remote access.",
+        "Keep System Notifications On for task completion and approval alerts."
+      ]
+    },
+    "power-autonomous": {
+      "title": "Autonomous Coding Power User",
+      "summary": "High-speed parallel development with explicit safety guardrails instead of reckless Turbo mode.",
+      "steps": [
+        "Use Software Engineering layout to expose inline diffs, worktrees, terminals, and full rules.",
+        "Use Auto preset rather than Turbo so destructive commands still pause for review.",
+        "Add explicit Deny rules for irreversible operations (production deploys, force pushes, rm -rf).",
+        "Confirm Orchestrator Settings use High thinking effort (Pro/Ultra) for solid planning.",
+        "Use Git Worktree mode in projects when running multiple agents on the same repository."
+      ]
+    }
+  }
+}

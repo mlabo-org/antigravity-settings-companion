@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "surfaceId": "antigravity-app",
+  "recipes": [
+    {
+      "id": "safe-starter",
+      "badgeRisk": "safe",
+      "steps": [
+        { "itemId": "general.interface_layout", "recommendedEnglish": "Knowledge Work or Software Engineering" },
+        { "itemId": "general.permission_preset", "recommendedEnglish": "Default" },
+        { "itemId": "account.telemetry", "recommendedEnglish": "Review & set preference" },
+        { "itemId": "browser.actuation_rules", "recommendedEnglish": "Keep Ask default" }
+      ]
+    },
+    {
+      "id": "balanced-daily",
+      "badgeRisk": "caution",
+      "steps": [
+        { "itemId": "general.permission_preset", "recommendedEnglish": "Auto" },
+        { "itemId": "general.input_send_key", "recommendedEnglish": "Enter (or Cmd+Enter for long prompts)" },
+        { "itemId": "appearance.context_quota_indicator", "recommendedEnglish": "On" },
+        { "itemId": "browser.open_links_in", "recommendedEnglish": "Built-in Browser" }
+      ]
+    },
+    {
+      "id": "privacy-streaming",
+      "badgeRisk": "safe",
+      "steps": [
+        { "itemId": "account.hide_name_email", "recommendedEnglish": "On" },
+        { "itemId": "account.telemetry", "recommendedEnglish": "Off" },
+        { "itemId": "general.permission_preset", "recommendedEnglish": "Request Review or Default" },
+        { "itemId": "browser.cookies_site_data", "recommendedEnglish": "Audit & clear sensitive sites" }
+      ]
+    },
+    {
+      "id": "mobile-remote",
+      "badgeRisk": "caution",
+      "steps": [
+        { "itemId": "application.enable_remote_control", "recommendedEnglish": "On" },
+        { "itemId": "application.device_name", "recommendedEnglish": "Set recognizable machine name" },
+        { "itemId": "application.keep_awake", "recommendedEnglish": "On" },
+        { "itemId": "application.run_in_background", "recommendedEnglish": "On" },
+        { "itemId": "general.notifications", "recommendedEnglish": "On" }
+      ]
+    },
+    {
+      "id": "power-autonomous",
+      "badgeRisk": "high",
+      "steps": [
+        { "itemId": "general.interface_layout", "recommendedEnglish": "Software Engineering" },
+        { "itemId": "general.permission_preset", "recommendedEnglish": "Auto (avoid Turbo unless isolated)" },
+        { "itemId": "general.permission_rules", "recommendedEnglish": "Add explicit Deny rules for destructive ops" },
+        { "itemId": "models.orchestrator_settings", "recommendedEnglish": "High thinking effort" },
+        { "itemId": "project.folders_worktree", "recommendedEnglish": "Worktree for parallel branches" }
+      ]
+    }
+  ]
+}

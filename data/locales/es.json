@@ -1,0 +1,819 @@
+{
+  "locale": "es",
+  "ui": {
+    "appTitle": "Guía de Ajustes de Antigravity",
+    "appSubtitle": "Espejo interactivo multilingüe de «Settings» en Antigravity Desktop",
+    "unofficialNotice": "Compañero no oficial de solo lectura sincronizado con la documentación Markdown oficial.",
+    "searchPlaceholder": "Busca etiquetas en inglés (ej. Sandbox, Actuation) o metas (ej. privacidad, móvil)…",
+    "clearSearch": "Limpiar",
+    "navSettings": "Espejo de Ajustes",
+    "navRecipes": "Recetas Rápidas",
+    "navUpdates": "Sincronización Oficial",
+    "modeBarTitle": "Iguala tu pantalla actual de Antigravity",
+    "riskFilterAll": "Todo riesgo",
+    "riskSafe": "Seguro",
+    "riskCaution": "Precaución",
+    "riskHigh": "Alto riesgo",
+    "labelDefault": "Por defecto",
+    "labelOptions": "Opciones en la app",
+    "labelGuidance": "Recomendación",
+    "labelOfficialDoc": "Doc oficial",
+    "labelCopyPath": "Copiar ruta",
+    "labelCopied": "¡Copiado!",
+    "labelEnglishLabel": "Etiqueta exacta en inglés",
+    "labelAdvancedTucked": "Oculto dentro de Advanced Settings en el diseño Knowledge Work",
+    "labelAdvancedToggle": "Advanced Settings",
+    "labelShowAdvanced": "Mostrar Advanced Settings",
+    "labelHideAdvanced": "Ocultar Advanced Settings",
+    "labelUntranslated": "NUEVO / Sin traducir",
+    "labelOpenShortcut": "Abrir en Antigravity",
+    "labelSyncButton": "Sincronizar docs oficiales",
+    "labelSyncModalTitle": "Seguimiento y descarga bajo demanda de docs oficiales",
+    "labelSyncNow": "Obtener últimos docs oficiales ahora",
+    "labelSyncing": "Obteniendo docs oficiales…",
+    "labelSyncLocalReady": "Servidor local de sincronización activo: descarga directa desde antigravity.google/docs/*.md habilitada.",
+    "labelSyncStaticNote": "Modo estático: antigravity.google no envía cabeceras CORS para fetch directo desde el navegador. Recarga la instantánea del repositorio, configura un proxy CORS opcional abajo o ejecuta el CLI local (--serve).",
+    "labelProxyUrl": "Prefijo de proxy CORS opcional (ej. https://your-worker.example/?url=)",
+    "labelSaveProxy": "Guardar proxy",
+    "labelTestProxy": "Obtener vía proxy",
+    "labelReloadBundle": "Recargar instantánea local",
+    "labelLastSynced": "Última sincronización",
+    "labelDetectedVersion": "Versión detectada de la App",
+    "labelSourcesTracked": "Docs oficiales vigilados",
+    "labelChangelogFeed": "Cambios recientes de Settings en el Changelog oficial",
+    "labelCatalogMatched": "En el espejo",
+    "labelCatalogUnmatched": "Pendiente / Revisar",
+    "labelJumpToSetting": "Ver en el espejo",
+    "labelNoResults": "No hay ajustes que coincidan con el modo o búsqueda actual.",
+    "labelResetFilters": "Restablecer búsqueda y filtros",
+    "labelShowAllModesHint": "Algunos ajustes pueden estar ocultos según tu Interface Layout, tipo de cuenta o modo Remote Agents.",
+    "labelThemeSystem": "Auto",
+    "labelThemeLight": "Claro",
+    "labelThemeDark": "Oscuro",
+    "labelLangSystem": "Auto",
+    "labelMobileMenu": "Menú",
+    "labelClose": "Cerrar",
+    "labelItemsCount": "ajustes",
+    "labelHiddenByMode": "ocultos por el modo actual",
+    "navConfig": "Mi Configuración",
+    "labelCurrentValue": "Tu valor actual",
+    "labelConfigTitle": "Inspector local y aplicación selectiva segura",
+    "labelConfigSubtitle": "Inspecciona ~/.gemini/config/config.json en solo lectura, muestra tus valores actuales en el espejo y aplica ajustes seguros con copia de seguridad automática.",
+    "labelLoadLocalConfig": "Leer ~/.gemini/config/config.json local (Solo lectura)",
+    "labelUploadConfigFile": "Abrir archivo config.json (Solo en navegador)",
+    "labelClearLoadedConfig": "Limpiar instantánea",
+    "labelConfigLoaded": "Instantánea cargada",
+    "labelConfigNotLoaded": "Aún no has cargado config.json. Cárgalo para superponer tus valores actuales en el Espejo de Ajustes.",
+    "labelSafeApplyTitle": "Constructor de parches selectivos (Claves seguras verificadas)",
+    "labelSafeApplyNote": "Las claves desconocidas, plugins, sidecars y reglas de permisos se conservan intactas. Siempre se crea una copia .bak con marca de tiempo antes de escribir.",
+    "labelWriteLockedNote": "Modo solo lectura seguro activo. Previsualiza cambios y copia el comando CLI abajo, o reinicia con --enable-write.",
+    "labelWriteEnabledNote": "Modo de escritura protegido activo (--enable-write + token CSRF). Confirma el diff antes de aplicar.",
+    "labelPreviewDiff": "Previsualizar diff",
+    "labelApplyNow": "Aplicar con respaldo",
+    "labelCopyCliCmd": "Copiar comando CLI",
+    "labelDetectedKeysCount": "Claves userSettings detectadas",
+    "labelUnchanged": "Sin cambios",
+    "labelDiffPreview": "Vista previa de cambios (Antes → Después)",
+    "labelRestartHint": "Nota: Reinicia Antigravity App si un ajuste modificado no se recarga al instante.",
+    "labelLearnMore": "Más información.",
+    "labelAdvancedRow": "Avanzado",
+    "labelSearchShort": "Buscar ajustes",
+    "labelGeneralSubtitle": "Configura la ejecución del agente, la entrega de mensajes en cola y los permisos.",
+    "labelClickForGuide": "Haz clic en una fila para ver la guía detallada y el enlace oficial"
+  },
+  "modes": {
+    "layout": {
+      "label": "Diseño de interfaz",
+      "options": {
+        "software-engineering": "Software Engineering",
+        "knowledge-work": "Knowledge Work"
+      }
+    },
+    "account": {
+      "label": "Tipo de cuenta",
+      "options": {
+        "personal": "Cuenta personal de Google",
+        "enterprise": "Business / Enterprise"
+      }
+    },
+    "remoteAgents": {
+      "label": "Remote Agents",
+      "options": {
+        "disabled": "Solo local",
+        "enabled": "Remoto habilitado"
+      }
+    }
+  },
+  "scopes": {
+    "global": "Ajustes",
+    "project": "Proyectos",
+    "standalone": "Fuera de proyecto",
+    "footer": "Cuenta"
+  },
+  "tabs": {
+    "general": "General",
+    "account": "Cuenta",
+    "appearance": "Apariencia",
+    "models": "Modelos",
+    "browser": "Navegador",
+    "application": "Aplicación",
+    "shortcuts": "Atajos",
+    "feedback": "Enviar comentarios",
+    "project-folders": "Carpetas y entorno",
+    "project-permissions": "Agente y permisos",
+    "project-customizations": "Personalizaciones",
+    "standalone-settings": "Conversaciones",
+    "notifications": "Notificaciones",
+    "environment": "Entorno"
+  },
+  "sections": {
+    "interface-layout-sec": "Diseño de interfaz",
+    "global-permissions-sec": "Permisos globales",
+    "input-box-sec": "Caja de entrada",
+    "voice-mode-sec": "Modo de voz",
+    "notifications-sec": "Notificaciones",
+    "developer-advanced-sec": "Desarrollador y ajustes avanzados",
+    "account-profile-sec": "Cuenta y licencia",
+    "appearance-visual-sec": "Tema y tipografía",
+    "appearance-chat-sec": "Visualización y accesibilidad",
+    "models-apikey-sec": "Claves API",
+    "models-quota-sec": "Cuota de modelos y Orquestador",
+    "browser-builtin-sec": "Navegador integrado",
+    "browser-subagent-sec": "Subagente de navegador",
+    "app-remote-sec": "Control remoto",
+    "app-runtime-sec": "Ejecución y actualizaciones",
+    "shortcuts-main-sec": "Atajos de teclado",
+    "feedback-sec": "Comentarios",
+    "project-folders-sec": "Carpetas y hosts remotos",
+    "project-perms-sec": "Anulaciones por proyecto",
+    "project-custom-sec": "Personalizaciones activas",
+    "standalone-sec": "Conversaciones fuera de proyectos"
+  },
+  "items": {
+    "general.interface_layout": {
+      "title": "Diseño de interfaz",
+      "summary": "Alterna entre la vista simplificada Knowledge Work y la interfaz completa Software Engineering.",
+      "detail": "No cambia el agente, modelos ni permisos; solo oculta o muestra herramientas como Git worktrees, diffs, terminales y Advanced Settings. Aplica al instante sin reiniciar. Solo cuentas personales.",
+      "guidance": "Usa Knowledge Work para redacción e investigación, o Software Engineering si programas y revisas diffs.",
+      "keywords": [
+        "simple",
+        "desarrollador",
+        "interfaz",
+        "limpio"
+      ]
+    },
+    "general.permission_preset": {
+      "title": "Preajuste de permisos",
+      "summary": "Define el nivel global de aprobación y sandbox para comandos, archivos, MCP y web.",
+      "detail": "Request Review pide confirmación siempre sin sandbox; Default ejecuta dentro del sandbox del SO y pregunta fuera; Auto evalúa automáticamente comandos seguros reversibles fuera del sandbox; Turbo elimina todas las restricciones.",
+      "guidance": "Empieza con Default, pasa a Auto para mayor fluidez y evita Turbo fuera de entornos desechables.",
+      "keywords": [
+        "seguridad",
+        "permisos",
+        "sandbox",
+        "aprobación"
+      ]
+    },
+    "general.remote_permissions": {
+      "title": "Permisos de agentes remotos",
+      "summary": "Política global independiente aplicada a los Remote Agents en la nube.",
+      "detail": "Al ejecutarse en un entorno aislado gestionado por Google, usan Permissions > Remote con Always Proceed por defecto.",
+      "guidance": "Mantén Always Proceed para entornos aislados o cambia a Request Review en repositorios críticos.",
+      "keywords": [
+        "nube",
+        "remoto",
+        "permisos"
+      ]
+    },
+    "general.permission_rules": {
+      "title": "Reglas granulares (Deny / Ask / Allow)",
+      "summary": "Reglas personalizadas que siempre prevalecen sobre el preajuste de permisos activo.",
+      "detail": "Se evalúan estrictamente con prioridad Deny > Ask > Allow para read_file, write_file, read_url, execute_url, download_url, command y mcp. En Knowledge Work aparecen bajo Advanced Settings.",
+      "guidance": "Añade reglas Deny explícitas para acciones destructivas y Allow para comandos seguros de solo lectura.",
+      "keywords": [
+        "reglas",
+        "lista blanca",
+        "bloqueo",
+        "comandos"
+      ]
+    },
+    "general.legacy_terminal_execution": {
+      "title": "Ejecución automática de terminal (Empresas)",
+      "summary": "Controla si los comandos piden revisión, se ejecutan en sandbox o avanzan siempre.",
+      "detail": "Visible para cuentas Business y Gemini Enterprise en lugar de Permission Preset.",
+      "guidance": "Elige Proceed in Sandbox para equilibrar seguridad y velocidad.",
+      "keywords": [
+        "empresa",
+        "terminal",
+        "comandos"
+      ]
+    },
+    "general.legacy_non_workspace_access": {
+      "title": "Acceso a archivos fuera del espacio de trabajo (Empresas)",
+      "summary": "Controla si el agente puede leer o editar archivos fuera de las carpetas del proyecto.",
+      "detail": "Por defecto solo accede a las carpetas del proyecto y ~/.gemini/antigravity/.",
+      "guidance": "Mantén Always Ask o Always Deny para proteger tus archivos personales.",
+      "keywords": [
+        "archivos",
+        "carpeta",
+        "privacidad",
+        "empresa"
+      ]
+    },
+    "general.legacy_sandbox_mode": {
+      "title": "Modo sandbox de terminal (Empresas)",
+      "summary": "Aísla los comandos del agente mediante el sandbox nativo del sistema operativo.",
+      "detail": "Usa Seatbelt en macOS, Namespaces en Linux y AppContainer en Windows para bloquear rutas sensibles como ~/.ssh o .env.",
+      "guidance": "Mantenlo activado salvo incompatibilidad con una herramienta local específica.",
+      "keywords": [
+        "sandbox",
+        "aislamiento",
+        "seguridad"
+      ]
+    },
+    "general.input_send_key": {
+      "title": "Tecla para enviar mensaje",
+      "summary": "Elige si Enter o Cmd+Enter (Ctrl+Enter) envía tus mensajes en el chat.",
+      "detail": "Añadido en v2.34.0 para evitar envíos accidentales al escribir textos largos o usar IME.",
+      "guidance": "Cambia a Cmd+Enter / Ctrl+Enter si sueles escribir prompts multilínea.",
+      "keywords": [
+        "enter",
+        "salto de línea",
+        "enviar"
+      ]
+    },
+    "general.voice_speaker": {
+      "title": "Voz (Gemini Live)",
+      "summary": "Selecciona la voz hablada del agente durante el Modo de voz.",
+      "detail": "Haz clic en Change para escuchar muestras de Gemini Live. También la usa la CLI si no configuras otra.",
+      "guidance": "Elige la voz que te resulte más cómoda para sesiones manos libres.",
+      "keywords": [
+        "voz",
+        "hablar",
+        "audio"
+      ]
+    },
+    "general.voice_microphone": {
+      "title": "Micrófono",
+      "summary": "Elige el dispositivo de entrada para el Modo de voz y el dictado.",
+      "detail": "System default sigue automáticamente los cambios de micrófono del sistema operativo.",
+      "guidance": "Déjalo en System default salvo que quieras fijar un micrófono USB concreto.",
+      "keywords": [
+        "micrófono",
+        "dictado",
+        "entrada"
+      ]
+    },
+    "general.voice_volume": {
+      "title": "Volumen de voz",
+      "summary": "Ajusta el volumen de salida de la voz del agente entre 0% y 100%.",
+      "detail": "Control deslizante independiente; la velocidad de habla se ajusta en los controles activos de voz.",
+      "guidance": "Ajústalo al nivel de tu sistema (100% por defecto).",
+      "keywords": [
+        "volumen",
+        "sonido"
+      ]
+    },
+    "general.notifications": {
+      "title": "Notificaciones del sistema",
+      "summary": "Envía avisos de escritorio cuando terminan tareas largas o se requiere aprobación.",
+      "detail": "Coordina también con las notificaciones push móviles para no duplicar avisos mientras miras el escritorio.",
+      "guidance": "Mantenlas activadas para no perder solicitudes de permiso.",
+      "keywords": [
+        "notificaciones",
+        "alertas",
+        "escritorio"
+      ]
+    },
+    "general.dev_terminal": {
+      "title": "Terminal (Subsección desarrollador)",
+      "summary": "Opciones avanzadas para la terminal integrada y el entorno shell.",
+      "detail": "Visible directamente en Software Engineering y bajo Advanced Settings en Knowledge Work.",
+      "guidance": "Deja los valores por defecto salvo ajustes específicos del shell.",
+      "keywords": [
+        "terminal",
+        "desarrollador",
+        "avanzado"
+      ]
+    },
+    "general.dev_workspaces": {
+      "title": "Workspaces (Subsección desarrollador)",
+      "summary": "Opciones para espacios de trabajo multicarpeta y Git worktrees.",
+      "detail": "Visible en Software Engineering y bajo Advanced Settings en Knowledge Work.",
+      "guidance": "Útil al trabajar con ramas paralelas.",
+      "keywords": [
+        "espacio de trabajo",
+        "git",
+        "avanzado"
+      ]
+    },
+    "general.dev_labs": {
+      "title": "Labs (Funciones experimentales)",
+      "summary": "Interruptores opcionales para probar funciones experimentales tempranas.",
+      "detail": "Oculto bajo Advanced Settings en Knowledge Work. Puede cambiar entre versiones rápidas.",
+      "guidance": "Mantenlo desactivado en trabajo crítico; actívalo solo para pruebas.",
+      "keywords": [
+        "experimental",
+        "beta",
+        "pruebas"
+      ]
+    },
+    "account.sign_in_license": {
+      "title": "Cuenta y selector de licencia",
+      "summary": "Gestiona tu cuenta de Google, plan, organización o proyecto GCP Pay-As-You-Go.",
+      "detail": "Desde v2.38.0 las licencias empresariales muestran el nombre de tu organización en lugar de IDs internos.",
+      "guidance": "Revisa esta sección si tus cuotas o políticas no coinciden con tu plan.",
+      "keywords": [
+        "cuenta",
+        "licencia",
+        "facturación",
+        "gcp"
+      ]
+    },
+    "account.hide_name_email": {
+      "title": "Ocultar nombre y correo electrónico",
+      "summary": "Oculta tu nombre, correo y foto de perfil en toda la aplicación.",
+      "detail": "Añadido en v2.38.0 para compartir pantalla, hacer streaming o capturas sin exponer tu identidad.",
+      "guidance": "Actívalo siempre antes de grabar pantalla, transmitir o presentar en reuniones.",
+      "keywords": [
+        "privacidad",
+        "pantalla",
+        "streaming",
+        "captura"
+      ]
+    },
+    "account.telemetry": {
+      "title": "Telemetría (Enable Telemetry)",
+      "summary": "Controla si se comparten registros de interacción con Google para mejorar los modelos.",
+      "detail": "Ubicado en Settings > Account. Al desactivarlo dejas de compartir logs para evaluación de modelos.",
+      "guidance": "Desactívalo si trabajas con código confidencial o notas privadas.",
+      "keywords": [
+        "privacidad",
+        "telemetría",
+        "datos",
+        "entrenamiento"
+      ]
+    },
+    "account.admin_policies": {
+      "title": "Políticas de administrador (admin_settings.json)",
+      "summary": "Muestra bloqueos y límites de seguridad impuestos por el equipo de TI.",
+      "detail": "Desde v2.33.0 los administradores pueden bloquear inicio de sesión, limitar permisos, desactivar Remote Control o restringir plugins.",
+      "guidance": "Solo lectura; contacta con tu administrador si necesitas cambios.",
+      "keywords": [
+        "empresa",
+        "administrador",
+        "bloqueado",
+        "política"
+      ]
+    },
+    "appearance.theme": {
+      "title": "Tema",
+      "summary": "Cambia la paleta de colores de la interfaz y el resaltado de código.",
+      "detail": "Onyx por defecto; incluye Nord Dark (v2.33.0+) y Everforest Light/Dark de menor contraste.",
+      "guidance": "Prueba Nord Dark o Everforest si los temas negros puros cansan tu vista.",
+      "keywords": [
+        "modo oscuro",
+        "modo claro",
+        "colores",
+        "tema"
+      ]
+    },
+    "appearance.font": {
+      "title": "Fuente de interfaz",
+      "summary": "Cambia la tipografía entre Google Sans, System UI e Inter.",
+      "detail": "System UI utiliza las fuentes nativas de tu sistema operativo.",
+      "guidance": "Elige la tipografía más legible en tu pantalla.",
+      "keywords": [
+        "fuente",
+        "tipografía",
+        "texto"
+      ]
+    },
+    "appearance.font_size": {
+      "title": "Tamaño de fuente",
+      "summary": "Ajusta el tamaño del texto de la interfaz a 12px, 14px o 16px.",
+      "detail": "Permite mejorar la legibilidad sin cambiar el zoom global del sistema.",
+      "guidance": "14px es equilibrado; 16px resulta ideal en monitores grandes.",
+      "keywords": [
+        "tamaño",
+        "zoom",
+        "legibilidad"
+      ]
+    },
+    "appearance.conversation_width": {
+      "title": "Ancho de conversación",
+      "summary": "Expande el chat al ancho completo (Fill) del panel central.",
+      "detail": "Ofrece mucho más espacio horizontal para diffs de código y tablas Markdown.",
+      "guidance": "Activa Fill si trabajas en pantallas anchas con tablas o código.",
+      "keywords": [
+        "ancho",
+        "pantalla completa",
+        "tablas"
+      ]
+    },
+    "appearance.conversation_steps": {
+      "title": "Pasos de ejecución en conversación",
+      "summary": "Muestra u oculta los grupos desplegables de llamadas a herramientas (Worked for…).",
+      "detail": "Solo disponible en Software Engineering (Knowledge Work usa una sola línea de estado).",
+      "guidance": "Déjalo activado para depurar acciones del agente o apágalo para lectura limpia.",
+      "keywords": [
+        "pasos",
+        "herramientas",
+        "registro"
+      ]
+    },
+    "appearance.context_quota_indicator": {
+      "title": "Indicador de contexto y cuota en la caja de mensaje",
+      "summary": "Muestra en tiempo real el uso de contexto y cuota restante dentro del compositor.",
+      "detail": "Añadido en v2.38.0 para planes personales (desactivado por defecto).",
+      "guidance": "Actívalo para ver al instante cuándo un hilo crece demasiado o baja tu cuota.",
+      "keywords": [
+        "contexto",
+        "tokens",
+        "cuota",
+        "uso"
+      ]
+    },
+    "appearance.screen_reader": {
+      "title": "Modo lector de pantalla",
+      "summary": "Mejora anuncios ARIA y navegación por teclado para lectores de pantalla.",
+      "detail": "Disponible bajo Appearance > Accessibility.",
+      "guidance": "Actívalo si utilizas VoiceOver, NVDA o JAWS.",
+      "keywords": [
+        "accesibilidad",
+        "lector"
+      ]
+    },
+    "models.gemini_api_key": {
+      "title": "Clave API personal de Gemini (BYOK)",
+      "summary": "Permite a cuentas personales facturar llamadas locales con su propia clave de Google AI Studio.",
+      "detail": "Añadido en v2.38.0 solo para cuentas personales. Pega la clave, pulsa Enter y Relaunch. Mientras esté activa tiene prioridad sobre la cuota del plan; para volver, bórrala y reinicia.",
+      "guidance": "Úsalo únicamente si deseas facturación directa en Gemini API en lugar de tu plan.",
+      "keywords": [
+        "clave api",
+        "byok",
+        "ai studio",
+        "facturación"
+      ]
+    },
+    "models.quota": {
+      "title": "Cuota de modelos",
+      "summary": "Muestra tu consumo restante de 5 horas y semanal por familia de modelos.",
+      "detail": "Panel informativo de solo lectura dentro de Settings > Models.",
+      "guidance": "Revísalo antes de lanzar tareas pesadas multiagente o /swarm.",
+      "keywords": [
+        "cuota",
+        "límite",
+        "consumo"
+      ]
+    },
+    "models.credit_overages": {
+      "title": "Excedentes de créditos de IA",
+      "summary": "Permite continuar tras agotar el plan usando créditos de IA adicionales.",
+      "detail": "Evita pausas forzadas a cambio de consumir créditos extra.",
+      "guidance": "Mantenlo desactivado si quieres un tope estricto de gasto.",
+      "keywords": [
+        "créditos",
+        "facturación",
+        "excedente"
+      ]
+    },
+    "models.orchestrator_settings": {
+      "title": "Modelos Orquestador y Ejecutor",
+      "summary": "Configura los modelos predeterminados de planificación y ejecución junto con su nivel de razonamiento.",
+      "detail": "Disponible en Google AI Pro y Ultra. Desde v2.35.0 comienza por defecto en esfuerzo High para equilibrar calidad y rapidez.",
+      "guidance": "Mantén High para el día a día y súbelo solo en arquitectura compleja.",
+      "keywords": [
+        "orquestador",
+        "razonamiento",
+        "modelos",
+        "pro",
+        "ultra"
+      ]
+    },
+    "browser.open_links_in": {
+      "title": "Abrir enlaces en",
+      "summary": "Elige si los enlaces del chat abren el navegador integrado o tu navegador externo.",
+      "detail": "El navegador integrado aparece en el panel lateral; siempre puedes hacer clic derecho para elegir el otro.",
+      "guidance": "Usa el integrado para vistas previas rápidas o el externo si necesitas tus contraseñas y extensiones.",
+      "keywords": [
+        "enlaces",
+        "navegador",
+        "panel lateral"
+      ]
+    },
+    "browser.download_location": {
+      "title": "Carpeta de descargas",
+      "summary": "Define dónde se guardan los archivos descargados desde el navegador integrado.",
+      "detail": "~/Downloads por defecto. Usa Change… para elegir otra ruta o Reset para restaurar.",
+      "guidance": "Mantén la carpeta predeterminada salvo que quieras separar descargas del agente.",
+      "keywords": [
+        "descargas",
+        "carpeta"
+      ]
+    },
+    "browser.browsing_history": {
+      "title": "Historial de navegación",
+      "summary": "Borra las URLs visitadas y sugerencias de autocompletado del navegador integrado.",
+      "detail": "No afecta al historial de Chrome, Safari ni Brave externos.",
+      "guidance": "Pulsa Clear antes de demostraciones o al limpiar URLs de prueba.",
+      "keywords": [
+        "historial",
+        "borrar",
+        "privacidad"
+      ]
+    },
+    "browser.cookies_site_data": {
+      "title": "Cookies y datos del navegador integrado",
+      "summary": "Lista cookies por sitio, borra sesiones individuales o limpia todos los datos integrados.",
+      "detail": "Añadido en v2.38.0. El navegador integrado guarda un perfil persistente aislado por cuenta.",
+      "guidance": "Elimina cookies de consolas de producción sensibles al terminar tu tarea.",
+      "keywords": [
+        "cookies",
+        "sesión",
+        "cerrar sesión",
+        "privacidad"
+      ]
+    },
+    "browser.actuation_rules": {
+      "title": "Reglas de actuación del navegador",
+      "summary": "Define qué sitios puede abrir o desde cuáles puede descargar el subagente de navegador.",
+      "detail": "Pulsa Edit para añadir reglas Allow, Ask o Deny separadas para Execute URLs y Download files.",
+      "guidance": "Permite localhost y documentación fiable; deja Ask o Deny para bancos y paneles de administración.",
+      "keywords": [
+        "dominios",
+        "lista blanca",
+        "bloqueo",
+        "seguridad"
+      ]
+    },
+    "browser.js_execution_policy": {
+      "title": "Política de ejecución de JavaScript",
+      "summary": "Controla si el agente basado en Chrome DevTools MCP puede ejecutar JS personalizado en la página.",
+      "detail": "Solo visible en modo Chrome DevTools MCP (oculto en el agente integrado personal).",
+      "guidance": "Mantén Request Review o Disabled por seguridad.",
+      "keywords": [
+        "javascript",
+        "script",
+        "chrome",
+        "seguridad"
+      ]
+    },
+    "application.enable_remote_control": {
+      "title": "Habilitar Control Remoto",
+      "summary": "Permite supervisar y manejar tu Antigravity de escritorio desde el móvil o cualquier navegador.",
+      "detail": "Conecta tu equipo a https://antigravity.google.com con la misma cuenta de Google sin VPN ni puertos abiertos. Tu equipo debe seguir despierto y en línea.",
+      "guidance": "Actívalo si quieres aprobar tareas o chatear desde tu teléfono.",
+      "keywords": [
+        "móvil",
+        "teléfono",
+        "remoto",
+        "pwa"
+      ]
+    },
+    "application.device_name": {
+      "title": "Nombre del dispositivo",
+      "summary": "Etiqueta personalizada para identificar este equipo en el selector remoto.",
+      "detail": "Se guarda como remoteControlHostname (separado del daemon de la CLI).",
+      "guidance": "Usa un nombre claro si conectas varios ordenadores.",
+      "keywords": [
+        "dispositivo",
+        "host",
+        "remoto"
+      ]
+    },
+    "application.keep_awake": {
+      "title": "Mantener el equipo despierto",
+      "summary": "Evita que el ordenador entre en reposo mientras haya agentes o sesiones remotas activas.",
+      "detail": "Si el equipo se duerme, Remote Control se desconecta y las tareas se pausan.",
+      "guidance": "Actívalo cuando controles desde el móvil o ejecutes tareas largas con corriente.",
+      "keywords": [
+        "reposo",
+        "suspensión",
+        "remoto"
+      ]
+    },
+    "application.run_in_background": {
+      "title": "Ejecutar en segundo plano",
+      "summary": "Mantiene activo el host de agentes incluso al cerrar la ventana principal.",
+      "detail": "Necesario para automatizaciones programadas y acceso remoto sin mantener la ventana abierta.",
+      "guidance": "Déjalo activado si usas Remote Control o automatizaciones.",
+      "keywords": [
+        "segundo plano",
+        "memoria",
+        "daemon"
+      ]
+    },
+    "application.auto_updates": {
+      "title": "Buscar actualizaciones automáticamente",
+      "summary": "Comprueba de forma automática nuevas versiones de Antigravity.",
+      "detail": "Antigravity publica mejoras frecuentes de seguridad, sandbox y modelos.",
+      "guidance": "Mantenlo activado para recibir parches al día.",
+      "keywords": [
+        "actualizaciones",
+        "versión"
+      ]
+    },
+    "shortcuts.search_and_nav": {
+      "title": "Atajos de navegación y diseño",
+      "summary": "Personaliza atajos como abrir Ajustes (Cmd+,), terminal lateral (Cmd+J), fijar chats y automatizaciones.",
+      "detail": "Cmd+F / Ctrl+F dentro de Settings enfoca la búsqueda. En v2.35.0 se liberó el atajo Cmd+U de Automations.",
+      "guidance": "Aprende primero Cmd+, y Cmd+J para moverte mucho más rápido.",
+      "keywords": [
+        "atajos",
+        "teclado",
+        "búsqueda"
+      ]
+    },
+    "shortcuts.submit_prompt": {
+      "title": "Atajo para enviar prompt",
+      "summary": "Atajo dedicado opcional para enviar borradores o dictados sin pulsar Enter.",
+      "detail": "Muy útil si reservas Enter para saltos de línea o dictas por voz.",
+      "guidance": "Configura una combinación cómoda si usas dictado con frecuencia.",
+      "keywords": [
+        "enviar",
+        "dictado",
+        "atajo"
+      ]
+    },
+    "shortcuts.voice_mute": {
+      "title": "Atajos de silencio de voz",
+      "summary": "Silencia rápido el micrófono (Option+M) o la voz del agente (Shift+Option+M).",
+      "detail": "Listado en Settings > Shortcuts > Conversation.",
+      "guidance": "Mantén los valores por defecto salvo conflicto de teclado.",
+      "keywords": [
+        "silenciar",
+        "micrófono",
+        "voz"
+      ]
+    },
+    "feedback.send_report": {
+      "title": "Enviar comentarios",
+      "summary": "Abre el formulario oficial para reportar errores o pedir funciones (como traducción nativa).",
+      "detail": "Situado al final de Settings bajo Miscellaneous.",
+      "guidance": "Úsalo para solicitar soporte multilingüe oficial o reportar fallos.",
+      "keywords": [
+        "comentarios",
+        "error",
+        "idioma"
+      ]
+    },
+    "project.folders_worktree": {
+      "title": "Carpetas de proyecto (Local vs Worktree)",
+      "summary": "Define si las conversaciones editan tu carpeta local o crean un Git worktree aislado.",
+      "detail": "Worktree permite ejecutar múltiples agentes en ramas paralelas sin pisarse. Knowledge Work opera en Local directamente.",
+      "guidance": "Usa Local para trabajo lineal y Worktree para agentes en paralelo.",
+      "keywords": [
+        "git",
+        "ramas",
+        "paralelo",
+        "carpetas"
+      ]
+    },
+    "project.environment_setup": {
+      "title": "Rutina de entorno (env-setup.sh)",
+      "summary": "Script automático tras clonar un repositorio en entornos remotos o en la nube.",
+      "detail": "Etiquetado como Environment desde v2.33.0 para instalar dependencias automáticamente.",
+      "guidance": "Hazlo rápido e idempotente y nunca incluyas secretos en texto plano.",
+      "keywords": [
+        "entorno",
+        "script",
+        "remoto",
+        "nube"
+      ]
+    },
+    "project.ssh_host": {
+      "title": "Conexión a host SSH",
+      "summary": "Abre una máquina Linux de 64 bits remota directamente en una ventana de Antigravity por OpenSSH.",
+      "detail": "Lee alias de ~/.ssh/config e instala el servidor remoto automáticamente. Al cerrar la ventana los agentes siguen activos en el host.",
+      "guidance": "Ideal para servidores Linux potentes; asegura permisos chmod 600 en ~/.ssh/config.",
+      "keywords": [
+        "ssh",
+        "linux",
+        "servidor",
+        "remoto"
+      ]
+    },
+    "project.permission_preset": {
+      "title": "Preajuste de permisos del proyecto",
+      "summary": "Anula el preajuste global únicamente para este repositorio.",
+      "detail": "Por defecto es Inherit Global. También puede cambiarse desde el selector en la caja de mensajes.",
+      "guidance": "Usa modos más estrictos en repositorios de producción y Auto en proyectos personales.",
+      "keywords": [
+        "anular",
+        "proyecto",
+        "permisos"
+      ]
+    },
+    "project.legacy_overrides": {
+      "title": "Políticas heredadas del proyecto (Empresas)",
+      "summary": "Anulaciones por proyecto para ejecución en terminal, archivos externos y sandbox.",
+      "detail": "Visible en cuentas empresariales; no puede superar los límites impuestos por TI.",
+      "guidance": "Endurece repositorios críticos aunque tu política global sea abierta.",
+      "keywords": [
+        "empresa",
+        "proyecto",
+        "sandbox"
+      ]
+    },
+    "project.permission_grants": {
+      "title": "Concesiones de permisos del proyecto",
+      "summary": "Reglas Deny / Ask / Allow limitadas exclusivamente a este proyecto.",
+      "detail": "Evita autorizar globalmente comandos de compilación propios de un solo repositorio.",
+      "guidance": "Coloca aquí los comandos específicos del repositorio en lugar de Global Permissions.",
+      "keywords": [
+        "reglas",
+        "proyecto",
+        "lista blanca"
+      ]
+    },
+    "project.customizations_view": {
+      "title": "Resumen de personalizaciones del proyecto",
+      "summary": "Muestra qué Skills, Rules, MCP y plugins globales y locales están activos aquí.",
+      "detail": "Nota: instalar o editar personalizaciones se hace desde Customizations en la barra lateral principal, no en Settings.",
+      "guidance": "Consúltalo para comprobar qué reglas o skills aplican al proyecto.",
+      "keywords": [
+        "skills",
+        "reglas",
+        "mcp",
+        "plugins"
+      ]
+    },
+    "standalone.scratch_behavior": {
+      "title": "Conversaciones independientes (Standalone)",
+      "summary": "Los chats iniciados fuera de un proyecto corren en un directorio temporal con ajustes propios.",
+      "detail": "No tocan ningún repositorio real y permiten políticas de ejecución independientes.",
+      "guidance": "Perfecto para pruebas rápidas, consultas puntuales o prototipos.",
+      "keywords": [
+        "temporal",
+        "independiente",
+        "prototipo"
+      ]
+    },
+    "general.queued_messages": {
+      "title": "Mensajes en cola",
+      "summary": "Configura cuándo se envían los mensajes adicionales mientras el agente trabaja.",
+      "detail": "Queue espera a que termine el turno actual; Send Immediately (MESSAGE_DELIVERY_STRATEGY_NEXT_INVOCATION) envía de inmediato para redirigir el turno.",
+      "guidance": "Usa Send Immediately para corregir sobre la marcha o Queue para mantener el orden.",
+      "keywords": [
+        "cola",
+        "inmediato",
+        "mensajes"
+      ]
+    }
+  },
+  "recipes": {
+    "safe-starter": {
+      "title": "Inicio seguro recomendado",
+      "summary": "Configuración base sin sobresaltos para tu primer día en Antigravity.",
+      "steps": [
+        "Elige Knowledge Work para redacción/investigación o Software Engineering para código.",
+        "Mantén Permission Preset en Default para conservar el sandbox del sistema operativo.",
+        "Revisa Enable Telemetry y desactívalo si manejas datos privados.",
+        "Deja Browser Actuation Rules en Ask para evitar navegación no autorizada."
+      ]
+    },
+    "balanced-daily": {
+      "title": "Equilibrio fluido diario",
+      "summary": "Reduce clics repetitivos de aprobación sin renunciar a la protección del sandbox.",
+      "steps": [
+        "Cambia Permission Preset a Auto para agilizar comandos seguros y reversibles.",
+        "Configura Input Box en Cmd+Enter / Ctrl+Enter si escribes prompts largos.",
+        "Activa Message Box Context & Quota Indicator (v2.38.0+) para vigilar contexto y cuota.",
+        "Mantén Open Links In en Built-in Browser para vistas previas lado a lado."
+      ]
+    },
+    "privacy-streaming": {
+      "title": "Escudo de privacidad y pantalla compartida",
+      "summary": "Protege tu identidad, registros y cookies antes de grabar o trabajar con material confidencial.",
+      "steps": [
+        "Activa Hide name and email (v2.38.0+) para ocultar tus datos en toda la interfaz.",
+        "Desactiva Enable Telemetry para detener el envío de registros.",
+        "Mantén Permission Preset en Request Review o Default.",
+        "Revisa Cookies & Built-in Browser Data y cierra sesiones sensibles."
+      ]
+    },
+    "mobile-remote": {
+      "title": "Listo para control móvil y remoto",
+      "summary": "Controla tu Antigravity de escritorio desde iPhone o Android en antigravity.google.com sin cortes.",
+      "steps": [
+        "Activa Enable Remote Control en Settings > Application.",
+        "Asigna un Device Name fácil de reconocer.",
+        "Activa Keep Computer Awake para que el equipo no se suspenda.",
+        "Deja Run in Background activado aunque cierres la ventana.",
+        "Mantén System Notifications activado para alertas de aprobación."
+      ]
+    },
+    "power-autonomous": {
+      "title": "Usuario avanzado con barreras seguras",
+      "summary": "Desarrollo autónomo y paralelo a gran velocidad sin caer en el riesgo de Turbo.",
+      "steps": [
+        "Usa Software Engineering para ver diffs, worktrees y reglas completas.",
+        "Prefiere Auto frente a Turbo para que los comandos destructivos sigan pidiendo permiso.",
+        "Añade reglas Deny explícitas para despliegues a producción o borrados forzados.",
+        "Verifica que Orchestrator Settings use esfuerzo High (Pro/Ultra).",
+        "Usa Worktree en proyectos al ejecutar varios agentes en paralelo."
+      ]
+    }
+  }
+}

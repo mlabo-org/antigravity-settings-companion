@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "defaultSurfaceId": "antigravity-app",
+  "surfaces": [
+    {
+      "id": "antigravity-app",
+      "englishName": "Antigravity App (Desktop)",
+      "file": "data/surfaces/antigravity-app.json",
+      "recipesFile": "data/recipes/antigravity-app.json",
+      "status": "complete"
+    }
+  ]
+}

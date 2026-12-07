@@ -1,0 +1,867 @@
+{
+  "locale": "ja",
+  "ui": {
+    "appTitle": "Antigravity 設定コンパニオン",
+    "appSubtitle": "Antigravity デスクトップ版「Settings」の多言語ミラー解説",
+    "unofficialNotice": "公式 Markdown ドキュメントに追従する非公式・読み取り専用コンパニオンです。",
+    "searchPlaceholder": "英語ラベル（例: Sandbox, Actuation）や目的（例: プライバシー, スマホ）で検索…",
+    "clearSearch": "クリア",
+    "navSettings": "設定画面ミラー",
+    "navRecipes": "目的別レシピ",
+    "navUpdates": "公式同期",
+    "modeBarTitle": "あなたの Antigravity 実画面に合わせる",
+    "riskFilterAll": "全リスク",
+    "riskSafe": "安全",
+    "riskCaution": "注意",
+    "riskHigh": "高リスク",
+    "labelDefault": "初期値",
+    "labelOptions": "実画面の選択肢",
+    "labelGuidance": "おすすめ判断",
+    "labelOfficialDoc": "公式ドキュメント",
+    "labelCopyPath": "パスをコピー",
+    "labelCopied": "コピー完了",
+    "labelEnglishLabel": "実画面の英語ラベル",
+    "labelAdvancedTucked": "Knowledge Work レイアウト時は Advanced Settings の中に折りたたまれます",
+    "labelAdvancedToggle": "Advanced Settings",
+    "labelShowAdvanced": "Advanced Settings を展開",
+    "labelHideAdvanced": "Advanced Settings を閉じる",
+    "labelUntranslated": "NEW / 未翻訳",
+    "labelOpenShortcut": "Antigravity で開く",
+    "labelSyncButton": "最新公式データを同期",
+    "labelSyncModalTitle": "公式ドキュメント追従 ＆ 任意取得",
+    "labelSyncNow": "今すぐ最新公式データを取得",
+    "labelSyncing": "公式ドキュメントを取得中…",
+    "labelSyncLocalReady": "ローカル同期サーバー接続中：antigravity.google/docs/*.md から直接最新取得できます。",
+    "labelSyncStaticNote": "静的ホスティングモード：公式側（antigravity.google）に CORS ヘッダーが無いため、ブラウザからの直接取得は制限されます。下の「最新スナップショット再読込」、任意プロキシ URL 設定、または同梱ローカル同期 CLI（--serve）をご利用ください。",
+    "labelProxyUrl": "任意の CORS プロキシURL（例: https://your-worker.example/?url=）",
+    "labelSaveProxy": "プロキシ保存",
+    "labelTestProxy": "プロキシ経由で最新取得",
+    "labelReloadBundle": "同梱スナップショットを再読込",
+    "labelLastSynced": "最終同期日時",
+    "labelDetectedVersion": "検出された App バージョン",
+    "labelSourcesTracked": "監視中の公式ドキュメント",
+    "labelChangelogFeed": "公式 Changelog の最近の設定変更",
+    "labelCatalogMatched": "ミラー反映済み",
+    "labelCatalogUnmatched": "未反映候補 / 要確認",
+    "labelJumpToSetting": "設定ミラーで開く",
+    "labelNoResults": "現在の表示モード・検索条件に一致する設定がありません。",
+    "labelResetFilters": "検索とフィルタをリセット",
+    "labelShowAllModesHint": "選択中の Interface Layout / Account / Remote Agents によって非表示になっている項目がある場合があります。",
+    "labelThemeSystem": "自動",
+    "labelThemeLight": "ライト",
+    "labelThemeDark": "ダーク",
+    "labelLangSystem": "自動",
+    "labelMobileMenu": "メニュー",
+    "labelClose": "閉じる",
+    "labelItemsCount": "項目",
+    "labelHiddenByMode": "件は現在のモードで非表示",
+    "navConfig": "マイ設定診断",
+    "labelCurrentValue": "現在の実設定",
+    "labelConfigTitle": "ローカル設定診断 ＆ 安全ピン付き選択反映",
+    "labelConfigSubtitle": "手元の ~/.gemini/config/config.json を読み取り専用で診断し、設定ミラー上に現在値を表示。選択した安全項目だけを自動バックアップ＆差分確認付きで反映できます。",
+    "labelLoadLocalConfig": "手元の ~/.gemini/config/config.json を読込（読み取り専用）",
+    "labelUploadConfigFile": "config.json ファイルを選択（ブラウザ内完結・送信なし）",
+    "labelClearLoadedConfig": "読込をクリア",
+    "labelConfigLoaded": "設定スナップショット読込済み",
+    "labelConfigNotLoaded": "まだ config.json が読み込まれていません。読み込むと設定ミラーの各カードに現在値が重なって表示されます。",
+    "labelSafeApplyTitle": "選択反映ビルダー（検証済み安全キー限定）",
+    "labelSafeApplyNote": "未知のキー・plugins・sidecars・権限ルールは1バイトも消さずそのまま保持し、反映前に必ずタイムスタンプ付き .bak バックアップを作成します。",
+    "labelWriteLockedNote": "現在は安全な読み取り専用モードです。下の差分プレビュー＆CLIコマンドで適用するか、--enable-write 付きでローカルサーバーを起動してください。",
+    "labelWriteEnabledNote": "ガード付き書き込みモード有効（--enable-write ＋ CSRF トークン保護）。差分を確認してから適用してください。",
+    "labelPreviewDiff": "差分をプレビュー",
+    "labelApplyNow": "バックアップ付きで選択項目を反映",
+    "labelCopyCliCmd": "適用 CLI コマンドをコピー",
+    "labelDetectedKeysCount": "検出された userSettings キー数",
+    "labelUnchanged": "変更なし",
+    "labelDiffPreview": "変更プレビュー（変更前 → 変更後）",
+    "labelRestartHint": "注意：変更内容が起動中の Antigravity に即時反映されない場合は、アプリを再起動してください。",
+    "labelLearnMore": "詳細を見る",
+    "labelAdvancedRow": "詳細設定",
+    "labelSearchShort": "設定を検索",
+    "labelGeneralSubtitle": "エージェントの実行、キュー送信、権限を設定します。",
+    "labelClickForGuide": "行をクリックすると詳しい解説・おすすめ・公式リンクが開きます"
+  },
+  "modes": {
+    "layout": {
+      "label": "画面レイアウト",
+      "options": {
+        "software-engineering": "Software Engineering",
+        "knowledge-work": "Knowledge Work"
+      }
+    },
+    "account": {
+      "label": "アカウント種別",
+      "options": {
+        "personal": "個人 Google アカウント",
+        "enterprise": "Business / Enterprise"
+      }
+    },
+    "remoteAgents": {
+      "label": "Remote Agents",
+      "options": {
+        "disabled": "ローカルのみ",
+        "enabled": "Remote 有効"
+      }
+    }
+  },
+  "scopes": {
+    "global": "設定",
+    "project": "プロジェクト",
+    "standalone": "プロジェクト外",
+    "footer": "アカウント"
+  },
+  "tabs": {
+    "general": "一般",
+    "account": "アカウント",
+    "appearance": "外観",
+    "models": "モデル",
+    "browser": "ブラウザ",
+    "application": "アプリ",
+    "shortcuts": "ショートカット",
+    "feedback": "フィードバック",
+    "project-folders": "フォルダと環境",
+    "project-permissions": "エージェントと権限",
+    "project-customizations": "カスタマイズ一覧",
+    "standalone-settings": "会話一覧",
+    "notifications": "通知",
+    "environment": "環境"
+  },
+  "sections": {
+    "interface-layout-sec": "インターフェース構成",
+    "global-permissions-sec": "グローバル権限",
+    "input-box-sec": "入力欄",
+    "voice-mode-sec": "音声モード",
+    "notifications-sec": "通知",
+    "developer-advanced-sec": "開発者向け・詳細設定",
+    "account-profile-sec": "アカウントとライセンス",
+    "appearance-visual-sec": "テーマとフォント",
+    "appearance-chat-sec": "会話表示とアクセシビリティ",
+    "models-apikey-sec": "API キー",
+    "models-quota-sec": "クォータとオーケストレーター",
+    "browser-builtin-sec": "内蔵ブラウザ",
+    "browser-subagent-sec": "ブラウザ・サブエージェント",
+    "app-remote-sec": "リモートコントロール",
+    "app-runtime-sec": "常駐動作とアップデート",
+    "shortcuts-main-sec": "キーボードショートカット",
+    "feedback-sec": "フィードバック",
+    "project-folders-sec": "フォルダとリモート接続",
+    "project-perms-sec": "プロジェクト個別の権限上書き",
+    "project-custom-sec": "有効なカスタマイズ",
+    "standalone-sec": "プロジェクト外での会話"
+  },
+  "items": {
+    "general.interface_layout": {
+      "title": "画面レイアウト切替",
+      "summary": "シンプルな「Knowledge Work」と、開発者向けのフル画面「Software Engineering」を切り替えます。",
+      "detail": "AIエージェント本体・モデル・スキル・権限の中身は一切変わらず、Git worktree・差分表示・ターミナル・詳細設定を画面に出すか隠すかだけが変わります。再起動不要で即時反映。個人アカウント専用です。",
+      "guidance": "調べ物や執筆メインなら Knowledge Work、コード差分やターミナルを見るなら Software Engineering が快適です。",
+      "keywords": [
+        "シンプル",
+        "開発者",
+        "画面",
+        "見た目",
+        "コード非表示"
+      ]
+    },
+    "general.permission_preset": {
+      "title": "ローカル権限プリセット",
+      "summary": "エージェントのシェル実行・ファイル操作・MCP・Web閲覧をどこまで自動許可するか決める最重要設定です。",
+      "detail": "Request Review はサンドボックス無しで毎回確認。Default はOSサンドボックス内だけ自動実行し、外に出るとき確認。Auto はサンドボックス外の安全な可逆コマンドも自動判定して通します。Turbo は確認も隔離もすべて解除します。",
+      "guidance": "最初は Default が安心。慣れてきたら Auto が一番快適。Turbo は隔離環境以外では非推奨です。",
+      "keywords": [
+        "セキュリティ",
+        "承認",
+        "自動実行",
+        "サンドボックス",
+        "危険",
+        "確認"
+      ]
+    },
+    "general.remote_permissions": {
+      "title": "Remote Agents 用の権限設定",
+      "summary": "クラウド上で動く Remote Agents 専用のグローバル権限ポリシーです。",
+      "detail": "Remote Agents は Google 管理の隔離クラウド環境で実行されるため、ローカルとは別に Permissions > Remote で管理され、初期値は Always Proceed（確認なし）になっています。",
+      "guidance": "隔離クラウド用途なら初期値のままでOK。重要な本番リポジトリを繋ぐなら Request Review を検討してください。",
+      "keywords": [
+        "クラウド",
+        "リモート",
+        "自動許可"
+      ]
+    },
+    "general.permission_rules": {
+      "title": "詳細な権限ルール",
+      "summary": "プリセットより常に優先される、コマンド・ファイル・URL・MCP単位の個別ルールです。",
+      "detail": "優先順位は厳密に Deny（拒否） > Ask（毎回確認） > Allow（自動許可）。対象は read_file / write_file / read_url / execute_url / download_url / command / mcp。Knowledge Work では Advanced Settings 内に折りたたまれます。",
+      "guidance": "消えては困る操作（本番デプロイや強削除）を Deny に入れ、安全な確認コマンドを Allow にすると事故を防げます。",
+      "keywords": [
+        "ホワイトリスト",
+        "ブラックリスト",
+        "許可リスト",
+        "拒否",
+        "ルール"
+      ]
+    },
+    "general.legacy_terminal_execution": {
+      "title": "ターミナル自動実行ポリシー",
+      "summary": "シェルコマンドを毎回確認するか、サンドボックス内実行するか、常に実行するかを選びます。",
+      "detail": "Business / Gemini Enterprise アカウントでは新プリセットの代わりにこの旧設定が表示されます。Proceed in Sandbox は隔離環境内のみ自動実行し、外に出るとき確認を求めます。",
+      "guidance": "安全性と手間軽減のバランスが最も良い Proceed in Sandbox がおすすめです。",
+      "keywords": [
+        "法人",
+        "エンタープライズ",
+        "コマンド",
+        "自動実行"
+      ]
+    },
+    "general.legacy_non_workspace_access": {
+      "title": "ワークスペース外ファイルアクセス",
+      "summary": "作業中プロジェクトのフォルダ外にあるファイルをエージェントが読み書きできるか制御します。",
+      "detail": "初期状態ではプロジェクトフォルダと ~/.gemini/antigravity/ のみ許可されます。Always Allow にすると PC 内の他フォルダにも触れられるようになります。",
+      "guidance": "意図しない改変を防ぐため Always Ask または Always Deny を維持するのが安全です。",
+      "keywords": [
+        "フォルダ外",
+        "ファイル",
+        "制限",
+        "プライバシー"
+      ]
+    },
+    "general.legacy_sandbox_mode": {
+      "title": "ターミナル・サンドボックス",
+      "summary": "エージェントが叩くシェルコマンドをOSレベルの隔離環境（サンドボックス）に閉じ込めます。",
+      "detail": "macOS は Seatbelt、Linux は Namespaces、Windows は AppContainer を使用し、~/.ssh や .env 等の機密ファイルや未許可ネットワーク通信を遮断します。",
+      "guidance": "特殊なローカルツールが動かない場合を除き、常に ON にしておくのが安全です。",
+      "keywords": [
+        "隔離",
+        "セキュリティ",
+        "機密",
+        "サンドボックス"
+      ]
+    },
+    "general.input_send_key": {
+      "title": "メッセージ送信キー",
+      "summary": "Enter で送信するか、Cmd+Enter（Windows/Linux は Ctrl+Enter）で送信するかを切り替えます。",
+      "detail": "v2.34.0 で追加。日本語 IME の変換確定 Enter でうっかり途中送信してしまう事故を防げます。",
+      "guidance": "日本語入力で長文を書く人は Cmd+Enter / Ctrl+Enter にしておくと誤爆ゼロで超快適です。",
+      "keywords": [
+        "エンター",
+        "誤送信",
+        "改行",
+        "日本語入力",
+        "ime"
+      ]
+    },
+    "general.voice_speaker": {
+      "title": "音声モードの声",
+      "summary": "音声モードでエージェントが喋る声の種類を選びます。",
+      "detail": "Change ボタンから Gemini Live の音声を試聴（左右キーで切替、Enter で決定）して選べます。CLI 側で未設定の場合はこの声が共通で使われます。",
+      "guidance": "聞き取りやすいお好みの声を選んで問題ありません。",
+      "keywords": [
+        "声",
+        "読み上げ",
+        "ボイス",
+        "音声会話"
+      ]
+    },
+    "general.voice_microphone": {
+      "title": "使用マイク",
+      "summary": "音声モードおよび音声入力（ディクテーション）で使うマイクを選びます。",
+      "detail": "初期値の System default は OS の既定入力デバイス変更に自動追従します。音声会話と文字起こし入力の両方で共通使用されます。",
+      "guidance": "普段は System default のままでOK。固定の USB マイクを使いたいときだけ明示指定します。",
+      "keywords": [
+        "マイク",
+        "音声入力",
+        "ヘッドセット",
+        "文字起こし"
+      ]
+    },
+    "general.voice_volume": {
+      "title": "エージェント音声の音量",
+      "summary": "音声モード時のエージェントの発話音量を 0%〜100% で調整します。",
+      "detail": "Antigravity の音声出力だけに効く独立スライダーです。話すスピードは音声モード起動中のコントロールから変更できます。",
+      "guidance": "他のアプリの音量に合わせて調整してください（初期値 100%）。",
+      "keywords": [
+        "音量",
+        "ボリューム",
+        "スピーカー"
+      ]
+    },
+    "general.notifications": {
+      "title": "システム通知",
+      "summary": "エージェントのタスク完了や承認待ちをデスクトップ通知で知らせます。",
+      "detail": "裏で長い作業を任せながら別アプリで作業するときに便利。PC で会話を開いている最中はスマホへの重複プッシュ通知を抑える連携も入っています。",
+      "guidance": "承認待ちにすぐ気づけるよう ON のままがおすすめです。",
+      "keywords": [
+        "通知",
+        "アラート",
+        "完了",
+        "バックグラウンド"
+      ]
+    },
+    "general.dev_terminal": {
+      "title": "統合ターミナル設定",
+      "summary": "統合ターミナルやシェル実行まわりの開発者向け詳細設定です。",
+      "detail": "Software Engineering レイアウトでは直接表示され、Knowledge Work では Advanced Settings の中に折りたたまれます。",
+      "guidance": "普段は初期値のまま。特殊なシェル挙動を調整したいときだけ触ります。",
+      "keywords": [
+        "ターミナル",
+        "シェル",
+        "開発者",
+        "詳細設定"
+      ]
+    },
+    "general.dev_workspaces": {
+      "title": "ワークスペース設定",
+      "summary": "マルチフォルダや Git worktree の挙動を扱う開発者向け詳細設定です。",
+      "detail": "Software Engineering レイアウトでは直接表示され、Knowledge Work では Advanced Settings の中に折りたたまれます。",
+      "guidance": "複数ブランチを並列作業するときに確認する領域です。",
+      "keywords": [
+        "ワークスペース",
+        "git",
+        "ブランチ",
+        "詳細設定"
+      ]
+    },
+    "general.dev_labs": {
+      "title": "実験的機能",
+      "summary": "先行公開の実験的機能をオン・オフするエリアです。",
+      "detail": "Knowledge Work では Advanced Settings 内に格納。アップデートで仕様が変わったり消えたりする機能が含まれます。",
+      "guidance": "本番作業では基本 OFF、新機能を試したいときだけ個別に試すのが安全です。",
+      "keywords": [
+        "実験",
+        "ベータ",
+        "先行",
+        "試験"
+      ]
+    },
+    "account.sign_in_license": {
+      "title": "Google アカウント ＆ ライセンス切替",
+      "summary": "ログイン中アカウント、プラン種別、組織名、Pay-As-You-Go の GCP プロジェクトを管理します。",
+      "detail": "v2.38.0 以降は Workspace / Gemini Enterprise ライセンスで内部プロジェクトIDの代わりに所属組織名が表示されます。Pay-As-You-Go では利用可能な GCP プロジェクトが検索候補に出ます。",
+      "guidance": "クォータや企業ポリシーが期待と違うときは、ここで選択中のライセンスを確認してください。",
+      "keywords": [
+        "ログイン",
+        "課金",
+        "プラン",
+        "組織",
+        "gcp"
+      ]
+    },
+    "account.hide_name_email": {
+      "title": "名前とメールアドレスを隠す",
+      "summary": "アプリ全体から表示名・メールアドレス・プロフィール画像をマスクします。",
+      "detail": "v2.38.0 で追加。画面共有、配信、ブログ用スクショ撮影などで個人アカウント情報が映り込むのを一発で防げます。",
+      "guidance": "スクショ撮影・配信・オンライン会議で画面共有する人は ON にすると超安心です。",
+      "keywords": [
+        "プライバシー",
+        "配信",
+        "スクショ",
+        "画面共有",
+        "個人情報",
+        "マスク"
+      ]
+    },
+    "account.telemetry": {
+      "title": "テレメトリ・データ収集",
+      "summary": "やり取りのログを Google のモデル評価・改善のために共有するかどうかを切り替えます。",
+      "detail": "Settings > Account 内に配置されています。OFF にすると評価・改善目的での対話ログ共有を止められます。",
+      "guidance": "機密コードや仕事のデータ、個人的なメモを扱うなら OFF にしておくのが安心です。",
+      "keywords": [
+        "学習",
+        "データ送信",
+        "プライバシー",
+        "機密",
+        "オプトアウト"
+      ]
+    },
+    "account.admin_policies": {
+      "title": "組織管理者ポリシー",
+      "summary": "企業の IT 管理者が強制適用しているロック設定や権限上限の状態です。",
+      "detail": "v2.33.0 以降、管理者はログイン・プロジェクト設定のロック、権限の上限指定、Remote Control 無効化、プラグイン制限などを一括強制できます。",
+      "guidance": "利用者側では変更不可。ロックされた項目を変えたい場合は組織の管理者へ相談が必要です。",
+      "keywords": [
+        "法人",
+        "管理者",
+        "ロック",
+        "ポリシー"
+      ]
+    },
+    "appearance.theme": {
+      "title": "カラーテーマ",
+      "summary": "アプリ全体とコードハイライトの配色を変更します。",
+      "detail": "初期値は Onyx。Nord Dark（v2.33.0+）や目に優しい Everforest Light / Dark なども選べます。Software Engineering モードではテーマカード内のコードプレビューを折りたためます。",
+      "guidance": "真っ黒な画面で目が疲れる人は Nord Dark や Everforest 系がおすすめです。",
+      "keywords": [
+        "ダークモード",
+        "ライトモード",
+        "色",
+        "配色",
+        "目"
+      ]
+    },
+    "appearance.font": {
+      "title": "UI フォント",
+      "summary": "画面の表示フォントを Google Sans / System UI / Inter から選びます。",
+      "detail": "初期値は Google Sans。System UI にすると macOS（ヒラギノ等）や Windows のネイティブフォントで表示され、日本語の見やすさが上がることがあります。",
+      "guidance": "日本語の視認性を優先するなら System UI も試す価値ありです。",
+      "keywords": [
+        "フォント",
+        "書体",
+        "日本語",
+        "文字"
+      ]
+    },
+    "appearance.font_size": {
+      "title": "文字サイズ",
+      "summary": "UI 全体のフォントサイズを 12px / 14px / 16px の3段階から選びます。",
+      "detail": "OS 側の拡大率を変えずに、サイドバーや会話の文字サイズだけを調整できます。",
+      "guidance": "標準は 14px。高解像度モニターや目が疲れやすい場合は 16px が楽です。",
+      "keywords": [
+        "文字の大きさ",
+        "拡大",
+        "読みやすい"
+      ]
+    },
+    "appearance.conversation_width": {
+      "title": "会話エリアの幅",
+      "summary": "チャット表示を中央寄せにするか、画面いっぱいに広げる（Fill）かを選びます。",
+      "detail": "Fill にすると広いコード差分や Markdown の表が折り返されにくくなり、一気に読みやすくなります。",
+      "guidance": "広めのモニターでコードや表を多く見るなら Fill がおすすめです。",
+      "keywords": [
+        "横幅",
+        "全幅",
+        "表",
+        "見やすい"
+      ]
+    },
+    "appearance.conversation_steps": {
+      "title": "ツール実行ステップの表示",
+      "summary": "会話スレッド内の折りたたみ式ツール実行ログ（Worked for…）の表示有無を切り替えます。",
+      "detail": "Software Engineering レイアウト時のみ表示されます（Knowledge Work では自動的に1行の進捗表示に簡略化されます）。",
+      "guidance": "エージェントが裏で何を叩いたか確認したい開発時は ON、文章だけすっきり読みたいなら OFF。",
+      "keywords": [
+        "ステップ",
+        "ログ",
+        "ツール実行",
+        "すっきり"
+      ]
+    },
+    "appearance.context_quota_indicator": {
+      "title": "入力欄のコンテキスト＆クォータ表示",
+      "summary": "メッセージ入力欄の中に、現在のコンテキスト消費量と残りクォータを常時表示します。",
+      "detail": "v2.38.0 で個人プラン向けに新設（初期値 OFF）。Advanced Settings 側からも切り替えられます。",
+      "guidance": "ON がおすすめ！会話が長くなりすぎたタイミングやクォータ残量が一目でわかります。",
+      "keywords": [
+        "コンテキスト",
+        "トークン",
+        "残量",
+        "クォータ",
+        "上限"
+      ]
+    },
+    "appearance.screen_reader": {
+      "title": "スクリーンリーダーモード",
+      "summary": "VoiceOver などの読み上げソフト向けに、スイッチ名や状態通知の読み上げ精度を強化します。",
+      "detail": "Appearance > Accessibility 内にあります。",
+      "guidance": "読み上げ支援機能を使っている場合に ON にします。",
+      "keywords": [
+        "アクセシビリティ",
+        "読み上げ",
+        "voiceover"
+      ]
+    },
+    "models.gemini_api_key": {
+      "title": "個人 Gemini API キー",
+      "summary": "Antigravity のプラン枠ではなく、自分の Google AI Studio の API キー課金でローカル会話を動かします。",
+      "detail": "v2.38.0 で個人アカウント限定追加（Workspace / Enterprise / Pay-As-You-Go は非対応）。キーを貼って Enter → Relaunch で有効化。有効中は常に API キーがプラン枠より優先され、戻すにはゴミ箱アイコンで削除して再起動が必要です。",
+      "guidance": "自分の Gemini API 課金に切り替えたい明確な理由があるときだけ設定してください。",
+      "keywords": [
+        "apiキー",
+        "課金",
+        "ai studio",
+        "枠",
+        "持ち込み"
+      ]
+    },
+    "models.quota": {
+      "title": "モデル利用クォータ",
+      "summary": "5時間枠・週間枠の残り利用量を確認できるゲージです。",
+      "detail": "Settings > Models 内の読み取り専用メーターです。",
+      "guidance": "重い並列作業や /swarm を回す前に残量をチェックするのに使えます。",
+      "keywords": [
+        "残量",
+        "制限",
+        "上限",
+        "週間"
+      ]
+    },
+    "models.credit_overages": {
+      "title": "AI クレジット超過利用",
+      "summary": "プラン標準枠を使い切ったあとに、追加クレジットを消費して続行できるか切り替えます。",
+      "detail": "ON にすると上限で止まらなくなりますが、追加クレジットが消費されます。",
+      "guidance": "予算を厳密に守りたいなら OFF、作業を絶対に止めたくないときだけ ON にしてください。",
+      "keywords": [
+        "クレジット",
+        "超過",
+        "課金",
+        "上限突破"
+      ]
+    },
+    "models.orchestrator_settings": {
+      "title": "オーケストレーター ＆ 実行モデル設定",
+      "summary": "計画役（Orchestrator）と作業役（Executor）の標準モデルおよび思考の深さ（Thinking Effort）を設定します。",
+      "detail": "Google AI Pro / Ultra 向け。v2.35.0 以降は速度と品質のバランスを取るため、初期値が最高ではなく High thinking effort に調整されています。",
+      "guidance": "普段は初期値（High）で十分優秀。超難問の設計時だけ思考レベルを上げると効率的です。",
+      "keywords": [
+        "モデル",
+        "思考",
+        "計画",
+        "pro",
+        "ultra"
+      ]
+    },
+    "browser.open_links_in": {
+      "title": "リンクを開くブラウザ",
+      "summary": "チャット内のリンクをクリックしたとき、内蔵ブラウザで開くか普段の外部ブラウザで開くか選びます。",
+      "detail": "初期値は内蔵ブラウザ（サイドパネル横並び表示）。リンクを右クリックすればその場でもう一方を選べます。",
+      "guidance": "作業画面を離れず見たいなら内蔵ブラウザ、ログイン情報や拡張機能を使いたいなら外部ブラウザが便利です。",
+      "keywords": [
+        "リンク",
+        "外部ブラウザ",
+        "brave",
+        "chrome",
+        "safari"
+      ]
+    },
+    "browser.download_location": {
+      "title": "ダウンロード保存先",
+      "summary": "内蔵ブラウザでダウンロードしたファイルの保存フォルダを指定します。",
+      "detail": "初期値は ~/Downloads。Change… で任意フォルダへ変更、Reset で元に戻せます。",
+      "guidance": "普段は初期値でOK。エージェント用の保存先を分けたいときだけ変更します。",
+      "keywords": [
+        "ダウンロード",
+        "保存先",
+        "フォルダ"
+      ]
+    },
+    "browser.browsing_history": {
+      "title": "閲覧履歴の消去",
+      "summary": "内蔵ブラウザの訪問 URL 履歴とアドレスバー補完候補を削除します。",
+      "detail": "普段使っている外部ブラウザの履歴には影響せず、Antigravity 内蔵ブラウザ分だけを消去します。",
+      "guidance": "デモ前や検証URLを掃除したいときに Clear を押します。",
+      "keywords": [
+        "履歴",
+        "消去",
+        "削除",
+        "プライバシー"
+      ]
+    },
+    "browser.cookies_site_data": {
+      "title": "Cookie ＆ 内蔵ブラウザデータ管理",
+      "summary": "内蔵ブラウザの Cookie をサイト別に一覧・個別削除、または全消去します。",
+      "detail": "v2.38.0 で追加。内蔵ブラウザは Antigravity アカウントごとに独立したログイン状態を保持するため、特定の管理画面だけログアウトしたいときに使えます。",
+      "guidance": "本番の管理画面にログインして作業した後は、念のため該当サイトの Cookie を消すと安全です。",
+      "keywords": [
+        "クッキー",
+        "ログイン",
+        "セッション",
+        "消去",
+        "セキュリティ"
+      ]
+    },
+    "browser.actuation_rules": {
+      "title": "ブラウザ自動操作ルール",
+      "summary": "ブラウザ・サブエージェントが開いてよい URL やファイル取得元を Allow / Ask / Deny で制御します。",
+      "detail": "Edit を押すと Execute URLs（自動操作対象サイト）と Download files（ダウンロード元）ごとにドメインルールを組めます。",
+      "guidance": "localhost や公式ドキュメントは Allow、決済・管理画面・不明サイトは Ask / Deny に保つのが安全です。",
+      "keywords": [
+        "自動操作",
+        "ドメイン",
+        "許可",
+        "ブロック",
+        "セキュリティ"
+      ]
+    },
+    "browser.js_execution_policy": {
+      "title": "ブラウザ内 JavaScript 実行ポリシー",
+      "summary": "Chrome DevTools MCP 経由のブラウザエージェントがページ内で任意 JS を実行してよいか制御します。",
+      "detail": "Chrome DevTools MCP 利用時のみ表示されます（個人向け内蔵ブラウザエージェント時は任意 JS 実行を使わないため非表示）。Request Review / Always Proceed / Disabled の3択。",
+      "guidance": "安全のため Request Review か Disabled を推奨。ローカル開発検証時のみ緩和してください。",
+      "keywords": [
+        "javascript",
+        "スクリプト",
+        "chrome",
+        "devtools",
+        "危険"
+      ]
+    },
+    "application.enable_remote_control": {
+      "title": "リモートコントロールを有効化",
+      "summary": "手元の Mac/PC で動く Antigravity をスマホや別PCのブラウザ（antigravity.google.com）から遠隔操作できるようにします。",
+      "detail": "VPN やポート開放不要で、同じ Google アカウントでログインするだけで接続可能。ホストPCがスリープすると切断されます。",
+      "guidance": "iPhone / Android から進捗確認や承認をしたい場合は ON にします。",
+      "keywords": [
+        "スマホ",
+        "モバイル",
+        "iphone",
+        "android",
+        "遠隔操作",
+        "リモート"
+      ]
+    },
+    "application.device_name": {
+      "title": "リモート識別デバイス名",
+      "summary": "Remote Control の接続先一覧に表示されるこの PC の名前を設定します。",
+      "detail": "内部的には remoteControlHostname として保存され、CLI デーモン側の名前とは独立しています。",
+      "guidance": "複数台 PC がある人は「mac-studio」「laptop」など見分けやすい名前にしておくと迷いません。",
+      "keywords": [
+        "ホスト名",
+        "マシン名",
+        "リモート",
+        "切替"
+      ]
+    },
+    "application.keep_awake": {
+      "title": "PC をスリープさせない",
+      "summary": "エージェント稼働中やリモート操作中にホスト PC がスリープして切断されるのを防ぎます。",
+      "detail": "PC がスリープすると Remote Control やバックグラウンド作業が止まってしまいます。",
+      "guidance": "スマホから遠隔操作する人や、長時間の自動作業を走らせる人は ON（電源接続時）がおすすめです。",
+      "keywords": [
+        "スリープ",
+        "省電力",
+        "切断",
+        "スマホ",
+        "長時間"
+      ]
+    },
+    "application.run_in_background": {
+      "title": "バックグラウンド常駐",
+      "summary": "Antigravity のウィンドウを閉じても裏でエージェントホストを動かし続けます。",
+      "detail": "定期実行（Automations）や Remote Control をウィンドウ非表示のまま維持できます。",
+      "guidance": "リモート操作や定期実行を使うなら ON、メモリを節約したいなら OFF。",
+      "keywords": [
+        "常駐",
+        "裏",
+        "メモリ",
+        "閉じる"
+      ]
+    },
+    "application.auto_updates": {
+      "title": "アップデートの自動確認",
+      "summary": "Antigravity の新バージョンを自動でチェックします。",
+      "detail": "Antigravity は毎週レベルで機能追加やセキュリティ修正が入ります。",
+      "guidance": "サンドボックスや権限まわりの修正を取り逃さないよう ON 推奨です。",
+      "keywords": [
+        "更新",
+        "アップデート",
+        "最新"
+      ]
+    },
+    "shortcuts.search_and_nav": {
+      "title": "ナビゲーション＆操作ショートカット",
+      "summary": "設定を開く（Cmd+,）、サイドパネルターミナル（Cmd+J）、ピン留め、Automations 等のキーをカスタマイズします。",
+      "detail": "設定画面内で Cmd+F / Ctrl+F を押すと検索欄に即フォーカスします。v2.35.0 で Automations の既定 Cmd+U が解除され、自由に割り当て可能になりました。",
+      "guidance": "まずは Cmd+,（設定）と Cmd+J（ターミナル）を覚えるだけで快適度が上がります。",
+      "keywords": [
+        "ショートカット",
+        "キーバインド",
+        "検索",
+        "操作"
+      ]
+    },
+    "shortcuts.submit_prompt": {
+      "title": "プロンプト送信ショートカット",
+      "summary": "Enter を使わずに下書きや音声入力済みプロンプトを送信するための専用キーを割り当てられます。",
+      "detail": "音声入力の完了直後や改行多用スタイルと相性が良い任意キーバインドです。",
+      "guidance": "音声入力をよく使う人や Enter 送信を切った人におすすめ。",
+      "keywords": [
+        "送信",
+        "音声入力",
+        "キー"
+      ]
+    },
+    "shortcuts.voice_mute": {
+      "title": "音声モードのミュートショートカット",
+      "summary": "自分のマイク（Option+M）とエージェント音声（Shift+Option+M）を瞬時にミュートします。",
+      "detail": "Settings > Shortcuts > Conversation 内に Mute Voice Mic / Mute Voice Speaker として登録されています。",
+      "guidance": "他の入力と衝突しなければ初期値のままで使いやすいです。",
+      "keywords": [
+        "ミュート",
+        "消音",
+        "マイク",
+        "音声"
+      ]
+    },
+    "feedback.send_report": {
+      "title": "フィードバック送信",
+      "summary": "バグ報告や機能要望（公式の多言語UI対応リクエストなど！）を Google チームへ送るフォームです。",
+      "detail": "Settings の最下部（Miscellaneous）にあります。",
+      "guidance": "公式に日本語UI対応を要望したいときはここから送れます。",
+      "keywords": [
+        "要望",
+        "バグ",
+        "多言語",
+        "報告"
+      ]
+    },
+    "project.folders_worktree": {
+      "title": "フォルダと Worktree",
+      "summary": "対象フォルダを直接編集する（Local）か、独立した Git worktree で並列作業するかを選びます。",
+      "detail": "Worktree を使うと複数エージェントが同じリポジトリ上で衝突せず別ブランチを進められます。Knowledge Work レイアウトでは確認なしで Local 動作になります。",
+      "guidance": "通常の単発作業は Local、複数エージェント並列コーディングには Worktree が強力です。",
+      "keywords": [
+        "フォルダ",
+        "ブランチ",
+        "git",
+        "並列"
+      ]
+    },
+    "project.environment_setup": {
+      "title": "環境セットアップ手順",
+      "summary": "リモート／クラウド環境でリポジトリをクローンした直後に自動実行される準備スクリプトです。",
+      "detail": "v2.33.0 以降、プロジェクト設定内で Environment として表示されます。依存パッケージ導入などを自動化します。",
+      "guidance": "何度走らせても壊れない軽量スクリプトにし、APIキー等の秘密情報は絶対に直書きしないでください。",
+      "keywords": [
+        "初期化",
+        "リモート",
+        "クラウド",
+        "スクリプト"
+      ]
+    },
+    "project.ssh_host": {
+      "title": "SSH ホスト接続",
+      "summary": "OpenSSH 経由でリモートの 64bit Linux マシンを Antigravity ウィンドウから直接操作します。",
+      "detail": "~/.ssh/config の Host エイリアスを読み込み、リモートサーバーを自動導入します。ウィンドウを閉じてもリモート側でエージェントは動き続けます。",
+      "guidance": "高性能な Linux 開発機がある場合に最適。SSH 設定ファイルは chmod 600 権限が必要です。",
+      "keywords": [
+        "ssh",
+        "linux",
+        "リモート",
+        "サーバー"
+      ]
+    },
+    "project.permission_preset": {
+      "title": "プロジェクト別の権限プリセット",
+      "summary": "グローバルの権限プリセットを、このプロジェクトだけ個別に上書きします。",
+      "detail": "初期値は Inherit Global（全体設定を継承）。チャット入力欄の権限ピッカーからも切り替えでき、Use Global Settings で上書きを解除できます。",
+      "guidance": "本番リポジトリは Request Review / Default で厳しめに、実験用リポジトリだけ Auto にする使い分けが鉄板です。",
+      "keywords": [
+        "個別設定",
+        "上書き",
+        "継承",
+        "セキュリティ"
+      ]
+    },
+    "project.legacy_overrides": {
+      "title": "プロジェクト別・旧権限上書き",
+      "summary": "プロジェクト単位でコマンド自動実行・フォルダ外アクセス・サンドボックスを上書きします。",
+      "detail": "Business / Enterprise 向け旧権限 UI で表示。組織管理者が決めたセキュリティ上限を超える緩和はできません。",
+      "guidance": "重要リポジトリだけ個別に厳格化したいときに使います。",
+      "keywords": [
+        "法人",
+        "上書き",
+        "サンドボックス"
+      ]
+    },
+    "project.permission_grants": {
+      "title": "プロジェクト固有の許可・拒否ルール",
+      "summary": "このプロジェクトの中だけで効く Deny / Ask / Allow ルールを設定します。",
+      "detail": "特定の開発プロジェクト専用のテストコマンド等を、PC 全体に広げずここだけ許可したいときに便利です。Knowledge Work では Advanced Settings 内に折りたたまれます。",
+      "guidance": "リポジトリ固有のコマンド許可は Global ではなく必ずこちらに入れるのが安全です。",
+      "keywords": [
+        "許可リスト",
+        "個別ルール",
+        "プロジェクト限定"
+      ]
+    },
+    "project.customizations_view": {
+      "title": "プロジェクト有効カスタマイズ一覧",
+      "summary": "このプロジェクトに適用されているグローバル＋ローカルのスキル・ルール・MCP・プラグインを確認します。",
+      "detail": "注意：インストールや有効化・編集そのものは Settings ではなく、メイン画面左サイドバーの「Customizations」から行います。",
+      "guidance": "「どのスキルやルールが効いているか」を確認したいときの参照場所です。",
+      "keywords": [
+        "スキル",
+        "ルール",
+        "mcp",
+        "プラグイン"
+      ]
+    },
+    "standalone.scratch_behavior": {
+      "title": "プロジェクト外会話の挙動",
+      "summary": "プロジェクトを選ばず始めた会話は一時スクラッチフォルダで動き、独立した権限設定を持てます。",
+      "detail": "特定リポジトリに紐づかないため、既存のコードベースを汚さず単発の相談や試作ができます。実行ポリシーや権限も個別に上書き可能です。",
+      "guidance": "ちょっとした調査やプロトタイプ試作を安全に試す場所として便利です。",
+      "keywords": [
+        "スクラッチ",
+        "単発",
+        "プロジェクト外",
+        "試作"
+      ]
+    },
+    "general.queued_messages": {
+      "title": "待機メッセージの送信",
+      "summary": "エージェント稼働中に追加メッセージを送ったときの配信タイミングを設定します。",
+      "detail": "Queue は現在のターンが終わるまで待機してから送信。Send Immediately（MESSAGE_DELIVERY_STRATEGY_NEXT_INVOCATION）は稼働中のターンへ即座に割り込んで軌道修正します。",
+      "guidance": "作業中にすぐ軌道修正したいなら Send Immediately、順番にこなしてほしいなら Queue が便利です。",
+      "keywords": [
+        "キュー",
+        "割り込み",
+        "即送信",
+        "追加メッセージ"
+      ]
+    }
+  },
+  "recipes": {
+    "safe-starter": {
+      "title": "迷ったらこれ：安全スタート設定",
+      "summary": "初めて Antigravity を開いたときに、意図しないファイル改変やデータ流出を防ぎつつ始める鉄板構成です。",
+      "steps": [
+        "執筆・調べ物中心なら Knowledge Work、開発中心なら Software Engineering を選択。",
+        "Permission Preset は Default のままにし、OS サンドボックス保護を有効に保つ。",
+        "Enable Telemetry を確認し、仕事やプライベート情報があるなら OFF にする。",
+        "Browser Actuation Rules は初期値の Ask を維持し、勝手なサイト操作を防ぐ。"
+      ]
+    },
+    "balanced-daily": {
+      "title": "普段使いの快適バランス型",
+      "summary": "安全ガードは残しつつ、毎回の承認クリックや誤送信ストレスをぐっと減らす実用セットです。",
+      "steps": [
+        "Permission Preset を Auto にすると、サンドボックス外の安全な可逆コマンドも自動判定でスムーズに動く。",
+        "日本語入力の誤送信を防ぐため、Input Box の送信キーを Cmd+Enter / Ctrl+Enter に変更。",
+        "Message Box Context & Quota Indicator（v2.38.0+）を ON にして、入力欄で残量を常に確認。",
+        "Open Links In は Built-in Browser にして、会話の横でサッとプレビュー。"
+      ]
+    },
+    "privacy-streaming": {
+      "title": "プライバシー ＆ 画面共有・配信ガード",
+      "summary": "スクショ撮影・配信・オンライン会議や機密案件の前に、情報漏えいリスクを一括で潰すセットです。",
+      "steps": [
+        "Hide name and email（v2.38.0+）を ON にして、名前・メール・アイコンを全画面マスク。",
+        "Enable Telemetry を OFF にして対話ログの共有を停止。",
+        "Permission Preset を Request Review または Default に保つ。",
+        "Cookies & Built-in Browser Data を点検し、ログイン済みの本番サイト情報を削除。"
+      ]
+    },
+    "mobile-remote": {
+      "title": "スマホ・外出先から遠隔操作セット",
+      "summary": "iPhone / Android のブラウザから antigravity.google.com 経由で手元 PC を安定操作する設定です。",
+      "steps": [
+        "Settings > Application の Enable Remote Control を ON にする。",
+        "接続先一覧で見分けやすい Device Name を設定する。",
+        "離席中にスリープ切断されないよう Keep Computer Awake を ON にする。",
+        "ウィンドウを閉じても繋がるよう Run in Background を ON にしておく。",
+        "承認待ちを見逃さないよう System Notifications を ON に保つ。"
+      ]
+    },
+    "power-autonomous": {
+      "title": "自律開発パワーユーザー構成",
+      "summary": "危険な Turbo に頼らず、安全柵を張ったうえで並列・高速開発を回す上級者セットです。",
+      "steps": [
+        "Software Engineering レイアウトにして差分・Worktree・詳細ルールをすべて表示。",
+        "Turbo ではなく Auto プリセットを使い、破壊的操作は必ず確認で止める。",
+        "Permission Rules に本番デプロイや強制削除の明示的な Deny ルールを追加。",
+        "Orchestrator Settings が High thinking effort（Pro/Ultra）になっているか確認。",
+        "複数エージェント並列作業時はプロジェクトの Folders を Worktree モードで運用。"
+      ]
+    }
+  }
+}

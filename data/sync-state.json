@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 1,
+  "lastSyncedAt": "2026-12-06T15:09:40.680Z",
+  "detectedAppVersion": "v2.38.0",
+  "recentAppVersions": [
+    "v2.38.0",
+    "v2.37.0",
+    "v2.36.0",
+    "v2.35.2",
+    "v2.35.1",
+    "v2.35.0",
+    "v2.34.0",
+    "v2.33.0"
+  ],
+  "totalSources": 11,
+  "succeededSources": 11,
+  "changedCount": 0,
+  "changedSources": [],
+  "unmatchedChangelogCandidates": [
+    {
+      "version": "v2.38.0",
+      "pathHint": "Settings",
+      "summary": "Updated Cmd+F on macOS and Ctrl+F on Windows and Linux inside Settings to focus the search box and select any existing query so you can start typing immediately.",
+      "matchedCatalog": false
+    },
+    {
+      "version": "v2.38.0",
+      "pathHint": "Settings",
+      "summary": "Fixed an issue where saving settings on a scheduled automation that runs a custom command could overwrite its command arguments.",
+      "matchedCatalog": false
+    }
+  ],
+  "recentSettingChanges": [
+    {
+      "version": "v2.38.0",
+      "pathHint": "Settings under Account to mask your display name",
+      "summary": "Added a Hide name and email toggle in Settings under Account to mask your display name, email address, and profile photo across Antigravity when screen-sharing or streaming.",
+      "matchedCatalog": true
+    },
+    {
+      "version": "v2.38.0",
+      "pathHint": "Settings under Appearance and Advanced Settings",
+      "summary": "Added a toggle for the message box context and quota indicator in Settings under Appearance and Advanced Settings. The toggle is available by default on personal plans and stays off until you enable it.",
+      "matchedCatalog": true
+    },
+    {
+      "version": "v2.38.0",
+      "pathHint": "Settings under Browser for listing cookies by site",
+      "summary": "Added support in Settings under Browser for listing cookies by site, deleting cookies for an individual site, and clearing all built-in browser data for the signed-in account.",
+      "matchedCatalog": true
+    },
+    {
+      "version": "v2.38.0",
+      "pathHint": "Settings",
+      "summary": "Updated Cmd+F on macOS and Ctrl+F on Windows and Linux inside Settings to focus the search box and select any existing query so you can start typing immediately.",
+      "matchedCatalog": false
+    },
+    {
+      "version": "v2.38.0",
+      "pathHint": "Settings under Account and in the license picker instead of internal project IDs",
+      "summary": "Updated Workspace and Gemini Enterprise SaaS licenses to display your owning organization's name in Settings under Account and in the license picker instead of internal project IDs.",
+      "matchedCatalog": true
+    },
+    {
+      "version": "v2.38.0",
+      "pathHint": "Settings",
+      "summary": "Fixed an issue where saving settings on a scheduled automation that runs a custom command could overwrite its command arguments.",
+      "matchedCatalog": false
+    },
+    {
+      "version": "v2.35.0",
+      "pathHint": "Settings > Models now start at High thinking effort when available instead of the highest a",
+      "summary": "Default Orchestrator and Executor models in Settings > Models now start at High thinking effort when available instead of the highest available effort level.",
+      "matchedCatalog": true
+    },
+    {
+      "version": "v2.35.0",
+      "pathHint": "Settings",
+      "summary": "The Other License auto-assign screen now suggests your discoverable Google Cloud projects in a searchable dropdown during onboarding and in Settings.",
+      "matchedCatalog": true
+    },
+    {
+      "version": "v2.35.0",
+      "pathHint": "Settings > Shortcuts",
+      "summary": "Unbound the default Cmd+U (Ctrl+U on Windows and Linux) shortcut for Automations; you can still assign a custom shortcut in Settings > Shortcuts.",
+      "matchedCatalog": true
+    },
+    {
+      "version": "v2.34.0",
+      "pathHint": "Settings > General > Input Box",
+      "summary": "You can now choose whether Enter or Ctrl+Enter (Cmd+Enter on macOS) sends messages under Settings > General > Input Box.",
+      "matchedCatalog": true
+    },
+    {
+      "version": "v2.34.0",
+      "pathHint": "Settings > Shortcuts was cut off on the sides",
+      "summary": "Fixed an issue where the focus outline around the search bar in Settings > Shortcuts was cut off on the sides.",
+      "matchedCatalog": true
+    },
+    {
+      "version": "v2.34.0",
+      "pathHint": "Settings > General could show an empty Advanced Settings toggle when no nested options were",
+      "summary": "Fixed an issue where Settings > General could show an empty Advanced Settings toggle when no nested options were visible.",
+      "matchedCatalog": true
+    },
+    {
+      "version": "v2.33.0",
+      "pathHint": "Settings > Appearance",
+      "summary": "You can now choose the Nord dark theme and matching syntax palette in Settings > Appearance.",
+      "matchedCatalog": true
+    },
+    {
+      "version": "v2.33.0",
+      "pathHint": "Settings",
+      "summary": "Business and enterprise accounts can now use /swarm and open UI plugin panels from the side panel, Overview, New Tab, and title bar when allowed by organization admin settings.",
+      "matchedCatalog": true
+    },
+    {
+      "version": "v2.33.0",
+      "pathHint": "Settings > Shortcuts now lists additional navigation",
+      "summary": "Settings > Shortcuts now lists additional navigation, conversation, and layout shortcuts for customization and stops showing false conflict warnings for inactive bindings.",
+      "matchedCatalog": true
+    },
+    {
+      "version": "v2.33.0",
+      "pathHint": "Settings",
+      "summary": "Device management policies in admin\\_settings.json can now lock sign-in and project settings, enforce permission ceilings, disable remote control, and restrict plugins or marketplace access.",
+      "matchedCatalog": true
+    },
+    {
+      "version": "v2.33.0",
+      "pathHint": "Settings",
+      "summary": "If you use remote agents, editing env-setup.sh now shows Saved setup routine with an Open in settings link, project setup scripts are labeled Environment, and multiple open windows share a single cloud polling loop.",
+      "matchedCatalog": true
+    },
+    {
+      "version": "v2.33.0",
+      "pathHint": "Settings",
+      "summary": "Fixed an issue where organization file-access policies reset Always Proceed terminal settings on admin-managed accounts, and where hooks or wildcard rules could bypass enforced command or outside-project file review.",
+      "matchedCatalog": true
+    }
+  ],
+  "errors": [],
+  "sources": {
+    "settings": {
+      "id": "settings",
+      "title": "Settings",
+      "url": "https://antigravity.google/docs/settings.md",
+      "htmlUrl": "https://antigravity.google/docs/settings",
+      "role": "core",
+      "bytes": 38656,
+      "sha256": "b37728f198aed83a2ea357ae5a0227950d845adbe45367b344c0fd25e7cec038",
+      "etag": "W/\"6b151183-9700\"",
+      "lastModified": "Sun, 06 Dec 2026 07:40:51 GMT",
+      "fetchedAt": "2026-12-06T15:09:40.680Z",
+      "changedFromPrevious": false,
+      "appHeadings": [
+        "Antigravity App",
+        "Settings architecture",
+        "Accessing settings",
+        "The four settings categories",
+        "Interface layout",
+        "Data collection settings"
+      ]
+    },
+    "agent-settings": {
+      "id": "agent-settings",
+      "title": "Agent settings",
+      "url": "https://antigravity.google/docs/agent-settings.md",
+      "htmlUrl": "https://antigravity.google/docs/agent-settings",
+      "role": "permissions",
+      "bytes": 8167,
+      "sha256": "70015120097468d2a35f126aba1b42e53c17bca8fd203152f09dec06a3042bbc",
+      "etag": "W/\"6b15117d-1fe7\"",
+      "lastModified": "Sun, 06 Dec 2026 07:40:45 GMT",
+      "fetchedAt": "2026-12-06T15:09:40.680Z",
+      "changedFromPrevious": false,
+      "appHeadings": [
+        "Antigravity App",
+        "Updated permission settings",
+        "Permission settings",
+        "Change your permission preset",
+        "Previous permission settings",
+        "Terminal command auto execution",
+        "Agent non-workspace file access",
+        "Terminal sandbox mode"
+      ]
+    },
+    "permissions": {
+      "id": "permissions",
+      "title": "Agent permissions",
+      "url": "https://antigravity.google/docs/permissions.md",
+      "htmlUrl": "https://antigravity.google/docs/permissions",
+      "role": "permissions",
+      "bytes": 37313,
+      "sha256": "cd67dbf46208b7921b3ed290f40fe7251e22683742b7317dcdda9a4a817433a0",
+      "etag": "W/\"6b151182-91c1\"",
+      "lastModified": "Sun, 06 Dec 2026 07:40:50 GMT",
+      "fetchedAt": "2026-12-06T15:09:40.680Z",
+      "changedFromPrevious": false,
+      "appHeadings": [
+        "Antigravity App",
+        "Updated permission settings",
+        "Permission presets",
+        "Change your permission preset",
+        "Supported actions and matching rules",
+        "Implicit permission rules",
+        "Interactive permission prompts",
+        "Terminal commands and the sandbox",
+        "Default system behaviors and guardrails",
+        "Configuration examples",
+        "Previous permission settings",
+        "Supported actions and matching rules",
+        "Implicit permission rules",
+        "Interactive permission prompts",
+        "Terminal sandboxing (preview)",
+        "Default system behaviors and guardrails",
+        "Configuration examples"
+      ]
+    },
+    "sandbox": {
+      "id": "sandbox",
+      "title": "Terminal sandbox",
+      "url": "https://antigravity.google/docs/sandbox.md",
+      "htmlUrl": "https://antigravity.google/docs/sandbox",
+      "role": "permissions",
+      "bytes": 17379,
+      "sha256": "f5da1a78ef88cf09fe7405a8ad51009a27a77d827aa6178d062f17fdf1db2492",
+      "etag": "W/\"6b151182-43e3\"",
+      "lastModified": "Sun, 06 Dec 2026 07:40:50 GMT",
+      "fetchedAt": "2026-12-06T15:09:40.680Z",
+      "changedFromPrevious": false,
+      "appHeadings": [
+        "Antigravity App",
+        "Updated permission settings",
+        "Overview",
+        "Configuration",
+        "Unsandboxed commands",
+        "Permissions integration",
+        "Previous permission settings",
+        "Overview",
+        "Configuration",
+        "Security presets",
+        "Unsandboxed commands",
+        "Permissions integration"
+      ]
+    },
+    "models": {
+      "id": "models",
+      "title": "Choose a model",
+      "url": "https://antigravity.google/docs/models.md",
+      "htmlUrl": "https://antigravity.google/docs/models",
+      "role": "models",
+      "bytes": 22206,
+      "sha256": "fbff22377543d07b79d5bd6b0f3f0ebbbcf08f5fea61d5aec065beb68eec8b4f",
+      "etag": "W/\"6b151182-56be\"",
+      "lastModified": "Sun, 06 Dec 2026 07:40:50 GMT",
+      "fetchedAt": "2026-12-06T15:09:40.680Z",
+      "changedFromPrevious": false,
+      "appHeadings": [
+        "Select a model",
+        "Reasoning model",
+        "Gemini 4 Neon",
+        "Orchestrator",
+        "Select Orchestrator",
+        "Antigravity App",
+        "Antigravity CLI",
+        "When to use Orchestrator",
+        "Bring your own Gemini API key",
+        "Configure a Gemini API key in Antigravity App",
+        "What uses your API key vs. your Antigravity plan",
+        "Key storage",
+        "Limitations",
+        "Additional models"
+      ]
+    },
+    "browser": {
+      "id": "browser",
+      "title": "Browser use",
+      "url": "https://antigravity.google/docs/browser.md",
+      "htmlUrl": "https://antigravity.google/docs/browser",
+      "role": "browser",
+      "bytes": 19258,
+      "sha256": "e24dd822931e623a2f7d34295045c11165b8d28cf299e67428bc7cccd80876d8",
+      "etag": "W/\"6b15117e-4b3a\"",
+      "lastModified": "Sun, 06 Dec 2026 07:40:46 GMT",
+      "fetchedAt": "2026-12-06T15:09:40.680Z",
+      "changedFromPrevious": false,
+      "appHeadings": [
+        "Start a browser task",
+        "Antigravity App",
+        "Ask in plain language or run `/browser`",
+        "Model usage",
+        "Antigravity CLI",
+        "Connect Chrome and run `/browser`",
+        "Watch, browse alongside, and take over",
+        "Run parallel browser tabs",
+        "Pause, take over, and sign in",
+        "Use the built-in browser manually",
+        "Permissions and safety guardrails",
+        "Configure browser settings",
+        "Built-in browser",
+        "Browser subagent",
+        "Compare browser modes across surfaces",
+        "Next steps"
+      ]
+    },
+    "remote-control": {
+      "id": "remote-control",
+      "title": "Remote Control",
+      "url": "https://antigravity.google/docs/remote-control.md",
+      "htmlUrl": "https://antigravity.google/docs/remote-control",
+      "role": "application",
+      "bytes": 13124,
+      "sha256": "6dae64784fafd221520f4a1ee78edfbd8576d7cbbd7813effe3eaec06e9907e6",
+      "etag": "W/\"6b151182-3344\"",
+      "lastModified": "Sun, 06 Dec 2026 07:40:50 GMT",
+      "fetchedAt": "2026-12-06T15:09:40.680Z",
+      "changedFromPrevious": false,
+      "appHeadings": [
+        "Antigravity App",
+        "Enabling Remote Control in the Antigravity App",
+        "Connecting from a web browser",
+        "Desktop troubleshooting",
+        "Antigravity App desktop"
+      ]
+    },
+    "voice-mode": {
+      "id": "voice-mode",
+      "title": "Voice mode",
+      "url": "https://antigravity.google/docs/voice-mode.md",
+      "htmlUrl": "https://antigravity.google/docs/voice-mode",
+      "role": "voice",
+      "bytes": 23664,
+      "sha256": "f05626279de8399afb79c4b633c8370cac32335238de1f39c158e973cffb21d7",
+      "etag": "W/\"6b151184-5c70\"",
+      "lastModified": "Sun, 06 Dec 2026 07:40:52 GMT",
+      "fetchedAt": "2026-12-06T15:09:40.680Z",
+      "changedFromPrevious": false,
+      "appHeadings": [
+        "Antigravity App"
+      ]
+    },
+    "projects": {
+      "id": "projects",
+      "title": "Projects",
+      "url": "https://antigravity.google/docs/projects.md",
+      "htmlUrl": "https://antigravity.google/docs/projects",
+      "role": "projects",
+      "bytes": 6296,
+      "sha256": "116b431a5d2e09a85113bb01765a9cad98897a62ef72780822d03cd8c54ccb00",
+      "etag": "W/\"6b151182-1898\"",
+      "lastModified": "Sun, 06 Dec 2026 07:40:50 GMT",
+      "fetchedAt": "2026-12-06T15:09:40.680Z",
+      "changedFromPrevious": false,
+      "appHeadings": [
+        "Antigravity App",
+        "What is a project?",
+        "Key differences: workspace vs. projects",
+        "Core project concepts",
+        "Folders",
+        "Worktree selection (local vs. new worktree)",
+        "Scoped settings and permissions",
+        "Workflows using projects"
+      ]
+    },
+    "ssh": {
+      "id": "ssh",
+      "title": "Connect over SSH",
+      "url": "https://antigravity.google/docs/ssh.md",
+      "htmlUrl": "https://antigravity.google/docs/ssh",
+      "role": "projects",
+      "bytes": 9991,
+      "sha256": "2bdcaba112cf4706712fba65b6c5180c5299870b4b881b68395129f8e80cbe06",
+      "etag": "W/\"6b151184-2707\"",
+      "lastModified": "Sun, 06 Dec 2026 07:40:52 GMT",
+      "fetchedAt": "2026-12-06T15:09:40.680Z",
+      "changedFromPrevious": false,
+      "appHeadings": [
+        "Choose how to work remotely",
+        "Requirements",
+        "Connect to an SSH host",
+        "Work in an SSH window",
+        "Differences from a local window",
+        "Switch windows and stop the server",
+        "Configure OpenSSH",
+        "Troubleshooting",
+        "Next steps"
+      ]
+    },
+    "changelog": {
+      "id": "changelog",
+      "title": "Changelog",
+      "url": "https://antigravity.google/docs/changelog.md",
+      "htmlUrl": "https://antigravity.google/docs/changelog",
+      "role": "changelog",
+      "bytes": 699281,
+      "sha256": "8e1ca6d2a2c5f0dc43b99def8d48692f1dfd2e01551e5558dfd94599c8948e13",
+      "etag": "W/\"6b15117f-aab91\"",
+      "lastModified": "Sun, 06 Dec 2026 07:40:47 GMT",
+      "fetchedAt": "2026-12-06T15:09:40.680Z",
+      "changedFromPrevious": false,
+      "appHeadings": [
+        "v2.38.0",
+        "v2.37.0",
+        "v2.36.0",
+        "v2.35.2",
+        "v2.35.1",
+        "v2.35.0",
+        "v2.34.0",
+        "v2.33.0"
+      ]
+    }
+  }
+}

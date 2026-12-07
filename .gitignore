@@ -1,0 +1,10 @@
+.DS_Store
+*.bak.*
+*.tmp.*
+*.restore.*
+*.log
+.env
+.env.*
+node_modules/
+raw-screenshots/
+*.raw.png

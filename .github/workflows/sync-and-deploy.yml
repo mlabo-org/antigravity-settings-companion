@@ -1,0 +1,67 @@
+name: Sync Official Antigravity Docs & Deploy Pages
+
+on:
+  schedule:
+    # Daily check at 03:00 UTC
+    - cron: '0 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: ['main']
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  sync-and-validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Fetch latest official Antigravity Markdown docs
+        run: node tools/sync-official-docs.mjs --write
+
+      - name: Validate settings schema and 5-language locales
+        run: node tools/validate-data.mjs
+
+      - name: Run automated config engine and launcher tests
+        run: node --test tools/test-config-engine.mjs
+
+      - name: Commit updated sync-state.json if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet data/sync-state.json; then
+            git add data/sync-state.json
+            git commit -m "chore(sync): update official Antigravity docs snapshot"
+            git push
+          else
+            echo "No official doc changes detected."
+          fi
+
+      - name: Upload static site artifact for GitHub Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '.'
+
+  deploy:
+    needs: sync-and-validate
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

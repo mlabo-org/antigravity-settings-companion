@@ -1,0 +1,825 @@
+{
+  "locale": "zh-CN",
+  "ui": {
+    "appTitle": "Antigravity 设置指南伴侣",
+    "appSubtitle": "Antigravity 桌面版「Settings」多语言动态镜像说明",
+    "unofficialNotice": "非官方只读伴侣工具，自动跟踪官方 Antigravity Markdown 文档。",
+    "searchPlaceholder": "搜索英文标签（如 Sandbox, Actuation）或目标（如 隐私, 手机）…",
+    "clearSearch": "清除",
+    "navSettings": "设置界面镜像",
+    "navRecipes": "场景推荐方案",
+    "navUpdates": "官方文档同步",
+    "modeBarTitle": "匹配你当前的 Antigravity 界面模式",
+    "riskFilterAll": "全部风险",
+    "riskSafe": "安全",
+    "riskCaution": "注意",
+    "riskHigh": "高风险",
+    "labelDefault": "默认值",
+    "labelOptions": "应用内选项",
+    "labelGuidance": "推荐建议",
+    "labelOfficialDoc": "官方文档",
+    "labelCopyPath": "复制路径",
+    "labelCopied": "已复制",
+    "labelEnglishLabel": "应用内英文原标签",
+    "labelAdvancedTucked": "在 Knowledge Work 布局下折叠于 Advanced Settings 中",
+    "labelAdvancedToggle": "Advanced Settings",
+    "labelShowAdvanced": "展开 Advanced Settings",
+    "labelHideAdvanced": "收起 Advanced Settings",
+    "labelUntranslated": "NEW / 未翻译",
+    "labelOpenShortcut": "在 Antigravity 中打开",
+    "labelSyncButton": "同步官方文档",
+    "labelSyncModalTitle": "官方文档自动追随与按需获取",
+    "labelSyncNow": "立即获取最新官方文档",
+    "labelSyncing": "正在获取官方文档…",
+    "labelSyncLocalReady": "已连接本地同步服务器：可直接从 antigravity.google/docs/*.md 拉取最新内容。",
+    "labelSyncStaticNote": "静态托管模式：antigravity.google 未返回 CORS 头，浏览器无法直接跨域读取。请重新加载仓库快照、配置下方可选代理 URL，或在本地运行内置同步 CLI（--serve）。",
+    "labelProxyUrl": "可选 CORS 代理前缀（例如 https://your-worker.example/?url=）",
+    "labelSaveProxy": "保存代理",
+    "labelTestProxy": "通过代理获取",
+    "labelReloadBundle": "重新加载内置快照",
+    "labelLastSynced": "上次同步时间",
+    "labelDetectedVersion": "检测到的 App 版本",
+    "labelSourcesTracked": "跟踪的官方文档数",
+    "labelChangelogFeed": "官方 Changelog 中的最新设置变更",
+    "labelCatalogMatched": "已收录镜像",
+    "labelCatalogUnmatched": "待核对候选",
+    "labelJumpToSetting": "在镜像中定位",
+    "labelNoResults": "当前模式或搜索条件下没有匹配的设置项。",
+    "labelResetFilters": "重置搜索与筛选",
+    "labelShowAllModesHint": "部分选项可能因当前选择的布局、账号类型或 Remote Agents 模式而被隐藏。",
+    "labelThemeSystem": "自动",
+    "labelThemeLight": "浅色",
+    "labelThemeDark": "深色",
+    "labelLangSystem": "自动",
+    "labelMobileMenu": "菜单",
+    "labelClose": "关闭",
+    "labelItemsCount": "项",
+    "labelHiddenByMode": "项因当前模式隐藏",
+    "navConfig": "我的配置诊断",
+    "labelCurrentValue": "当前实际值",
+    "labelConfigTitle": "本地配置诊断与安全选择性应用",
+    "labelConfigSubtitle": "只读解析本地 ~/.gemini/config/config.json，在设置镜像中叠加显示当前值，并支持白名单安全项的自动备份与差异预览应用。",
+    "labelLoadLocalConfig": "读取本地 ~/.gemini/config/config.json（只读）",
+    "labelUploadConfigFile": "选择 config.json 文件（仅本地浏览器处理）",
+    "labelClearLoadedConfig": "清除已加载快照",
+    "labelConfigLoaded": "已加载配置快照",
+    "labelConfigNotLoaded": "尚未加载 config.json。加载后将在设置镜像卡片中显示你当前的实际配置。",
+    "labelSafeApplyTitle": "选择性补丁生成器（仅限已验证安全键）",
+    "labelSafeApplyNote": "未知键、plugins、sidecars 和权限规则均原样保留；写入前必然生成带时间戳的 .bak 备份。",
+    "labelWriteLockedNote": "当前为只读安全模式。可预览差异并复制下方 CLI 命令应用，或使用 --enable-write 重启本地服务器。",
+    "labelWriteEnabledNote": "已启用受保护写入模式（--enable-write + CSRF 令牌）。请确认差异后再应用。",
+    "labelPreviewDiff": "预览差异",
+    "labelApplyNow": "备份并应用所选项",
+    "labelCopyCliCmd": "复制 CLI 命令",
+    "labelDetectedKeysCount": "检测到的 userSettings 键数",
+    "labelUnchanged": "无变更",
+    "labelDiffPreview": "变更预览（修改前 → 修改后）",
+    "labelRestartHint": "提示：如果修改项未热重载生效，请重启 Antigravity 应用。",
+    "labelLearnMore": "了解更多",
+    "labelAdvancedRow": "高级",
+    "labelSearchShort": "搜索设置",
+    "labelGeneralSubtitle": "配置代理执行、排队消息发送与权限策略。",
+    "labelClickForGuide": "点击条目展开详细说明与官方文档链接"
+  },
+  "modes": {
+    "layout": {
+      "label": "界面布局",
+      "options": {
+        "software-engineering": "Software Engineering",
+        "knowledge-work": "Knowledge Work"
+      }
+    },
+    "account": {
+      "label": "账号类型",
+      "options": {
+        "personal": "个人 Google 账号",
+        "enterprise": "企业 / Workspace"
+      }
+    },
+    "remoteAgents": {
+      "label": "Remote Agents",
+      "options": {
+        "disabled": "仅本地",
+        "enabled": "已启用远程代理"
+      }
+    }
+  },
+  "scopes": {
+    "global": "设置",
+    "project": "项目",
+    "standalone": "非项目对话",
+    "footer": "账号"
+  },
+  "tabs": {
+    "general": "常规",
+    "account": "账号",
+    "appearance": "外观",
+    "models": "模型",
+    "browser": "浏览器",
+    "application": "应用",
+    "shortcuts": "快捷键",
+    "feedback": "发送反馈",
+    "project-folders": "文件夹与环境",
+    "project-permissions": "代理与权限",
+    "project-customizations": "自定义项概览",
+    "standalone-settings": "对话",
+    "notifications": "通知",
+    "environment": "环境"
+  },
+  "sections": {
+    "interface-layout-sec": "界面布局",
+    "global-permissions-sec": "全局权限",
+    "input-box-sec": "输入框",
+    "voice-mode-sec": "语音模式",
+    "notifications-sec": "通知",
+    "developer-advanced-sec": "开发者与高级设置",
+    "account-profile-sec": "账号与许可",
+    "appearance-visual-sec": "主题与字体",
+    "appearance-chat-sec": "对话显示与无障碍",
+    "models-apikey-sec": "API 密钥",
+    "models-quota-sec": "模型配额与编排器",
+    "browser-builtin-sec": "内置浏览器",
+    "browser-subagent-sec": "浏览器子代理",
+    "app-remote-sec": "远程控制",
+    "app-runtime-sec": "桌面运行与更新",
+    "shortcuts-main-sec": "键盘快捷键",
+    "feedback-sec": "反馈",
+    "project-folders-sec": "文件夹与远程主机",
+    "project-perms-sec": "单项目权限覆盖",
+    "project-custom-sec": "已启用的自定义项",
+    "standalone-sec": "项目外独立对话"
+  },
+  "items": {
+    "general.interface_layout": {
+      "title": "界面布局切换",
+      "summary": "在精简的 Knowledge Work 界面与完整的 Software Engineering 开发者界面之间切换。",
+      "detail": "不会改变底层模型、技能或权限，仅控制是否展示 Git worktree、代码差异、终端和高级设置。无需重启立即生效，仅限个人 Google 账号。",
+      "guidance": "写作和调研选 Knowledge Work，写代码看 Diff 和终端选 Software Engineering。",
+      "keywords": [
+        "简洁",
+        "开发者",
+        "布局",
+        "隐藏代码"
+      ]
+    },
+    "general.permission_preset": {
+      "title": "权限预设（命令与文件执行安全级别）",
+      "summary": "控制代理执行终端命令、读写文件、调用 MCP 与访问网页时的全局审批与沙箱级别。",
+      "detail": "Request Review 关闭沙箱并每次询问；Default 在系统终端沙箱内自动运行、沙箱外询问；Auto 在沙箱内自动运行并自动判断沙箱外安全可逆命令；Turbo 取消所有询问与隔离。",
+      "guidance": "新手从 Default 起步，日常开发推荐 Auto，非隔离环境切勿开启 Turbo。",
+      "keywords": [
+        "安全",
+        "审批",
+        "沙箱",
+        "自动执行",
+        "权限"
+      ]
+    },
+    "general.remote_permissions": {
+      "title": "远程代理权限",
+      "summary": "专门应用于云端 Remote Agents 的全局权限策略。",
+      "detail": "Remote Agents 运行在 Google 托管的隔离云环境中，因此拥有独立的 Permissions > Remote 配置，默认值为 Always Proceed。",
+      "guidance": "隔离云端保持默认即可；连接敏感仓库时可改为 Request Review。",
+      "keywords": [
+        "云端",
+        "远程",
+        "权限"
+      ]
+    },
+    "general.permission_rules": {
+      "title": "精细权限规则（Deny / Ask / Allow）",
+      "summary": "自定义拒绝、询问和放行规则，优先级永远高于权限预设。",
+      "detail": "冲突时严格遵循 Deny > Ask > Allow，覆盖 read_file、write_file、read_url、execute_url、download_url、command 和 mcp。在 Knowledge Work 中收纳于 Advanced Settings。",
+      "guidance": "将危险命令（如删除或生产发布）加入 Deny，把常用只读命令加入 Allow。",
+      "keywords": [
+        "白名单",
+        "黑名单",
+        "规则",
+        "命令"
+      ]
+    },
+    "general.legacy_terminal_execution": {
+      "title": "终端命令自动执行（企业版旧界面）",
+      "summary": "控制 Shell 命令是每次审核、仅在沙箱内执行，还是始终自动执行。",
+      "detail": "企业与 Gemini Enterprise 账号显示此设置以替代新权限预设。Proceed in Sandbox 仅在隔离环境中免确认运行。",
+      "guidance": "推荐选择 Proceed in Sandbox 兼顾安全与效率。",
+      "keywords": [
+        "企业",
+        "终端",
+        "命令",
+        "自动"
+      ]
+    },
+    "general.legacy_non_workspace_access": {
+      "title": "工作区外文件访问（企业版旧界面）",
+      "summary": "控制代理是否可以读写当前项目文件夹之外的本地文件。",
+      "detail": "默认仅允许访问项目目录和 ~/.gemini/antigravity/。开放访问可能暴露个人敏感文件。",
+      "guidance": "保持 Always Ask 或 Always Deny 以防误改项目外文件。",
+      "keywords": [
+        "文件",
+        "目录外",
+        "企业",
+        "隐私"
+      ]
+    },
+    "general.legacy_sandbox_mode": {
+      "title": "终端沙箱模式（企业版旧界面）",
+      "summary": "通过操作系统级沙箱隔离代理运行的 Shell 命令。",
+      "detail": "在 macOS 使用 Seatbelt、Linux 使用 Namespaces、Windows 使用 AppContainer，默认屏蔽 ~/.ssh、.env 等敏感路径及未授权联网。",
+      "guidance": "除非特定本地工具无法在沙箱内运行，否则请始终保持开启。",
+      "keywords": [
+        "沙箱",
+        "隔离",
+        "安全",
+        "企业"
+      ]
+    },
+    "general.input_send_key": {
+      "title": "发送消息快捷键",
+      "summary": "选择按 Enter 发送，还是按 Cmd+Enter（Ctrl+Enter）发送对话。",
+      "detail": "v2.34.0 新增，可避免中文输入法回车确认选词时误发送未写完的提示词。",
+      "guidance": "使用中文输入法或习惯多行输入的用户强烈建议改为 Cmd+Enter / Ctrl+Enter。",
+      "keywords": [
+        "回车",
+        "输入法",
+        "误发",
+        "换行"
+      ]
+    },
+    "general.voice_speaker": {
+      "title": "语音音色（Gemini Live）",
+      "summary": "选择语音模式下代理说话使用的音色。",
+      "detail": "点击 Change 可试听 Gemini Live 提供的各种音色（方向键切换，Enter 确认）。CLI 未单独配置时也会沿用此音色。",
+      "guidance": "按个人听感喜好选择即可。",
+      "keywords": [
+        "声音",
+        "语音",
+        "播报"
+      ]
+    },
+    "general.voice_microphone": {
+      "title": "麦克风设备",
+      "summary": "指定语音模式和语音听写使用的输入麦克风。",
+      "detail": "默认 System default 会自动跟随系统默认输入设备变化，语音对话与听写共用同一麦克风。",
+      "guidance": "一般保持 System default，外接独立麦克风时再手动锁定。",
+      "keywords": [
+        "麦克风",
+        "听写",
+        "语音输入"
+      ]
+    },
+    "general.voice_volume": {
+      "title": "语音音量",
+      "summary": "独立调节代理语音回复的播放音量（0%–100%）。",
+      "detail": "仅影响 Antigravity 语音回复响度；语速可在开启语音模式后的控制条中调节。",
+      "guidance": "按桌面媒体音量微调，默认 100%。",
+      "keywords": [
+        "音量",
+        "声音"
+      ]
+    },
+    "general.notifications": {
+      "title": "系统通知",
+      "summary": "当后台任务完成或需要审批时发送桌面通知。",
+      "detail": "便于切换去处理其他工作；当你正在桌面端查看当前对话时，也会避免向手机重复发送推送通知。",
+      "guidance": "建议保持开启，及时响应审批提示。",
+      "keywords": [
+        "通知",
+        "提醒",
+        "后台"
+      ]
+    },
+    "general.dev_terminal": {
+      "title": "Terminal（开发者子区）",
+      "summary": "集成终端与 Shell 执行环境的开发者选项。",
+      "detail": "在 Software Engineering 布局下直接显示，在 Knowledge Work 下隐藏于 Advanced Settings 内。",
+      "guidance": "无特殊 Shell 需求保持默认即可。",
+      "keywords": [
+        "终端",
+        "开发者",
+        "高级"
+      ]
+    },
+    "general.dev_workspaces": {
+      "title": "Workspaces（开发者子区）",
+      "summary": "多文件夹工作区与 Git worktree 相关开发者选项。",
+      "detail": "在 Software Engineering 布局下直接可见，在 Knowledge Work 下位于 Advanced Settings 内。",
+      "guidance": "并行多分支开发时按需调整。",
+      "keywords": [
+        "工作区",
+        "git",
+        "高级"
+      ]
+    },
+    "general.dev_labs": {
+      "title": "Labs（实验性功能）",
+      "summary": "提前体验尚在测试中的实验功能开关。",
+      "detail": "在 Knowledge Work 下折叠于 Advanced Settings 中，功能可能随版本快速变动或下线。",
+      "guidance": "重要工作建议关闭，仅在尝鲜测试时按需开启。",
+      "keywords": [
+        "实验",
+        "测试版",
+        "尝鲜"
+      ]
+    },
+    "account.sign_in_license": {
+      "title": "账号与许可选择器",
+      "summary": "管理登录的 Google 账号、订阅计划、组织名称或 GCP 按量付费项目。",
+      "detail": "v2.38.0 起企业许可直接显示所属组织名称而非内部项目 ID；Pay-As-You-Go 支持搜索可选 GCP 项目。",
+      "guidance": "当配额或企业策略与预期不符时，先在此核对当前激活许可。",
+      "keywords": [
+        "登录",
+        "计费",
+        "订阅",
+        "组织"
+      ]
+    },
+    "account.hide_name_email": {
+      "title": "隐藏姓名和邮箱",
+      "summary": "在整个应用中隐藏你的显示名、邮箱地址与头像。",
+      "detail": "v2.38.0 新增，专为录屏、直播、截图和会议共享屏幕时保护个人隐私而设计。",
+      "guidance": "截图、直播或屏幕共享前强烈建议开启。",
+      "keywords": [
+        "隐私",
+        "录屏",
+        "直播",
+        "截图",
+        "打码"
+      ]
+    },
+    "account.telemetry": {
+      "title": "遥测数据收集（Enable Telemetry）",
+      "summary": "控制是否将交互日志分享给 Google 用于评估和改进模型。",
+      "detail": "位于 Settings > Account 下。关闭后将停止把对话日志用于模型评估改进。",
+      "guidance": "涉及商业机密代码或私密笔记时建议关闭。",
+      "keywords": [
+        "隐私",
+        "训练",
+        "日志",
+        "数据收集"
+      ]
+    },
+    "account.admin_policies": {
+      "title": "组织管理员策略（admin_settings.json）",
+      "summary": "展示由企业 IT 管理员强制锁定的安全边界与功能限制。",
+      "detail": "v2.33.0 起管理员可锁定登录与项目设置、限制最高权限级别、禁用远程控制或插件市场。",
+      "guidance": "终端用户只读；如需调整请联系组织管理员。",
+      "keywords": [
+        "企业",
+        "管理员",
+        "锁定",
+        "策略"
+      ]
+    },
+    "appearance.theme": {
+      "title": "外观主题",
+      "summary": "切换 Antigravity 界面与代码高亮的配色主题。",
+      "detail": "默认为 Onyx，内置 Nord Dark（v2.33.0+）以及柔和护眼的 Everforest Light / Dark。",
+      "guidance": "长时间编码觉得纯黑刺眼时，推荐试试 Nord Dark 或 Everforest。",
+      "keywords": [
+        "深色模式",
+        "浅色模式",
+        "配色",
+        "主题"
+      ]
+    },
+    "appearance.font": {
+      "title": "界面字体",
+      "summary": "在 Google Sans、System UI 与 Inter 之间切换界面字体。",
+      "detail": "默认 Google Sans；选择 System UI 可调用系统原生中文字体，改善中文渲染清晰度。",
+      "guidance": "中文用户推荐试试 System UI。",
+      "keywords": [
+        "字体",
+        "中文",
+        "排版"
+      ]
+    },
+    "appearance.font_size": {
+      "title": "界面字号",
+      "summary": "将界面字体大小设为 12px、14px 或 16px。",
+      "detail": "无需缩放整个系统即可调节侧边栏和对话文字大小。",
+      "guidance": "默认 14px 均衡，大屏或护眼可选 16px。",
+      "keywords": [
+        "字号",
+        "字体大小",
+        "放大"
+      ]
+    },
+    "appearance.conversation_width": {
+      "title": "对话区域宽度",
+      "summary": "选择标准居中列宽，或开启 Fill 铺满中间面板宽度。",
+      "detail": "开启 Fill 后，宽代码 Diff 和 Markdown 表格不再挤成一团。",
+      "guidance": "宽屏显示器看代码差异和表格时推荐开启 Fill。",
+      "keywords": [
+        "宽度",
+        "全宽",
+        "表格"
+      ]
+    },
+    "appearance.conversation_steps": {
+      "title": "对话工具执行步骤",
+      "summary": "显示或隐藏对话中可展开的工具调用分组（Worked for…）。",
+      "detail": "仅在 Software Engineering 布局下显示（Knowledge Work 自动简化为单行进度提示）。",
+      "guidance": "调试代理行为时保持开启，纯阅读内容时可关闭。",
+      "keywords": [
+        "步骤",
+        "日志",
+        "工具调用"
+      ]
+    },
+    "appearance.context_quota_indicator": {
+      "title": "输入框上下文与配额指示器",
+      "summary": "在消息输入框内直接显示当前上下文占用与剩余配额。",
+      "detail": "v2.38.0 为个人计划新增（默认关闭），也可在 Advanced Settings 中找到。",
+      "guidance": "建议开启，一眼就能看出上下文是否过长或配额是否快用完。",
+      "keywords": [
+        "上下文",
+        "token",
+        "配额",
+        "用量"
+      ]
+    },
+    "appearance.screen_reader": {
+      "title": "屏幕阅读器模式",
+      "summary": "优化 VoiceOver / NVDA 等读屏软件的开关朗读和键盘导航。",
+      "detail": "位于 Appearance > Accessibility 下。",
+      "guidance": "使用读屏辅助工具时开启。",
+      "keywords": [
+        "无障碍",
+        "读屏"
+      ]
+    },
+    "models.gemini_api_key": {
+      "title": "个人 Gemini API Key（BYOK）",
+      "summary": "允许个人账号绑定自己的 Google AI Studio 密钥，直接按 API 计费运行本地模型。",
+      "detail": "v2.38.0 新增，仅限个人账号。粘贴密钥按回车后需点击 Relaunch 生效。生效期间始终优先于 Antigravity 套餐配额；恢复套餐需删除密钥并重启。",
+      "guidance": "仅在明确希望改用自有 Gemini API 账单时配置。",
+      "keywords": [
+        "api密钥",
+        "计费",
+        "ai studio",
+        "配额"
+      ]
+    },
+    "models.quota": {
+      "title": "模型配额",
+      "summary": "查看当前 5 小时与每周模型配额余量。",
+      "detail": "Settings > Models 内的只读用量仪表盘。",
+      "guidance": "运行大型多代理任务前可先来这里检查余量。",
+      "keywords": [
+        "限额",
+        "用量",
+        "配额"
+      ]
+    },
+    "models.credit_overages": {
+      "title": "AI 信用点超额使用",
+      "summary": "套餐额度用尽后是否允许消耗额外 AI 信用点继续运行。",
+      "detail": "开启后可避免任务中途受限，但会产生额外信用点消耗。",
+      "guidance": "严格控预算请保持关闭，关键任务不断线再开启。",
+      "keywords": [
+        "超额",
+        "计费",
+        "信用点"
+      ]
+    },
+    "models.orchestrator_settings": {
+      "title": "编排器与执行器模型设置",
+      "summary": "配置默认规划模型（Orchestrator）、执行模型（Executor）及思考深度。",
+      "detail": "面向 Google AI Pro / Ultra。v2.35.0 起默认思考深度调整为 High，以兼顾质量与速度。",
+      "guidance": "日常开发保持 High 即可，极复杂架构问题再手动调高。",
+      "keywords": [
+        "编排器",
+        "思考深度",
+        "模型",
+        "pro",
+        "ultra"
+      ]
+    },
+    "browser.open_links_in": {
+      "title": "链接打开方式",
+      "summary": "选择点击对话链接时在内置侧栏浏览器打开，还是用系统外部浏览器打开。",
+      "detail": "默认使用内置浏览器方便并排对照；任何链接均可右键临时切换另一种打开方式。",
+      "guidance": "本地预览选内置浏览器，需要主浏览器密码和插件时选外部浏览器。",
+      "keywords": [
+        "链接",
+        "浏览器",
+        "侧边栏"
+      ]
+    },
+    "browser.download_location": {
+      "title": "下载保存位置",
+      "summary": "指定内置浏览器下载文件的默认文件夹。",
+      "detail": "默认为 ~/Downloads，可通过 Change… 修改或 Reset 恢复。",
+      "guidance": "无分目录需求保持默认即可。",
+      "keywords": [
+        "下载",
+        "文件夹"
+      ]
+    },
+    "browser.browsing_history": {
+      "title": "浏览历史记录",
+      "summary": "清除内置浏览器的访问记录与地址栏自动补全建议。",
+      "detail": "仅清理 Antigravity 内置浏览器，不影响外部浏览器历史。",
+      "guidance": "演示前或清理测试链接时点击 Clear。",
+      "keywords": [
+        "历史",
+        "清除",
+        "隐私"
+      ]
+    },
+    "browser.cookies_site_data": {
+      "title": "Cookie 与内置浏览器数据",
+      "summary": "按站点查看或单独删除 Cookie，或一键清空全部内置浏览器数据。",
+      "detail": "v2.38.0 新增。内置浏览器按账号保存独立登录态，用后可在此退出敏感站点。",
+      "guidance": "操作完生产后台后建议及时清理对应站点 Cookie。",
+      "keywords": [
+        "cookie",
+        "退出登录",
+        "缓存",
+        "隐私"
+      ]
+    },
+    "browser.actuation_rules": {
+      "title": "浏览器自动操作规则",
+      "summary": "通过 Allow / Ask / Deny 控制浏览器子代理可访问的站点与文件下载来源。",
+      "detail": "点击 Edit 分别配置 Execute URLs 与 Download files 域名规则，防止误访敏感网站。",
+      "guidance": "仅放行 localhost 和可信文档站，金融与后台站点保持 Ask 或 Deny。",
+      "keywords": [
+        "域名",
+        "白名单",
+        "黑名单",
+        "浏览器代理",
+        "安全"
+      ]
+    },
+    "browser.js_execution_policy": {
+      "title": "浏览器 JavaScript 执行策略",
+      "summary": "控制 Chrome DevTools MCP 浏览器代理是否可在页面内运行自定义 JS。",
+      "detail": "仅在使用 Chrome DevTools MCP 时显示（个人版内置浏览器代理不执行任意页面 JS 故隐藏）。可选 Request Review / Always Proceed / Disabled。",
+      "guidance": "建议保持 Request Review 或 Disabled。",
+      "keywords": [
+        "js",
+        "脚本",
+        "chrome",
+        "安全"
+      ]
+    },
+    "application.enable_remote_control": {
+      "title": "启用远程控制（Remote Control）",
+      "summary": "允许通过手机或任意浏览器访问 antigravity.google.com 远程驱动本机桌面会话。",
+      "detail": "无需 VPN 或端口映射，使用同一 Google 账号登录即可。宿主机休眠后会断开连接。",
+      "guidance": "想用 iPhone/Android 随时查看进度与审批时开启。",
+      "keywords": [
+        "手机",
+        "移动",
+        "远程",
+        "pwa"
+      ]
+    },
+    "application.device_name": {
+      "title": "设备名称",
+      "summary": "自定义此电脑在远程控制设备列表中的识别名称。",
+      "detail": "底层保存为 remoteControlHostname（与 CLI 守护进程名称相互独立）。",
+      "guidance": "多台电脑用户建议起易辨识的名称。",
+      "keywords": [
+        "主机名",
+        "设备",
+        "远程"
+      ]
+    },
+    "application.keep_awake": {
+      "title": "保持电脑唤醒",
+      "summary": "防止后台代理或远程会话期间电脑自动休眠导致断线。",
+      "detail": "宿主机休眠会中断远程控制并暂停本地长任务。",
+      "guidance": "插电使用远程控制或跑长任务时建议开启。",
+      "keywords": [
+        "休眠",
+        "断线",
+        "远程",
+        "后台"
+      ]
+    },
+    "application.run_in_background": {
+      "title": "后台常驻运行",
+      "summary": "关闭桌面窗口后仍保持 Antigravity 代理宿主在后台运行。",
+      "detail": "确保定时任务与远程控制无需一直开着窗口也能访问。",
+      "guidance": "使用远程控制或定时任务时保持开启，想省内存可关闭。",
+      "keywords": [
+        "后台",
+        "常驻",
+        "内存"
+      ]
+    },
+    "application.auto_updates": {
+      "title": "自动检查更新",
+      "summary": "自动检测 Antigravity 新版本发布。",
+      "detail": "Antigravity 更新频率高，常包含沙箱与权限安全修复。",
+      "guidance": "建议始终保持开启。",
+      "keywords": [
+        "更新",
+        "版本"
+      ]
+    },
+    "shortcuts.search_and_nav": {
+      "title": "导航与布局快捷键",
+      "summary": "自定义打开设置（Cmd+,）、终端（Cmd+J）、置顶对话、自动化等快捷键。",
+      "detail": "设置页内按 Cmd+F / Ctrl+F 可直接定位搜索框。v2.35.0 移除了 Automations 的默认 Cmd+U 绑定，可自行重设。",
+      "guidance": "先记住 Cmd+, 和 Cmd+J 就能大幅提效。",
+      "keywords": [
+        "快捷键",
+        "热键",
+        "搜索"
+      ]
+    },
+    "shortcuts.submit_prompt": {
+      "title": "提交提示词快捷键",
+      "summary": "绑定独立快捷键，不按 Enter 即可发送草稿或语音听写内容。",
+      "detail": "适合关闭了回车发送或频繁使用语音听写的用户。",
+      "guidance": "按需绑定顺手的组合键。",
+      "keywords": [
+        "发送",
+        "听写",
+        "快捷键"
+      ]
+    },
+    "shortcuts.voice_mute": {
+      "title": "语音静音快捷键",
+      "summary": "一键静音/取消静音麦克风（Option+M）或代理语音（Shift+Option+M）。",
+      "detail": "位于 Settings > Shortcuts > Conversation 中。",
+      "guidance": "若不与输入法冲突保持默认即可。",
+      "keywords": [
+        "静音",
+        "麦克风",
+        "语音"
+      ]
+    },
+    "feedback.send_report": {
+      "title": "发送反馈",
+      "summary": "向官方团队提交缺陷报告或功能建议（例如呼吁官方早日原生支持多语言 UI！）。",
+      "detail": "位于 Settings 最底部 Miscellaneous 区域。",
+      "guidance": "催更官方多语言支持或上报设置 Bug 时使用。",
+      "keywords": [
+        "反馈",
+        "多语言",
+        "建议"
+      ]
+    },
+    "project.folders_worktree": {
+      "title": "项目文件夹（Local / Worktree）",
+      "summary": "选择直接编辑本地目录（Local），或在隔离的 Git worktree 中并行开发。",
+      "detail": "Worktree 允许多个代理在互不干扰的分支中并行工作；Knowledge Work 布局下默认直接以 Local 运行。",
+      "guidance": "单任务用 Local，多代理并行改同一仓库用 Worktree。",
+      "keywords": [
+        "分支",
+        "git",
+        "并行",
+        "目录"
+      ]
+    },
+    "project.environment_setup": {
+      "title": "环境初始化脚本（env-setup.sh）",
+      "summary": "配置云端/远程项目克隆仓库后自动执行的环境准备脚本。",
+      "detail": "v2.33.0 起在项目设置中标记为 Environment，用于自动安装依赖和工具链。",
+      "guidance": "确保脚本幂等且快速，严禁在脚本中硬编码明文密钥。",
+      "keywords": [
+        "初始化",
+        "脚本",
+        "云端",
+        "远程"
+      ]
+    },
+    "project.ssh_host": {
+      "title": "SSH 远程主机连接",
+      "summary": "通过 OpenSSH 在 Antigravity 窗口中直接操作远程 64 位 Linux 主机。",
+      "detail": "自动读取 ~/.ssh/config 中的 Host 别名并部署远程服务端；关闭窗口不会停止远端代理。",
+      "guidance": "适合连接高性能 Linux 开发机，注意配置文件权限需为 chmod 600。",
+      "keywords": [
+        "ssh",
+        "linux",
+        "远程主机"
+      ]
+    },
+    "project.permission_preset": {
+      "title": "项目级权限预设",
+      "summary": "为单个代码仓库单独覆盖全局权限预设。",
+      "detail": "默认 Inherit Global（继承全局）。也可在聊天输入框权限选择器中切换。",
+      "guidance": "生产仓库设严（Request Review/Default），实验项目设宽（Auto）。",
+      "keywords": [
+        "覆盖",
+        "单项目",
+        "权限"
+      ]
+    },
+    "project.legacy_overrides": {
+      "title": "项目级旧权限覆盖（企业版）",
+      "summary": "按项目分别覆盖命令执行、目录外文件访问与沙箱开关。",
+      "detail": "企业版旧权限界面可见，无法突破组织管理员设定的安全上限。",
+      "guidance": "对敏感核心仓库单独收紧策略。",
+      "keywords": [
+        "企业",
+        "项目",
+        "覆盖"
+      ]
+    },
+    "project.permission_grants": {
+      "title": "项目专属权限授权",
+      "summary": "仅对当前项目生效的精细 Deny / Ask / Allow 规则。",
+      "detail": "避免把某个仓库专属的构建测试命令放大成全局白名单。Knowledge Work 下折叠于 Advanced Settings 内。",
+      "guidance": "仓库专属命令放行一律写在这里，不要写进全局权限。",
+      "keywords": [
+        "授权",
+        "白名单",
+        "单项目"
+      ]
+    },
+    "project.customizations_view": {
+      "title": "项目自定义项概览",
+      "summary": "查看当前项目生效的全局与本地 Skills、Rules、MCP 与插件。",
+      "detail": "注意：安装、启用或编辑自定义项请前往主界面左侧边栏的 Customizations，而非 Settings。",
+      "guidance": "排查某个 Skill 或规则为何触发时在此查看。",
+      "keywords": [
+        "技能",
+        "规则",
+        "mcp",
+        "插件"
+      ]
+    },
+    "standalone.scratch_behavior": {
+      "title": "独立对话（Standalone）行为",
+      "summary": "不在任何项目内发起的对话将运行在本地临时目录，并支持独立权限覆盖。",
+      "detail": "不会改动任何真实代码仓库，适合临时提问、调研与快速原型验证。",
+      "guidance": "做一次性探索或实验时非常安全方便。",
+      "keywords": [
+        "临时目录",
+        "独立对话",
+        "原型"
+      ]
+    },
+    "general.queued_messages": {
+      "title": "排队消息发送策略",
+      "summary": "配置代理忙碌时发送后续消息的时机。",
+      "detail": "Queue 会等当前轮次完成后再发送；Send Immediately（MESSAGE_DELIVERY_STRATEGY_NEXT_INVOCATION）会立即插入当前轮次。",
+      "guidance": "需要中途纠偏选 Send Immediately，希望按顺序执行选 Queue。",
+      "keywords": [
+        "排队",
+        "插队",
+        "立即发送"
+      ]
+    }
+  },
+  "recipes": {
+    "safe-starter": {
+      "title": "新手安全起步方案",
+      "summary": "首次打开 Antigravity 时的稳妥配置，兼顾体验并防止误改文件与泄露数据。",
+      "steps": [
+        "写作调研选 Knowledge Work，写代码选 Software Engineering。",
+        "Permission Preset 保持 Default，让命令默认在系统沙箱内运行。",
+        "检查 Enable Telemetry，如涉及私密内容请关闭。",
+        "Browser Actuation Rules 保持默认 Ask，防止浏览器代理误访敏感站点。"
+      ]
+    },
+    "balanced-daily": {
+      "title": "日常高效平衡方案",
+      "summary": "保留系统沙箱防线的同时，显著减少重复审批与误发送困扰。",
+      "steps": [
+        "将 Permission Preset 切换为 Auto，自动放行沙箱外安全可逆命令。",
+        "将 Input Box 发送键改为 Cmd+Enter / Ctrl+Enter，避免中文输入法误发送。",
+        "开启 Message Box Context & Quota Indicator（v2.38.0+）实时盯紧上下文和配额。",
+        "Open Links In 保持 Built-in Browser，实现边聊边预览。"
+      ]
+    },
+    "privacy-streaming": {
+      "title": "隐私保护与直播录屏防护",
+      "summary": "在录屏、直播、演示或处理机密项目前一键收紧隐私暴露面。",
+      "steps": [
+        "开启 Hide name and email（v2.38.0+）全界面隐藏个人身份信息。",
+        "关闭 Enable Telemetry 停止交互日志分享。",
+        "Permission Preset 保持 Request Review 或 Default。",
+        "检查 Cookies & Built-in Browser Data，清理敏感后台登录态。"
+      ]
+    },
+    "mobile-remote": {
+      "title": "手机远程操控就绪方案",
+      "summary": "稳定通过 iPhone / Android 浏览器连接 antigravity.google.com 遥控本机。",
+      "steps": [
+        "在 Settings > Application 开启 Enable Remote Control。",
+        "设置易识别的 Device Name 方便设备列表切换。",
+        "开启 Keep Computer Awake 防止离开后电脑休眠断连。",
+        "保持 Run in Background 开启，关窗也能继续远控。",
+        "保持 System Notifications 开启以便及时处理审批。"
+      ]
+    },
+    "power-autonomous": {
+      "title": "高阶自主开发安全护栏方案",
+      "summary": "不依赖危险的 Turbo，用明确护栏跑出并行高速开发体验。",
+      "steps": [
+        "切换到 Software Engineering 完整暴露 Diff、Worktree 与精细规则。",
+        "使用 Auto 预设而非 Turbo，高危操作依然会暂停确认。",
+        "在 Permission Rules 中对生产部署和强制删除添加显式 Deny 规则。",
+        "确认 Orchestrator Settings 为 High thinking effort（Pro/Ultra）。",
+        "多代理并行开发同一仓库时使用项目 Worktree 模式。"
+      ]
+    }
+  }
+}

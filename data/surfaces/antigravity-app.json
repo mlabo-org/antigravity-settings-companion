@@ -1,0 +1,1397 @@
+{
+  "schemaVersion": 1,
+  "surfaceId": "antigravity-app",
+  "productName": "Google Antigravity App",
+  "baselineVersion": "v2.38.0",
+  "openShortcut": {
+    "mac": "Cmd + ,",
+    "other": "Ctrl + ,"
+  },
+  "modeControls": [
+    {
+      "id": "layout",
+      "englishLabel": "Interface Layout",
+      "default": "software-engineering",
+      "options": [
+        {
+          "value": "software-engineering",
+          "englishLabel": "Software Engineering"
+        },
+        {
+          "value": "knowledge-work",
+          "englishLabel": "Knowledge Work"
+        }
+      ]
+    },
+    {
+      "id": "account",
+      "englishLabel": "Account Type",
+      "default": "personal",
+      "options": [
+        {
+          "value": "personal",
+          "englishLabel": "Personal Google Account"
+        },
+        {
+          "value": "enterprise",
+          "englishLabel": "Business / Enterprise"
+        }
+      ]
+    },
+    {
+      "id": "remoteAgents",
+      "englishLabel": "Remote Agents",
+      "default": "disabled",
+      "options": [
+        {
+          "value": "disabled",
+          "englishLabel": "Local Only"
+        },
+        {
+          "value": "enabled",
+          "englishLabel": "Remote Agents Enabled"
+        }
+      ]
+    }
+  ],
+  "scopes": [
+    {
+      "id": "global",
+      "englishLabel": "Settings",
+      "tabs": [
+        {
+          "id": "general",
+          "englishLabel": "General",
+          "icon": "sliders",
+          "sections": [
+            {
+              "id": "interface-layout-sec",
+              "englishLabel": "Interface Layout",
+              "renderStyle": "layout-cards",
+              "visibility": {
+                "account": [
+                  "personal"
+                ]
+              },
+              "items": [
+                {
+                  "id": "general.interface_layout",
+                  "englishLabel": "Interface Layout",
+                  "englishPath": "Settings > General > Interface Layout",
+                  "controlType": "segmented",
+                  "englishOptions": [
+                    "Knowledge Work",
+                    "Software Engineering"
+                  ],
+                  "defaultEnglish": "Role-based (Software Engineering if skipped)",
+                  "risk": "safe",
+                  "since": "v2.30.0",
+                  "visibility": {
+                    "account": [
+                      "personal"
+                    ]
+                  },
+                  "docUrl": "https://antigravity.google/docs/settings#interface-layout",
+                  "matchKeywords": [
+                    "interface layout",
+                    "knowledge work",
+                    "software engineering"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "global-permissions-sec",
+              "englishLabel": "Permissions",
+              "docUrl": "https://antigravity.google/docs/permissions",
+              "items": [
+                {
+                  "id": "general.permission_preset",
+                  "englishLabel": "This computer",
+                  "englishPath": "Settings > General > Permissions > This computer",
+                  "englishPathWhenRemote": "Settings > General > Permissions > This Computer",
+                  "controlType": "select",
+                  "englishOptions": [
+                    "Request Review",
+                    "Default",
+                    "Auto",
+                    "Turbo"
+                  ],
+                  "defaultEnglish": "Default (Request Review if sandbox unavailable)",
+                  "risk": "high",
+                  "since": "v2.23.0",
+                  "visibility": {
+                    "account": [
+                      "personal"
+                    ]
+                  },
+                  "docUrl": "https://antigravity.google/docs/permissions#permission-presets",
+                  "matchKeywords": [
+                    "permission preset",
+                    "request review",
+                    "auto",
+                    "turbo",
+                    "global permissions"
+                  ],
+                  "configKey": "permissionPreset"
+                },
+                {
+                  "id": "general.remote_permissions",
+                  "englishLabel": "Remote",
+                  "englishPath": "Settings > General > Permissions > Remote",
+                  "controlType": "select",
+                  "englishOptions": [
+                    "Always Proceed",
+                    "Request Review",
+                    "Custom Rules"
+                  ],
+                  "defaultEnglish": "Always Proceed (isolated cloud environment)",
+                  "risk": "caution",
+                  "docUrl": "https://antigravity.google/docs/permissions",
+                  "matchKeywords": [
+                    "remote agents",
+                    "permissions > remote"
+                  ]
+                },
+                {
+                  "id": "general.legacy_terminal_execution",
+                  "englishLabel": "Terminal Command Auto Execution",
+                  "englishPath": "Settings > General > Agent Settings > Terminal Command Auto Execution",
+                  "controlType": "select",
+                  "englishOptions": [
+                    "Require Review",
+                    "Proceed in Sandbox",
+                    "Always Proceed"
+                  ],
+                  "defaultEnglish": "Proceed in Sandbox / Require Review",
+                  "risk": "high",
+                  "visibility": {
+                    "account": [
+                      "enterprise"
+                    ]
+                  },
+                  "docUrl": "https://antigravity.google/docs/agent-settings#previous-permission-settings",
+                  "matchKeywords": [
+                    "terminal command auto execution",
+                    "require review",
+                    "proceed in sandbox",
+                    "always proceed"
+                  ],
+                  "configKey": "autoExecutionPolicy"
+                },
+                {
+                  "id": "general.legacy_non_workspace_access",
+                  "englishLabel": "Agent Non-Workspace File Access",
+                  "englishPath": "Settings > General > Agent Settings > Non-Workspace File Access",
+                  "controlType": "select",
+                  "englishOptions": [
+                    "Always Deny",
+                    "Always Ask",
+                    "Always Allow"
+                  ],
+                  "defaultEnglish": "Always Ask (workspace + ~/.gemini/antigravity/ allowed)",
+                  "risk": "high",
+                  "visibility": {
+                    "account": [
+                      "enterprise"
+                    ]
+                  },
+                  "docUrl": "https://antigravity.google/docs/agent-settings#agent-non-workspace-file-access",
+                  "matchKeywords": [
+                    "non-workspace file access",
+                    "outside of folder file access"
+                  ],
+                  "configKey": "nonWorkspaceFileAccessPolicy"
+                },
+                {
+                  "id": "general.legacy_sandbox_mode",
+                  "englishLabel": "Terminal Sandbox Mode",
+                  "englishPath": "Settings > General > Agent Settings > Terminal Sandbox Mode",
+                  "controlType": "toggle",
+                  "englishOptions": [
+                    "On",
+                    "Off"
+                  ],
+                  "defaultEnglish": "On (macOS Seatbelt / Linux Namespaces / Windows AppContainer)",
+                  "risk": "high",
+                  "visibility": {
+                    "account": [
+                      "enterprise"
+                    ]
+                  },
+                  "docUrl": "https://antigravity.google/docs/sandbox",
+                  "matchKeywords": [
+                    "terminal sandbox",
+                    "sandbox mode",
+                    "sandbox-exec"
+                  ],
+                  "configKey": "enableTerminalSandbox"
+                }
+              ],
+              "advancedItems": [
+                {
+                  "id": "general.permission_rules",
+                  "englishLabel": "Fine-Grained Permission Rules (Deny / Ask / Allow)",
+                  "englishPath": "Settings > General > Global Permissions > Permission Rules",
+                  "controlType": "rules",
+                  "englishOptions": [
+                    "Deny > Ask > Allow",
+                    "read_file",
+                    "write_file",
+                    "read_url",
+                    "execute_url",
+                    "download_url",
+                    "command",
+                    "mcp"
+                  ],
+                  "defaultEnglish": "Ask outside workspace (workspace read/write allowed)",
+                  "risk": "high",
+                  "tuckedInKnowledgeWork": true,
+                  "docUrl": "https://antigravity.google/docs/permissions#supported-actions-and-matching-rules",
+                  "matchKeywords": [
+                    "permission rules",
+                    "deny",
+                    "ask",
+                    "allow",
+                    "allowlist",
+                    "denylist"
+                  ],
+                  "configKey": "globalPermissionGrants"
+                }
+              ]
+            },
+            {
+              "id": "input-box-sec",
+              "englishLabel": "Input Box",
+              "items": [
+                {
+                  "id": "general.queued_messages",
+                  "englishLabel": "Queued messages",
+                  "englishPath": "Settings > General > Input Box > Queued messages",
+                  "controlType": "segmented",
+                  "englishOptions": [
+                    "Queue",
+                    "Send Immediately"
+                  ],
+                  "defaultEnglish": "Send Immediately",
+                  "risk": "safe",
+                  "configKey": "queuedMessageDeliveryStrategy",
+                  "docUrl": "https://antigravity.google/docs/settings",
+                  "matchKeywords": [
+                    "queued messages",
+                    "queue",
+                    "send immediately",
+                    "queuedMessageDeliveryStrategy"
+                  ]
+                },
+                {
+                  "id": "general.input_send_key",
+                  "englishLabel": "Send message",
+                  "englishPath": "Settings > General > Input Box",
+                  "controlType": "segmented",
+                  "englishOptions": [
+                    "Enter",
+                    "Cmd+Enter"
+                  ],
+                  "defaultEnglish": "Enter",
+                  "risk": "safe",
+                  "since": "v2.34.0",
+                  "docUrl": "https://antigravity.google/docs/changelog",
+                  "matchKeywords": [
+                    "input box",
+                    "ctrl+enter",
+                    "cmd+enter",
+                    "sends messages"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "voice-mode-sec",
+              "englishLabel": "Voice mode",
+              "docUrl": "https://antigravity.google/docs/voice-mode#change-voice-settings",
+              "items": [
+                {
+                  "id": "general.voice_speaker",
+                  "englishLabel": "Voice",
+                  "englishPath": "Settings > General > Voice mode > Voice",
+                  "controlType": "action",
+                  "englishOptions": [
+                    "Change (Gemini Live voices)"
+                  ],
+                  "defaultEnglish": "Fola (Gemini Live)",
+                  "risk": "safe",
+                  "docUrl": "https://antigravity.google/docs/voice-mode#change-voice-settings",
+                  "matchKeywords": [
+                    "voice mode",
+                    "voice",
+                    "gemini live"
+                  ],
+                  "configKey": "voiceName"
+                },
+                {
+                  "id": "general.voice_microphone",
+                  "englishLabel": "Microphone",
+                  "englishPath": "Settings > General > Voice mode > Microphone",
+                  "controlType": "select",
+                  "englishOptions": [
+                    "System default",
+                    "Connected audio inputs"
+                  ],
+                  "defaultEnglish": "System default",
+                  "risk": "safe",
+                  "docUrl": "https://antigravity.google/docs/voice-mode#change-voice-settings",
+                  "matchKeywords": [
+                    "microphone",
+                    "voice dictation",
+                    "system default"
+                  ]
+                },
+                {
+                  "id": "general.voice_volume",
+                  "englishLabel": "Volume",
+                  "englishPath": "Settings > General > Voice mode > Volume",
+                  "controlType": "slider",
+                  "englishOptions": [
+                    "0% – 100%"
+                  ],
+                  "defaultEnglish": "100%",
+                  "risk": "safe",
+                  "docUrl": "https://antigravity.google/docs/voice-mode#change-voice-settings",
+                  "matchKeywords": [
+                    "volume",
+                    "voice mode"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "application",
+          "englishLabel": "Application",
+          "icon": "laptop",
+          "sections": [
+            {
+              "id": "app-remote-sec",
+              "englishLabel": "Remote Control",
+              "docUrl": "https://antigravity.google/docs/remote-control",
+              "items": [
+                {
+                  "id": "application.enable_remote_control",
+                  "englishLabel": "Enable Remote Control",
+                  "englishPath": "Settings > Application > Enable Remote Control",
+                  "controlType": "toggle",
+                  "englishOptions": [
+                    "Off",
+                    "On"
+                  ],
+                  "defaultEnglish": "Off",
+                  "risk": "caution",
+                  "docUrl": "https://antigravity.google/docs/remote-control#enabling-remote-control-in-the-antigravity-app",
+                  "matchKeywords": [
+                    "enable remote control",
+                    "remote control"
+                  ],
+                  "configKey": "remoteControlEnabled"
+                },
+                {
+                  "id": "application.device_name",
+                  "englishLabel": "Device Name",
+                  "englishPath": "Settings > Application > Device Name",
+                  "controlType": "input",
+                  "englishOptions": [
+                    "Custom hostname label (remoteControlHostname)"
+                  ],
+                  "defaultEnglish": "Machine hostname",
+                  "risk": "safe",
+                  "docUrl": "https://antigravity.google/docs/remote-control#enabling-remote-control-in-the-antigravity-app",
+                  "matchKeywords": [
+                    "device name",
+                    "remoteControlHostname"
+                  ],
+                  "configKey": "remoteControlHostname"
+                }
+              ]
+            },
+            {
+              "id": "app-runtime-sec",
+              "englishLabel": "Desktop Runtime & Updates",
+              "items": [
+                {
+                  "id": "application.keep_awake",
+                  "englishLabel": "Keep Computer Awake",
+                  "englishPath": "Settings > Application > Keep Computer Awake",
+                  "controlType": "toggle",
+                  "englishOptions": [
+                    "Off",
+                    "On"
+                  ],
+                  "defaultEnglish": "Off",
+                  "risk": "safe",
+                  "docUrl": "https://antigravity.google/docs/remote-control#desktop-troubleshooting",
+                  "matchKeywords": [
+                    "keep computer awake"
+                  ]
+                },
+                {
+                  "id": "application.run_in_background",
+                  "englishLabel": "Run in Background",
+                  "englishPath": "Settings > Application > Run in Background",
+                  "controlType": "toggle",
+                  "englishOptions": [
+                    "On",
+                    "Off"
+                  ],
+                  "defaultEnglish": "On",
+                  "risk": "safe",
+                  "docUrl": "https://antigravity.google/docs/settings",
+                  "matchKeywords": [
+                    "run in background"
+                  ]
+                },
+                {
+                  "id": "application.auto_updates",
+                  "englishLabel": "Auto-Check for Updates",
+                  "englishPath": "Settings > Application > Auto-Check for Updates",
+                  "controlType": "toggle",
+                  "englishOptions": [
+                    "On",
+                    "Off"
+                  ],
+                  "defaultEnglish": "On",
+                  "risk": "safe",
+                  "docUrl": "https://antigravity.google/docs/settings",
+                  "matchKeywords": [
+                    "auto-check for updates"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "appearance",
+          "englishLabel": "Appearance",
+          "icon": "palette",
+          "sections": [
+            {
+              "id": "appearance-visual-sec",
+              "englishLabel": "Theme & Typography",
+              "items": [
+                {
+                  "id": "appearance.theme",
+                  "englishLabel": "Theme",
+                  "englishPath": "Settings > Appearance > Theme",
+                  "controlType": "select",
+                  "englishOptions": [
+                    "Onyx (default)",
+                    "Nord Dark",
+                    "Everforest Light",
+                    "Everforest Dark",
+                    "Light / Dark / System"
+                  ],
+                  "defaultEnglish": "Onyx",
+                  "risk": "safe",
+                  "since": "v2.33.0",
+                  "docUrl": "https://antigravity.google/docs/changelog",
+                  "matchKeywords": [
+                    "nord dark",
+                    "everforest",
+                    "onyx",
+                    "theme"
+                  ],
+                  "configKey": "themeMode"
+                },
+                {
+                  "id": "appearance.font",
+                  "englishLabel": "Font",
+                  "englishPath": "Settings > Appearance > Font",
+                  "controlType": "select",
+                  "englishOptions": [
+                    "Google Sans",
+                    "System UI",
+                    "Inter"
+                  ],
+                  "defaultEnglish": "Google Sans",
+                  "risk": "safe",
+                  "docUrl": "https://antigravity.google/docs/changelog",
+                  "matchKeywords": [
+                    "font",
+                    "google sans",
+                    "system ui",
+                    "inter"
+                  ]
+                },
+                {
+                  "id": "appearance.font_size",
+                  "englishLabel": "Font Size",
+                  "englishPath": "Settings > Appearance > Font Size",
+                  "controlType": "segmented",
+                  "englishOptions": [
+                    "12px",
+                    "14px",
+                    "16px"
+                  ],
+                  "defaultEnglish": "14px",
+                  "risk": "safe",
+                  "docUrl": "https://antigravity.google/docs/changelog",
+                  "matchKeywords": [
+                    "font size",
+                    "12",
+                    "14",
+                    "16"
+                  ],
+                  "configKey": "fontSize"
+                },
+                {
+                  "id": "appearance.conversation_width",
+                  "englishLabel": "Conversation Width",
+                  "englishPath": "Settings > Appearance > Conversation Width",
+                  "controlType": "segmented",
+                  "englishOptions": [
+                    "Standard",
+                    "Fill"
+                  ],
+                  "defaultEnglish": "Standard",
+                  "risk": "safe",
+                  "docUrl": "https://antigravity.google/docs/changelog",
+                  "matchKeywords": [
+                    "conversation width",
+                    "fill"
+                  ],
+                  "configKey": "conversationWidth"
+                }
+              ]
+            },
+            {
+              "id": "appearance-chat-sec",
+              "englishLabel": "Conversation & Accessibility",
+              "items": [
+                {
+                  "id": "appearance.conversation_steps",
+                  "englishLabel": "Conversation Steps",
+                  "englishPath": "Settings > Appearance > Conversation Steps",
+                  "controlType": "toggle",
+                  "englishOptions": [
+                    "On",
+                    "Off"
+                  ],
+                  "defaultEnglish": "On (hidden in Knowledge Work layout)",
+                  "risk": "safe",
+                  "visibility": {
+                    "layout": [
+                      "software-engineering"
+                    ]
+                  },
+                  "docUrl": "https://antigravity.google/docs/settings#interface-layout",
+                  "matchKeywords": [
+                    "conversation steps",
+                    "appearance"
+                  ]
+                },
+                {
+                  "id": "appearance.context_quota_indicator",
+                  "englishLabel": "Message Box Context and Quota Indicator",
+                  "englishPath": "Settings > Appearance > Context and Quota Indicator",
+                  "controlType": "toggle",
+                  "englishOptions": [
+                    "Off",
+                    "On"
+                  ],
+                  "defaultEnglish": "Off (personal plans)",
+                  "risk": "safe",
+                  "since": "v2.38.0",
+                  "visibility": {
+                    "account": [
+                      "personal"
+                    ]
+                  },
+                  "docUrl": "https://antigravity.google/docs/changelog",
+                  "matchKeywords": [
+                    "context and quota indicator",
+                    "message box context"
+                  ],
+                  "configKey": "contextUsageIndicatorEnabled"
+                },
+                {
+                  "id": "appearance.screen_reader",
+                  "englishLabel": "Screen Reader Mode",
+                  "englishPath": "Settings > Appearance > Accessibility > Screen Reader Mode",
+                  "controlType": "toggle",
+                  "englishOptions": [
+                    "Off",
+                    "On"
+                  ],
+                  "defaultEnglish": "Off",
+                  "risk": "safe",
+                  "docUrl": "https://antigravity.google/docs/changelog",
+                  "matchKeywords": [
+                    "screen reader mode",
+                    "accessibility"
+                  ],
+                  "configKey": "screenReaderMode"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "shortcuts",
+          "englishLabel": "Shortcuts",
+          "icon": "keyboard",
+          "sections": [
+            {
+              "id": "shortcuts-main-sec",
+              "englishLabel": "Keyboard Shortcuts",
+              "items": [
+                {
+                  "id": "shortcuts.search_and_nav",
+                  "englishLabel": "Search, Navigation & Layout Shortcuts",
+                  "englishPath": "Settings > Shortcuts",
+                  "controlType": "info",
+                  "englishOptions": [
+                    "Cmd+, (Open Settings)",
+                    "Cmd+F (Search Settings)",
+                    "Cmd+J (Side Panel Terminal)",
+                    "Pin Conversation",
+                    "Automations"
+                  ],
+                  "defaultEnglish": "Platform defaults (Cmd+U unbound in v2.35.0)",
+                  "risk": "safe",
+                  "since": "v2.35.0",
+                  "docUrl": "https://antigravity.google/docs/changelog",
+                  "matchKeywords": [
+                    "shortcuts",
+                    "cmd+f",
+                    "cmd+u",
+                    "automations",
+                    "pin conversation"
+                  ]
+                },
+                {
+                  "id": "shortcuts.submit_prompt",
+                  "englishLabel": "Submit Prompt",
+                  "englishPath": "Settings > Shortcuts > Submit Prompt",
+                  "controlType": "input",
+                  "englishOptions": [
+                    "Custom keybinding (optional)"
+                  ],
+                  "defaultEnglish": "Unbound",
+                  "risk": "safe",
+                  "docUrl": "https://antigravity.google/docs/changelog",
+                  "matchKeywords": [
+                    "submit prompt"
+                  ]
+                },
+                {
+                  "id": "shortcuts.voice_mute",
+                  "englishLabel": "Mute Voice Mic / Mute Voice Speaker",
+                  "englishPath": "Settings > Shortcuts > Conversation",
+                  "controlType": "input",
+                  "englishOptions": [
+                    "Option+M / Alt+M",
+                    "Shift+Option+M / Shift+Alt+M"
+                  ],
+                  "defaultEnglish": "Option+M / Shift+Option+M (macOS)",
+                  "risk": "safe",
+                  "docUrl": "https://antigravity.google/docs/voice-mode#keyboard-shortcuts",
+                  "matchKeywords": [
+                    "mute voice mic",
+                    "mute voice speaker"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "notifications",
+          "englishLabel": "Notifications",
+          "icon": "sliders",
+          "sections": [
+            {
+              "id": "notifications-sec",
+              "englishLabel": "Notifications",
+              "items": [
+                {
+                  "id": "general.notifications",
+                  "englishLabel": "System Notifications",
+                  "englishPath": "Settings > General > Notifications",
+                  "controlType": "toggle",
+                  "englishOptions": [
+                    "On",
+                    "Off"
+                  ],
+                  "defaultEnglish": "On (task completion & approval prompts)",
+                  "risk": "safe",
+                  "docUrl": "https://antigravity.google/docs/settings",
+                  "matchKeywords": [
+                    "notifications",
+                    "push notifications"
+                  ],
+                  "configKey": "enableSoundsForSpecialEvents"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "models",
+          "englishLabel": "Models",
+          "icon": "cpu",
+          "sections": [
+            {
+              "id": "models-apikey-sec",
+              "englishLabel": "API Keys",
+              "docUrl": "https://antigravity.google/docs/models#bring-your-own-gemini-api-key",
+              "visibility": {
+                "account": [
+                  "personal"
+                ]
+              },
+              "items": [
+                {
+                  "id": "models.gemini_api_key",
+                  "englishLabel": "Gemini API Key (Bring Your Own Key)",
+                  "englishPath": "Settings > Models > API Keys > Gemini API Key",
+                  "controlType": "input",
+                  "englishOptions": [
+                    "Paste Google AI Studio key -> Relaunch",
+                    "Delete key -> Relaunch"
+                  ],
+                  "defaultEnglish": "Empty (uses Antigravity plan quota)",
+                  "risk": "caution",
+                  "since": "v2.38.0",
+                  "visibility": {
+                    "account": [
+                      "personal"
+                    ]
+                  },
+                  "docUrl": "https://antigravity.google/docs/models#bring-your-own-gemini-api-key",
+                  "matchKeywords": [
+                    "api keys",
+                    "gemini api key",
+                    "bring your own"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "models-quota-sec",
+              "englishLabel": "Model Quota & Orchestrator",
+              "docUrl": "https://antigravity.google/docs/models#orchestrator",
+              "items": [
+                {
+                  "id": "models.quota",
+                  "englishLabel": "Model Quota",
+                  "englishPath": "Settings > Models > Model Quota",
+                  "controlType": "info",
+                  "englishOptions": [
+                    "5-hour & weekly quota meter"
+                  ],
+                  "defaultEnglish": "Read-only plan usage display",
+                  "risk": "safe",
+                  "docUrl": "https://antigravity.google/docs/settings#global-settings",
+                  "matchKeywords": [
+                    "model quota"
+                  ]
+                },
+                {
+                  "id": "models.credit_overages",
+                  "englishLabel": "AI Credit Overages",
+                  "englishPath": "Settings > Models > AI Credit Overages",
+                  "controlType": "toggle",
+                  "englishOptions": [
+                    "Off",
+                    "On"
+                  ],
+                  "defaultEnglish": "Off",
+                  "risk": "caution",
+                  "docUrl": "https://antigravity.google/docs/settings#global-settings",
+                  "matchKeywords": [
+                    "ai credit overages",
+                    "overages"
+                  ],
+                  "configKey": "useAiCredits"
+                },
+                {
+                  "id": "models.orchestrator_settings",
+                  "englishLabel": "Orchestrator Settings (Orchestrator & Executor Models)",
+                  "englishPath": "Settings > Models > Orchestrator Settings",
+                  "controlType": "select",
+                  "englishOptions": [
+                    "Orchestrator Model + Thinking Effort",
+                    "Executor Model + Thinking Effort"
+                  ],
+                  "defaultEnglish": "High thinking effort when available (Pro / Ultra)",
+                  "risk": "safe",
+                  "since": "v2.35.0",
+                  "docUrl": "https://antigravity.google/docs/models#orchestrator",
+                  "matchKeywords": [
+                    "orchestrator settings",
+                    "orchestrator model",
+                    "executor model",
+                    "high thinking effort"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "environment",
+          "englishLabel": "Environment",
+          "icon": "folder",
+          "sections": [
+            {
+              "id": "developer-advanced-sec",
+              "englishLabel": "Developer & Environment",
+              "items": [
+                {
+                  "id": "general.dev_terminal",
+                  "englishLabel": "Terminal",
+                  "englishPath": "Settings > General > Terminal",
+                  "controlType": "info",
+                  "englishOptions": [
+                    "Shell environment & terminal behavior"
+                  ],
+                  "defaultEnglish": "System default login shell",
+                  "risk": "caution",
+                  "tuckedInKnowledgeWork": true,
+                  "docUrl": "https://antigravity.google/docs/settings#interface-layout",
+                  "matchKeywords": [
+                    "terminal",
+                    "advanced settings"
+                  ]
+                },
+                {
+                  "id": "general.dev_workspaces",
+                  "englishLabel": "Workspaces",
+                  "englishPath": "Settings > General > Workspaces",
+                  "controlType": "info",
+                  "englishOptions": [
+                    "Git worktree & folder handling"
+                  ],
+                  "defaultEnglish": "Auto-detect Git worktrees",
+                  "risk": "safe",
+                  "tuckedInKnowledgeWork": true,
+                  "docUrl": "https://antigravity.google/docs/settings#interface-layout",
+                  "matchKeywords": [
+                    "workspaces",
+                    "worktree",
+                    "advanced settings"
+                  ]
+                },
+                {
+                  "id": "general.dev_labs",
+                  "englishLabel": "Labs",
+                  "englishPath": "Settings > General > Labs",
+                  "controlType": "toggle",
+                  "englishOptions": [
+                    "Experimental features"
+                  ],
+                  "defaultEnglish": "Off",
+                  "risk": "caution",
+                  "tuckedInKnowledgeWork": true,
+                  "docUrl": "https://antigravity.google/docs/settings#interface-layout",
+                  "matchKeywords": [
+                    "labs",
+                    "experimental",
+                    "advanced settings"
+                  ]
+                },
+                {
+                  "id": "project.environment_setup",
+                  "englishLabel": "Environment (Setup Routine / env-setup.sh)",
+                  "englishPath": "Settings > Projects > Environment",
+                  "controlType": "action",
+                  "englishOptions": [
+                    "Edit env-setup.sh"
+                  ],
+                  "defaultEnglish": "None (used for remote/cloud project bootstrap)",
+                  "risk": "caution",
+                  "since": "v2.33.0",
+                  "docUrl": "https://antigravity.google/docs/changelog",
+                  "matchKeywords": [
+                    "env-setup.sh",
+                    "setup routine",
+                    "environment"
+                  ]
+                },
+                {
+                  "id": "project.ssh_host",
+                  "englishLabel": "SSH Host Connection",
+                  "englishPath": "Sidebar / Project Menu > SSH Host…",
+                  "controlType": "action",
+                  "englishOptions": [
+                    "~/.ssh/config hosts",
+                    "Custom SSH config file"
+                  ],
+                  "defaultEnglish": "This Computer (local)",
+                  "risk": "caution",
+                  "since": "v2.33.0",
+                  "docUrl": "https://antigravity.google/docs/ssh",
+                  "matchKeywords": [
+                    "ssh host",
+                    "openssh"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "browser",
+          "englishLabel": "Browser",
+          "icon": "globe",
+          "sections": [
+            {
+              "id": "browser-builtin-sec",
+              "englishLabel": "Built-in Browser",
+              "docUrl": "https://antigravity.google/docs/browser#built-in-browser",
+              "items": [
+                {
+                  "id": "browser.open_links_in",
+                  "englishLabel": "Open Links In",
+                  "englishPath": "Settings > Browser > Open Links In",
+                  "controlType": "segmented",
+                  "englishOptions": [
+                    "Built-in Browser",
+                    "External Browser"
+                  ],
+                  "defaultEnglish": "Built-in Browser",
+                  "risk": "safe",
+                  "since": "v2.30.0",
+                  "docUrl": "https://antigravity.google/docs/browser#built-in-browser",
+                  "matchKeywords": [
+                    "open links in",
+                    "built-in browser",
+                    "external browser"
+                  ]
+                },
+                {
+                  "id": "browser.download_location",
+                  "englishLabel": "Download Location",
+                  "englishPath": "Settings > Browser > Download Location",
+                  "controlType": "action",
+                  "englishOptions": [
+                    "Change…",
+                    "Reset"
+                  ],
+                  "defaultEnglish": "~/Downloads",
+                  "risk": "safe",
+                  "since": "v2.30.0",
+                  "docUrl": "https://antigravity.google/docs/browser#built-in-browser",
+                  "matchKeywords": [
+                    "download location"
+                  ]
+                },
+                {
+                  "id": "browser.browsing_history",
+                  "englishLabel": "Browsing History",
+                  "englishPath": "Settings > Browser > Browsing History",
+                  "controlType": "action",
+                  "englishOptions": [
+                    "Clear"
+                  ],
+                  "defaultEnglish": "Retained for address-bar suggestions",
+                  "risk": "safe",
+                  "since": "v2.30.0",
+                  "docUrl": "https://antigravity.google/docs/browser#built-in-browser",
+                  "matchKeywords": [
+                    "browsing history"
+                  ]
+                },
+                {
+                  "id": "browser.cookies_site_data",
+                  "englishLabel": "Cookies & Built-in Browser Data",
+                  "englishPath": "Settings > Browser > Cookies & Site Data",
+                  "controlType": "action",
+                  "englishOptions": [
+                    "List cookies by site",
+                    "Delete site cookies",
+                    "Clear all built-in browser data"
+                  ],
+                  "defaultEnglish": "Isolated persistent profile per Antigravity account",
+                  "risk": "caution",
+                  "since": "v2.38.0",
+                  "docUrl": "https://antigravity.google/docs/changelog",
+                  "matchKeywords": [
+                    "listing cookies by site",
+                    "deleting cookies",
+                    "built-in browser data"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "browser-subagent-sec",
+              "englishLabel": "Browser Subagent",
+              "docUrl": "https://antigravity.google/docs/browser#browser-subagent",
+              "items": [
+                {
+                  "id": "browser.actuation_rules",
+                  "englishLabel": "Browser Actuation Rules",
+                  "englishPath": "Settings > Browser > Browser Actuation Rules",
+                  "controlType": "rules",
+                  "englishOptions": [
+                    "Execute URLs (Allow / Ask / Deny)",
+                    "Download files (Allow / Ask / Deny)"
+                  ],
+                  "defaultEnglish": "Ask before unapproved sites or downloads",
+                  "risk": "high",
+                  "since": "v2.30.0",
+                  "docUrl": "https://antigravity.google/docs/browser#browser-subagent",
+                  "matchKeywords": [
+                    "browser actuation rules",
+                    "execute urls",
+                    "download files"
+                  ]
+                },
+                {
+                  "id": "browser.js_execution_policy",
+                  "englishLabel": "Browser Javascript Execution Policy",
+                  "englishPath": "Settings > Browser > Browser Javascript Execution Policy",
+                  "controlType": "select",
+                  "englishOptions": [
+                    "Request Review",
+                    "Always Proceed",
+                    "Disabled"
+                  ],
+                  "defaultEnglish": "Request Review (shown only in Chrome DevTools MCP mode)",
+                  "risk": "high",
+                  "docUrl": "https://antigravity.google/docs/browser#browser-subagent",
+                  "matchKeywords": [
+                    "browser javascript execution policy",
+                    "evaluate_script"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "project",
+      "englishLabel": "Projects",
+      "tabs": [
+        {
+          "id": "project-folders",
+          "englishLabel": "Folders & Worktrees",
+          "icon": "folder",
+          "sections": [
+            {
+              "id": "project-folders-sec",
+              "englishLabel": "Folders",
+              "items": [
+                {
+                  "id": "project.folders_worktree",
+                  "englishLabel": "Folders (Local vs Worktree)",
+                  "englishPath": "Settings > Projects > Folders",
+                  "controlType": "segmented",
+                  "englishOptions": [
+                    "Local",
+                    "Worktree"
+                  ],
+                  "defaultEnglish": "Local (Worktree prompted on Git repos in Software Engineering layout)",
+                  "risk": "safe",
+                  "docUrl": "https://antigravity.google/docs/projects",
+                  "matchKeywords": [
+                    "folders",
+                    "worktree",
+                    "local"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "project-permissions",
+          "englishLabel": "Project Permissions",
+          "icon": "shield",
+          "sections": [
+            {
+              "id": "project-perms-sec",
+              "englishLabel": "Per-Project Overrides",
+              "items": [
+                {
+                  "id": "project.permission_preset",
+                  "englishLabel": "Project Permission Preset",
+                  "englishPath": "Settings > Projects > Permission Preset",
+                  "controlType": "select",
+                  "englishOptions": [
+                    "Inherit Global",
+                    "Request Review",
+                    "Default",
+                    "Auto",
+                    "Turbo"
+                  ],
+                  "defaultEnglish": "Inherit Global",
+                  "risk": "high",
+                  "visibility": {
+                    "account": [
+                      "personal"
+                    ]
+                  },
+                  "docUrl": "https://antigravity.google/docs/permissions#for-a-single-project",
+                  "matchKeywords": [
+                    "inherit global",
+                    "project settings",
+                    "permission preset"
+                  ]
+                },
+                {
+                  "id": "project.legacy_overrides",
+                  "englishLabel": "Project Legacy Execution / File / Sandbox Policies",
+                  "englishPath": "Settings > Projects > Agent Settings",
+                  "controlType": "select",
+                  "englishOptions": [
+                    "Terminal execution policy",
+                    "Outside of folder file access",
+                    "Sandbox mode"
+                  ],
+                  "defaultEnglish": "Inherits global enterprise policy",
+                  "risk": "high",
+                  "visibility": {
+                    "account": [
+                      "enterprise"
+                    ]
+                  },
+                  "docUrl": "https://antigravity.google/docs/settings#project-settings",
+                  "matchKeywords": [
+                    "outside of folder file access policy",
+                    "sandbox mode"
+                  ]
+                }
+              ],
+              "advancedItems": [
+                {
+                  "id": "project.permission_grants",
+                  "englishLabel": "Project Permission Grants",
+                  "englishPath": "Settings > Projects > Permission Grants",
+                  "controlType": "rules",
+                  "englishOptions": [
+                    "Project-scoped Deny / Ask / Allow rules"
+                  ],
+                  "defaultEnglish": "Empty (uses global rules)",
+                  "risk": "high",
+                  "tuckedInKnowledgeWork": true,
+                  "docUrl": "https://antigravity.google/docs/permissions",
+                  "matchKeywords": [
+                    "permission grants",
+                    "project-scoped"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "project-customizations",
+          "englishLabel": "Customizations",
+          "icon": "puzzle",
+          "sections": [
+            {
+              "id": "project-custom-sec",
+              "englishLabel": "Active Customizations",
+              "items": [
+                {
+                  "id": "project.customizations_view",
+                  "englishLabel": "Project Customizations Overview",
+                  "englishPath": "Settings > Projects > Customizations (manage via Sidebar > Customizations)",
+                  "controlType": "info",
+                  "englishOptions": [
+                    "Skills",
+                    "Rules",
+                    "MCP Servers",
+                    "Plugins"
+                  ],
+                  "defaultEnglish": "Derived from global + project folders",
+                  "risk": "safe",
+                  "docUrl": "https://antigravity.google/docs/settings#project-settings",
+                  "matchKeywords": [
+                    "customizations",
+                    "skills",
+                    "mcp servers",
+                    "plugins"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "standalone",
+      "englishLabel": "Not in Project",
+      "tabs": [
+        {
+          "id": "standalone-settings",
+          "englishLabel": "Conversations",
+          "icon": "chat",
+          "sections": [
+            {
+              "id": "standalone-sec",
+              "englishLabel": "Not in Project",
+              "items": [
+                {
+                  "id": "standalone.scratch_behavior",
+                  "englishLabel": "Scratch Directory & Independent Overrides",
+                  "englishPath": "Settings > Standalone Conversations",
+                  "controlType": "info",
+                  "englishOptions": [
+                    "Runs in local scratch directory",
+                    "Independent permission & execution overrides"
+                  ],
+                  "defaultEnglish": "Uses local scratch dir + global permissions",
+                  "risk": "caution",
+                  "docUrl": "https://antigravity.google/docs/settings#standalone-conversations",
+                  "matchKeywords": [
+                    "standalone conversations",
+                    "scratch directory"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "footer",
+      "englishLabel": "Account & Feedback",
+      "tabs": [
+        {
+          "id": "feedback",
+          "englishLabel": "Give Feedback",
+          "icon": "message",
+          "sections": [
+            {
+              "id": "feedback-sec",
+              "englishLabel": "Give Feedback",
+              "items": [
+                {
+                  "id": "feedback.send_report",
+                  "englishLabel": "Send Feedback",
+                  "englishPath": "Settings > Feedback",
+                  "controlType": "action",
+                  "englishOptions": [
+                    "Open feedback form"
+                  ],
+                  "defaultEnglish": "Manual submission only",
+                  "risk": "safe",
+                  "docUrl": "https://antigravity.google/docs/settings#miscellaneous",
+                  "matchKeywords": [
+                    "feedback"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "account",
+          "englishLabel": "Account",
+          "icon": "user",
+          "sections": [
+            {
+              "id": "account-profile-sec",
+              "englishLabel": "Account & License",
+              "items": [
+                {
+                  "id": "account.sign_in_license",
+                  "englishLabel": "Google Account & License Picker",
+                  "englishPath": "Settings > Account",
+                  "controlType": "select",
+                  "englishOptions": [
+                    "Personal Plan",
+                    "Google AI Pro / Ultra",
+                    "Workspace / Gemini Enterprise",
+                    "Pay-As-You-Go (GCP Project)"
+                  ],
+                  "defaultEnglish": "Active signed-in Google Account",
+                  "risk": "caution",
+                  "since": "v2.38.0",
+                  "docUrl": "https://antigravity.google/docs/settings#global-settings",
+                  "matchKeywords": [
+                    "license picker",
+                    "organization",
+                    "google cloud project",
+                    "pay-as-you-go"
+                  ]
+                },
+                {
+                  "id": "account.hide_name_email",
+                  "englishLabel": "Hide name and email",
+                  "englishPath": "Settings > Account > Hide name and email",
+                  "controlType": "toggle",
+                  "englishOptions": [
+                    "Off",
+                    "On"
+                  ],
+                  "defaultEnglish": "Off",
+                  "risk": "safe",
+                  "since": "v2.38.0",
+                  "docUrl": "https://antigravity.google/docs/changelog",
+                  "matchKeywords": [
+                    "hide name and email",
+                    "mask your display name",
+                    "screen-sharing"
+                  ]
+                },
+                {
+                  "id": "account.telemetry",
+                  "englishLabel": "Enable Telemetry",
+                  "englishPath": "Settings > Account > Enable Telemetry",
+                  "controlType": "toggle",
+                  "englishOptions": [
+                    "On",
+                    "Off"
+                  ],
+                  "defaultEnglish": "Plan-dependent (opt-out available on personal accounts)",
+                  "risk": "caution",
+                  "docUrl": "https://antigravity.google/docs/settings#data-collection-settings",
+                  "matchKeywords": [
+                    "enable telemetry",
+                    "telemetry",
+                    "data collection"
+                  ]
+                },
+                {
+                  "id": "account.admin_policies",
+                  "englishLabel": "Organization Admin Policies (admin_settings.json)",
+                  "englishPath": "Settings > Account (Managed Policy)",
+                  "controlType": "info",
+                  "englishOptions": [
+                    "Lock sign-in",
+                    "Permission ceilings",
+                    "Disable Remote Control",
+                    "Restrict plugins"
+                  ],
+                  "defaultEnglish": "Managed by organization IT admin",
+                  "risk": "caution",
+                  "since": "v2.33.0",
+                  "visibility": {
+                    "account": [
+                      "enterprise"
+                    ]
+                  },
+                  "docUrl": "https://antigravity.google/docs/changelog",
+                  "matchKeywords": [
+                    "admin_settings.json",
+                    "device management policies",
+                    "permission ceilings"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
