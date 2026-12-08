@@ -79,7 +79,9 @@
     "labelAdvancedRow": "Advanced",
     "labelSearchShort": "Search settings",
     "labelGeneralSubtitle": "Configure agent execution, queued message delivery, and permissions.",
-    "labelClickForGuide": "Click row for detailed explanation & official link"
+    "labelClickForGuide": "Click row for detailed explanation & official link",
+    "labelWebDemoBadge": "Web Demo (Read-Only)",
+    "labelWebDemoBanner": "Running as a static Web preview. Controls here preview diffs and generate CLI commands only (zero upload). Run locally to inspect and apply directly to ~/.gemini/config/config.json."
   },
   "modes": {
     "layout": {

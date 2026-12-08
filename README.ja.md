@@ -4,6 +4,16 @@
 
 **Google Antigravity デスクトップ版の「Settings」画面**を、英語原文ラベルを残したまま **5言語（日・英・簡体中・韓・西）** で分かりやすく解説し、手元の `~/.gemini/config/config.json` を安全に診断・選択反映できる非公式・ゼロ依存のブラウザ／PWA コンパニオンです。
 
+> **オンライン Web デモ（読み取り専用）**: https://mlabo-org.github.io/antigravity-settings-companion/
+>
+> | 機能 | Web デモ（GitHub Pages） | ローカル起動（`./tools/launch.mjs`） |
+> | :--- | :--- | :--- |
+> | 5 言語の設定ミラー解説・検索・目的別レシピ | 利用可 | 利用可 |
+> | ファイル選択によるブラウザ内 `config.json` 診断（外部送信なし） | 利用可 | 利用可 |
+> | 変更差分プレビュー ＆ 適用 CLI コマンド生成 | 利用可 | 利用可 |
+> | 手元の `~/.gemini/config/config.json` の自動読込 | 不可（静的サイトのため無効） | 利用可 |
+> | `.bak` バックアップ付きワンクリック反映 ＆ 公式ドキュメント即時同期 | 不可（静的サイトのため無効） | 利用可 |
+
 ![Antigravity Settings Companion — 設定ミラー画面（ダークモード・日本語）](docs/screenshot-main-ja.png)
 
 ## 主な特徴

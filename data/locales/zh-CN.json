@@ -79,7 +79,9 @@
     "labelAdvancedRow": "高级",
     "labelSearchShort": "搜索设置",
     "labelGeneralSubtitle": "配置代理执行、排队消息发送与权限策略。",
-    "labelClickForGuide": "点击条目展开详细说明与官方文档链接"
+    "labelClickForGuide": "点击条目展开详细说明与官方文档链接",
+    "labelWebDemoBadge": "Web 演示（只读）",
+    "labelWebDemoBanner": "当前以静态 Web 演示运行。此处操作仅预览差异并生成 CLI 命令（不上传任何文件）。如需直接读取或写入 ~/.gemini/config/config.json，请在本地运行。"
   },
   "modes": {
     "layout": {

@@ -4,6 +4,16 @@
 
 An unofficial, zero-dependency, multilingual browser & PWA companion for **Google Antigravity Desktop App Settings**. It mirrors the native Settings hierarchy from JSON schemas, keeps the exact English UI labels alongside **5-language explanations (`en`, `ja`, `zh-CN`, `ko`, `es`)**, stays in sync with official Antigravity Markdown documentation (`https://antigravity.google/docs/*.md`), and lets you safely inspect and selectively patch verified keys in `~/.gemini/config/config.json`.
 
+> **Live Web Demo (Read-Only)**: https://mlabo-org.github.io/antigravity-settings-companion/
+>
+> | Feature | Web Demo (GitHub Pages) | Local Mode (`./tools/launch.mjs`) |
+> | :--- | :--- | :--- |
+> | 5-language Settings mirror, search & Setup Recipes | Available | Available |
+> | In-browser `config.json` file picker diagnosis (zero upload) | Available | Available |
+> | Diff preview & copyable CLI patch command | Available | Available |
+> | Auto-read local `~/.gemini/config/config.json` | Disabled (static site) | Available |
+> | One-click apply with `.bak` backup & live official docs sync | Disabled (static site) | Available |
+
 ![Antigravity Settings Companion — Main Settings Mirror (Dark Mode)](docs/screenshot-main-en.png)
 
 ## Highlights

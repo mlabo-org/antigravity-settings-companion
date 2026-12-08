@@ -79,7 +79,9 @@
     "labelAdvancedRow": "고급",
     "labelSearchShort": "설정 검색",
     "labelGeneralSubtitle": "에이전트 실행, 대기 메시지 전송 및 권한을 구성합니다.",
-    "labelClickForGuide": "항목을 클릭하면 상세 설명과 공식 문서 링크가 열립니다"
+    "labelClickForGuide": "항목을 클릭하면 상세 설명과 공식 문서 링크가 열립니다",
+    "labelWebDemoBadge": "웹 데모 (읽기 전용)",
+    "labelWebDemoBanner": "정적 웹 미리보기 모드입니다. 여기서는 변경 차이 미리보기와 CLI 명령 생성만 지원합니다(외부 전송 없음). ~/.gemini/config/config.json 직접 읽기·반영은 로컬 실행 시 사용할 수 있습니다."
   },
   "modes": {
     "layout": {

@@ -79,7 +79,9 @@
     "labelAdvancedRow": "詳細設定",
     "labelSearchShort": "設定を検索",
     "labelGeneralSubtitle": "エージェントの実行、キュー送信、権限を設定します。",
-    "labelClickForGuide": "行をクリックすると詳しい解説・おすすめ・公式リンクが開きます"
+    "labelClickForGuide": "行をクリックすると詳しい解説・おすすめ・公式リンクが開きます",
+    "labelWebDemoBadge": "Web デモ（読み取り専用）",
+    "labelWebDemoBanner": "静的 Web デモとして動作中です。ここでの操作は差分プレビューと適用 CLI コマンド生成のみ行います（外部送信なし）。~/.gemini/config/config.json の自動読込・直接反映はローカル起動で利用できます。"
   },
   "modes": {
     "layout": {

@@ -781,6 +781,7 @@ function renderSettingsView() {
     .join('');
 
   els.viewHost.innerHTML = `
+    ${renderWebDemoNotice()}
     <header class="page-header">
       <div class="page-title-row">
         <h1>${formatBilingualHtml(currentTab.englishLabel, tabTitle)}</h1>
@@ -789,6 +790,17 @@ function renderSettingsView() {
       <p class="page-subtitle">${escapeHtml(tabSubtitle)}</p>
     </header>
     ${sectionsHtml}
+  `;
+}
+
+function renderWebDemoNotice() {
+  if (state.localSyncAvailable) return '';
+  return `
+    <div class="web-demo-banner" role="note">
+      <span class="web-demo-pill">${escapeHtml(tUi('labelWebDemoBadge', 'Web Demo (Read-Only)'))}</span>
+      <span>${escapeHtml(tUi('labelWebDemoBanner'))}</span>
+      <a href="https://github.com/mlabo-org/antigravity-settings-companion#quick-start" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </div>
   `;
 }
 
@@ -861,6 +873,7 @@ function renderConfigView() {
     .join('');
 
   els.viewHost.innerHTML = `
+    ${renderWebDemoNotice()}
     <header class="page-header">
       <h1>${escapeHtml(tUi('labelConfigTitle'))}</h1>
       <p class="page-subtitle">${escapeHtml(tUi('labelConfigSubtitle'))}</p>

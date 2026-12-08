@@ -1,4 +1,4 @@
-const CACHE_NAME = 'agy-settings-companion-v10';
+const CACHE_NAME = 'agy-settings-companion-v11';
 const CORE_ASSETS = [
   './',
   './index.html',

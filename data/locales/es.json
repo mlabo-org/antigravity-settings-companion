@@ -79,7 +79,9 @@
     "labelAdvancedRow": "Avanzado",
     "labelSearchShort": "Buscar ajustes",
     "labelGeneralSubtitle": "Configura la ejecución del agente, la entrega de mensajes en cola y los permisos.",
-    "labelClickForGuide": "Haz clic en una fila para ver la guía detallada y el enlace oficial"
+    "labelClickForGuide": "Haz clic en una fila para ver la guía detallada y el enlace oficial",
+    "labelWebDemoBadge": "Demo Web (Solo lectura)",
+    "labelWebDemoBanner": "Ejecutando en modo demo web estático. Los controles solo previsualizan diffs y generan comandos CLI (sin subir datos). Ejecútalo localmente para aplicar cambios en ~/.gemini/config/config.json."
   },
   "modes": {
     "layout": {
