@@ -1,55 +1,69 @@
 {
   "schemaVersion": 1,
-  "lastSyncedAt": "2026-12-14T18:27:44.567Z",
-  "detectedAppVersion": "v2.40.0",
+  "lastSyncedAt": "2026-12-15T22:40:02.390Z",
+  "detectedAppVersion": "v2.41.1",
   "recentAppVersions": [
+    "v2.41.1",
+    "v2.40.1",
     "v2.40.0",
     "v2.39.0",
     "v2.38.0",
     "v2.37.0",
     "v2.36.0",
-    "v2.35.2",
-    "v2.35.1",
-    "v2.35.0"
+    "v2.35.2"
   ],
   "totalSources": 11,
   "succeededSources": 11,
-  "changedCount": 5,
+  "changedCount": 7,
   "changedSources": [
     {
       "id": "agent-settings",
       "title": "Agent settings",
-      "previousHash": "25f0e70f4b6c",
-      "currentHash": "94389dd9fc07",
-      "lastModified": "Mon, 14 Dec 2026 05:20:15 GMT"
-    },
-    {
-      "id": "sandbox",
-      "title": "Terminal sandbox",
-      "previousHash": "086dbd92d087",
-      "currentHash": "6f20b4f82995",
-      "lastModified": "Mon, 14 Dec 2026 05:20:16 GMT"
-    },
-    {
-      "id": "permissions",
-      "title": "Agent permissions",
-      "previousHash": "53baa602e973",
-      "currentHash": "ad48b47d569b",
-      "lastModified": "Mon, 14 Dec 2026 05:20:16 GMT"
+      "previousHash": "94389dd9fc07",
+      "currentHash": "473c127eb3de",
+      "lastModified": "Tue, 15 Dec 2026 22:12:41 GMT"
     },
     {
       "id": "settings",
       "title": "Settings",
-      "previousHash": "3a9ff596ef66",
-      "currentHash": "481ccd85f66b",
-      "lastModified": "Mon, 14 Dec 2026 05:20:16 GMT"
+      "previousHash": "481ccd85f66b",
+      "currentHash": "21c2c1c764f4",
+      "lastModified": "Tue, 15 Dec 2026 22:12:42 GMT"
+    },
+    {
+      "id": "permissions",
+      "title": "Agent permissions",
+      "previousHash": "ad48b47d569b",
+      "currentHash": "47c6b73ab4a8",
+      "lastModified": "Tue, 15 Dec 2026 22:12:42 GMT"
+    },
+    {
+      "id": "models",
+      "title": "Choose a model",
+      "previousHash": "b3d890fcafdd",
+      "currentHash": "4037763fc7ab",
+      "lastModified": "Tue, 15 Dec 2026 22:12:42 GMT"
+    },
+    {
+      "id": "remote-control",
+      "title": "Remote Control",
+      "previousHash": "6dae64784faf",
+      "currentHash": "8d0469994504",
+      "lastModified": "Tue, 15 Dec 2026 22:12:42 GMT"
+    },
+    {
+      "id": "ssh",
+      "title": "Connect over SSH",
+      "previousHash": "2bdcaba112cf",
+      "currentHash": "09c8fd43affc",
+      "lastModified": "Tue, 15 Dec 2026 22:12:42 GMT"
     },
     {
       "id": "changelog",
       "title": "Changelog",
-      "previousHash": "c8cf8267362e",
-      "currentHash": "c65e2238c37c",
-      "lastModified": "Mon, 14 Dec 2026 05:20:15 GMT"
+      "previousHash": "c65e2238c37c",
+      "currentHash": "1bf430dab89b",
+      "lastModified": "Tue, 15 Dec 2026 22:12:41 GMT"
     }
   ],
   "unmatchedChangelogCandidates": [
@@ -91,6 +105,18 @@
     }
   ],
   "recentSettingChanges": [
+    {
+      "version": "v2.41.1",
+      "pathHint": "Settings",
+      "summary": "Added manual plan and quota refresh controls to the Select plan screen, Account settings, the model selector, and quota notification cards, along with a notification when your plan updates.",
+      "matchedCatalog": true
+    },
+    {
+      "version": "v2.41.1",
+      "pathHint": "Settings",
+      "summary": "Enabled the context-window usage indicator option in Appearance settings for enterprise users so they can display it in the composer.",
+      "matchedCatalog": true
+    },
     {
       "version": "v2.40.0",
       "pathHint": "Settings",
@@ -174,24 +200,6 @@
       "pathHint": "Settings",
       "summary": "Fixed an issue where saving settings on a scheduled automation that runs a custom command could overwrite its command arguments.",
       "matchedCatalog": false
-    },
-    {
-      "version": "v2.35.0",
-      "pathHint": "Settings > Models now start at High thinking effort when available instead of the highest a",
-      "summary": "Default Orchestrator and Executor models in Settings > Models now start at High thinking effort when available instead of the highest available effort level.",
-      "matchedCatalog": true
-    },
-    {
-      "version": "v2.35.0",
-      "pathHint": "Settings",
-      "summary": "The Other License auto-assign screen now suggests your discoverable Google Cloud projects in a searchable dropdown during onboarding and in Settings.",
-      "matchedCatalog": true
-    },
-    {
-      "version": "v2.35.0",
-      "pathHint": "Settings > Shortcuts",
-      "summary": "Unbound the default Cmd+U (Ctrl+U on Windows and Linux) shortcut for Automations; you can still assign a custom shortcut in Settings > Shortcuts.",
-      "matchedCatalog": true
     }
   ],
   "errors": [],
@@ -202,11 +210,11 @@
       "url": "https://antigravity.google/docs/settings.md",
       "htmlUrl": "https://antigravity.google/docs/settings",
       "role": "core",
-      "bytes": 47917,
-      "sha256": "481ccd85f66b0f58492a1048845d9ee314a90fd3880a5b875c3ae3fd662121ed",
-      "etag": "W/\"6b1f7c90-bb2d\"",
-      "lastModified": "Mon, 14 Dec 2026 05:20:16 GMT",
-      "fetchedAt": "2026-12-14T18:27:44.567Z",
+      "bytes": 48523,
+      "sha256": "21c2c1c764f4e757e1ed67bea1d0ded9978a378c1fb33d0d5238911c4e3728e3",
+      "etag": "W/\"6b21bb5a-bd8b\"",
+      "lastModified": "Tue, 15 Dec 2026 22:12:42 GMT",
+      "fetchedAt": "2026-12-15T22:40:02.390Z",
       "changedFromPrevious": true,
       "appHeadings": [
         "Antigravity App",
@@ -225,11 +233,11 @@
       "url": "https://antigravity.google/docs/agent-settings.md",
       "htmlUrl": "https://antigravity.google/docs/agent-settings",
       "role": "permissions",
-      "bytes": 9053,
-      "sha256": "94389dd9fc077f2ed3b2b66aa70fc1074fa8761a346a60dbc0d8eb9bd22884ee",
-      "etag": "W/\"6b1f7c8f-235d\"",
-      "lastModified": "Mon, 14 Dec 2026 05:20:15 GMT",
-      "fetchedAt": "2026-12-14T18:27:44.567Z",
+      "bytes": 9807,
+      "sha256": "473c127eb3de9b8f3cd3b6e3b1f9cdc3b5d5fc41fbce7639f1e3776c782a7722",
+      "etag": "W/\"6b21bb59-264f\"",
+      "lastModified": "Tue, 15 Dec 2026 22:12:41 GMT",
+      "fetchedAt": "2026-12-15T22:40:02.390Z",
       "changedFromPrevious": true,
       "appHeadings": [
         "Antigravity App",
@@ -248,11 +256,11 @@
       "url": "https://antigravity.google/docs/permissions.md",
       "htmlUrl": "https://antigravity.google/docs/permissions",
       "role": "permissions",
-      "bytes": 41895,
-      "sha256": "ad48b47d569bc2472cd0b4dac54d3645bdb2f49c2e517b8ea0e76b6f48e6f29a",
-      "etag": "W/\"6b1f7c90-a3a7\"",
-      "lastModified": "Mon, 14 Dec 2026 05:20:16 GMT",
-      "fetchedAt": "2026-12-14T18:27:44.567Z",
+      "bytes": 42474,
+      "sha256": "47c6b73ab4a8e150ccee7429c9bec1422ec6ea9b89b77bfa3c80373c3cec7aed",
+      "etag": "W/\"6b21bb5a-a5ea\"",
+      "lastModified": "Tue, 15 Dec 2026 22:12:42 GMT",
+      "fetchedAt": "2026-12-15T22:40:02.390Z",
       "changedFromPrevious": true,
       "appHeadings": [
         "Antigravity App",
@@ -283,10 +291,10 @@
       "role": "permissions",
       "bytes": 17705,
       "sha256": "6f20b4f8299522554cf911d427f5677c8085186295e042bf9b1867702fb8270a",
-      "etag": "W/\"6b1f7c90-4529\"",
-      "lastModified": "Mon, 14 Dec 2026 05:20:16 GMT",
-      "fetchedAt": "2026-12-14T18:27:44.567Z",
-      "changedFromPrevious": true,
+      "etag": "W/\"6b21bb5a-4529\"",
+      "lastModified": "Tue, 15 Dec 2026 22:12:42 GMT",
+      "fetchedAt": "2026-12-15T22:40:02.390Z",
+      "changedFromPrevious": false,
       "appHeadings": [
         "Antigravity App",
         "Updated permission settings",
@@ -308,12 +316,12 @@
       "url": "https://antigravity.google/docs/models.md",
       "htmlUrl": "https://antigravity.google/docs/models",
       "role": "models",
-      "bytes": 22629,
-      "sha256": "b3d890fcafdd1e72ea1c06337b28edf18e7db93ff2126424883ad7a99ac165b2",
-      "etag": "W/\"6b1f7c90-5865\"",
-      "lastModified": "Mon, 14 Dec 2026 05:20:16 GMT",
-      "fetchedAt": "2026-12-14T18:27:44.567Z",
-      "changedFromPrevious": false,
+      "bytes": 22665,
+      "sha256": "4037763fc7ab5845885d9d9d3e21bc48642abe7eb2ebb0fd2b5a37d03404200b",
+      "etag": "W/\"6b21bb5a-5889\"",
+      "lastModified": "Tue, 15 Dec 2026 22:12:42 GMT",
+      "fetchedAt": "2026-12-15T22:40:02.390Z",
+      "changedFromPrevious": true,
       "appHeadings": [
         "Select a model",
         "Reasoning model",
@@ -339,9 +347,9 @@
       "role": "browser",
       "bytes": 19786,
       "sha256": "c3adce51cda3837a08ae596c39ae3114fac6108ab0dc1fc31d0f6dbb0bfe309c",
-      "etag": "W/\"6b1f7c8f-4d4a\"",
-      "lastModified": "Mon, 14 Dec 2026 05:20:15 GMT",
-      "fetchedAt": "2026-12-14T18:27:44.567Z",
+      "etag": "W/\"6b21bb59-4d4a\"",
+      "lastModified": "Tue, 15 Dec 2026 22:12:41 GMT",
+      "fetchedAt": "2026-12-15T22:40:02.390Z",
       "changedFromPrevious": false,
       "appHeadings": [
         "Start a browser task",
@@ -368,12 +376,12 @@
       "url": "https://antigravity.google/docs/remote-control.md",
       "htmlUrl": "https://antigravity.google/docs/remote-control",
       "role": "application",
-      "bytes": 13124,
-      "sha256": "6dae64784fafd221520f4a1ee78edfbd8576d7cbbd7813effe3eaec06e9907e6",
-      "etag": "W/\"6b1f7c90-3344\"",
-      "lastModified": "Mon, 14 Dec 2026 05:20:16 GMT",
-      "fetchedAt": "2026-12-14T18:27:44.567Z",
-      "changedFromPrevious": false,
+      "bytes": 13990,
+      "sha256": "8d046999450423f69e988efe2ffd92ae6e1738a5797cfe5b37f396f81730c8bc",
+      "etag": "W/\"6b21bb5a-36a6\"",
+      "lastModified": "Tue, 15 Dec 2026 22:12:42 GMT",
+      "fetchedAt": "2026-12-15T22:40:02.390Z",
+      "changedFromPrevious": true,
       "appHeadings": [
         "Antigravity App",
         "Enabling Remote Control in the Antigravity App",
@@ -390,9 +398,9 @@
       "role": "voice",
       "bytes": 23773,
       "sha256": "22eae0b1856b7adb319b2c03a60e553075a8d0df733278b49c93e96f9490c20b",
-      "etag": "W/\"6b1f7c90-5cdd\"",
-      "lastModified": "Mon, 14 Dec 2026 05:20:16 GMT",
-      "fetchedAt": "2026-12-14T18:27:44.567Z",
+      "etag": "W/\"6b21bb5a-5cdd\"",
+      "lastModified": "Tue, 15 Dec 2026 22:12:42 GMT",
+      "fetchedAt": "2026-12-15T22:40:02.390Z",
       "changedFromPrevious": false,
       "appHeadings": [
         "Antigravity App"
@@ -406,9 +414,9 @@
       "role": "projects",
       "bytes": 6479,
       "sha256": "d497796ba7b1c6f5102bcc085a3f5d045ed162984df6ca4fdfb124e84961891b",
-      "etag": "W/\"6b1f7c90-194f\"",
-      "lastModified": "Mon, 14 Dec 2026 05:20:16 GMT",
-      "fetchedAt": "2026-12-14T18:27:44.567Z",
+      "etag": "W/\"6b21bb5a-194f\"",
+      "lastModified": "Tue, 15 Dec 2026 22:12:42 GMT",
+      "fetchedAt": "2026-12-15T22:40:02.390Z",
       "changedFromPrevious": false,
       "appHeadings": [
         "Antigravity App",
@@ -427,12 +435,12 @@
       "url": "https://antigravity.google/docs/ssh.md",
       "htmlUrl": "https://antigravity.google/docs/ssh",
       "role": "projects",
-      "bytes": 9991,
-      "sha256": "2bdcaba112cf4706712fba65b6c5180c5299870b4b881b68395129f8e80cbe06",
-      "etag": "W/\"6b1f7c90-2707\"",
-      "lastModified": "Mon, 14 Dec 2026 05:20:16 GMT",
-      "fetchedAt": "2026-12-14T18:27:44.567Z",
-      "changedFromPrevious": false,
+      "bytes": 9988,
+      "sha256": "09c8fd43affcf6d27f6944ec901d218a3e4275b0163b5f619311db12657fba73",
+      "etag": "W/\"6b21bb5a-2704\"",
+      "lastModified": "Tue, 15 Dec 2026 22:12:42 GMT",
+      "fetchedAt": "2026-12-15T22:40:02.390Z",
+      "changedFromPrevious": true,
       "appHeadings": [
         "Choose how to work remotely",
         "Requirements",
@@ -451,21 +459,21 @@
       "url": "https://antigravity.google/docs/changelog.md",
       "htmlUrl": "https://antigravity.google/docs/changelog",
       "role": "changelog",
-      "bytes": 806132,
-      "sha256": "c65e2238c37ca34c4e93d42e8bd4b0c53836ea8a55d28cd9828d208ac60d86ff",
-      "etag": "W/\"6b1f7c8f-c4cf4\"",
-      "lastModified": "Mon, 14 Dec 2026 05:20:15 GMT",
-      "fetchedAt": "2026-12-14T18:27:44.567Z",
+      "bytes": 812890,
+      "sha256": "1bf430dab89b47505f5ab3bd71453e66249fa9ee35b79a428af0979a852d2aa3",
+      "etag": "W/\"6b21bb59-c675a\"",
+      "lastModified": "Tue, 15 Dec 2026 22:12:41 GMT",
+      "fetchedAt": "2026-12-15T22:40:02.390Z",
       "changedFromPrevious": true,
       "appHeadings": [
+        "v2.41.1",
+        "v2.40.1",
         "v2.40.0",
         "v2.39.0",
         "v2.38.0",
         "v2.37.0",
         "v2.36.0",
-        "v2.35.2",
-        "v2.35.1",
-        "v2.35.0"
+        "v2.35.2"
       ]
     }
   }
