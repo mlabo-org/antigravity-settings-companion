@@ -1,34 +1,27 @@
 {
   "schemaVersion": 1,
-  "lastSyncedAt": "2026-12-16T13:56:04.612Z",
-  "detectedAppVersion": "v2.41.1",
+  "lastSyncedAt": "2026-12-17T09:13:23.057Z",
+  "detectedAppVersion": "v2.41.2",
   "recentAppVersions": [
+    "v2.41.2",
     "v2.41.1",
     "v2.40.1",
     "v2.40.0",
     "v2.39.0",
     "v2.38.0",
     "v2.37.0",
-    "v2.36.0",
-    "v2.35.2"
+    "v2.36.0"
   ],
   "totalSources": 11,
   "succeededSources": 11,
-  "changedCount": 2,
+  "changedCount": 1,
   "changedSources": [
     {
-      "id": "permissions",
-      "title": "Agent permissions",
-      "previousHash": "47c6b73ab4a8",
-      "currentHash": "5b008015e108",
-      "lastModified": "Wed, 16 Dec 2026 08:33:49 GMT"
-    },
-    {
-      "id": "projects",
-      "title": "Projects",
-      "previousHash": "d497796ba7b1",
-      "currentHash": "ae2537ed1ba6",
-      "lastModified": "Wed, 16 Dec 2026 08:33:49 GMT"
+      "id": "changelog",
+      "title": "Changelog",
+      "previousHash": "1bf430dab89b",
+      "currentHash": "d00bb0aafee5",
+      "lastModified": "Wed, 16 Dec 2026 23:56:12 GMT"
     }
   ],
   "unmatchedChangelogCandidates": [
@@ -177,9 +170,9 @@
       "role": "core",
       "bytes": 48523,
       "sha256": "21c2c1c764f4e757e1ed67bea1d0ded9978a378c1fb33d0d5238911c4e3728e3",
-      "etag": "W/\"6b224ced-bd8b\"",
-      "lastModified": "Wed, 16 Dec 2026 08:33:49 GMT",
-      "fetchedAt": "2026-12-16T13:56:04.612Z",
+      "etag": "W/\"6b23251d-bd8b\"",
+      "lastModified": "Wed, 16 Dec 2026 23:56:13 GMT",
+      "fetchedAt": "2026-12-17T09:13:23.057Z",
       "changedFromPrevious": false,
       "appHeadings": [
         "Antigravity App",
@@ -200,9 +193,9 @@
       "role": "permissions",
       "bytes": 9807,
       "sha256": "473c127eb3de9b8f3cd3b6e3b1f9cdc3b5d5fc41fbce7639f1e3776c782a7722",
-      "etag": "W/\"6b224ced-264f\"",
-      "lastModified": "Wed, 16 Dec 2026 08:33:49 GMT",
-      "fetchedAt": "2026-12-16T13:56:04.612Z",
+      "etag": "W/\"6b23251c-264f\"",
+      "lastModified": "Wed, 16 Dec 2026 23:56:12 GMT",
+      "fetchedAt": "2026-12-17T09:13:23.057Z",
       "changedFromPrevious": false,
       "appHeadings": [
         "Antigravity App",
@@ -223,10 +216,10 @@
       "role": "permissions",
       "bytes": 42626,
       "sha256": "5b008015e108722805f7bfb625c498ea0ea2646bb0dd3f4e5febf1d1fd467e78",
-      "etag": "W/\"6b224ced-a682\"",
-      "lastModified": "Wed, 16 Dec 2026 08:33:49 GMT",
-      "fetchedAt": "2026-12-16T13:56:04.612Z",
-      "changedFromPrevious": true,
+      "etag": "W/\"6b23251d-a682\"",
+      "lastModified": "Wed, 16 Dec 2026 23:56:13 GMT",
+      "fetchedAt": "2026-12-17T09:13:23.057Z",
+      "changedFromPrevious": false,
       "appHeadings": [
         "Antigravity App",
         "Updated permission settings",
@@ -256,9 +249,9 @@
       "role": "permissions",
       "bytes": 17705,
       "sha256": "6f20b4f8299522554cf911d427f5677c8085186295e042bf9b1867702fb8270a",
-      "etag": "W/\"6b224ced-4529\"",
-      "lastModified": "Wed, 16 Dec 2026 08:33:49 GMT",
-      "fetchedAt": "2026-12-16T13:56:04.612Z",
+      "etag": "W/\"6b23251d-4529\"",
+      "lastModified": "Wed, 16 Dec 2026 23:56:13 GMT",
+      "fetchedAt": "2026-12-17T09:13:23.057Z",
       "changedFromPrevious": false,
       "appHeadings": [
         "Antigravity App",
@@ -283,9 +276,9 @@
       "role": "models",
       "bytes": 22665,
       "sha256": "4037763fc7ab5845885d9d9d3e21bc48642abe7eb2ebb0fd2b5a37d03404200b",
-      "etag": "W/\"6b224ced-5889\"",
-      "lastModified": "Wed, 16 Dec 2026 08:33:49 GMT",
-      "fetchedAt": "2026-12-16T13:56:04.612Z",
+      "etag": "W/\"6b23251d-5889\"",
+      "lastModified": "Wed, 16 Dec 2026 23:56:13 GMT",
+      "fetchedAt": "2026-12-17T09:13:23.057Z",
       "changedFromPrevious": false,
       "appHeadings": [
         "Select a model",
@@ -312,9 +305,9 @@
       "role": "browser",
       "bytes": 19786,
       "sha256": "c3adce51cda3837a08ae596c39ae3114fac6108ab0dc1fc31d0f6dbb0bfe309c",
-      "etag": "W/\"6b224ced-4d4a\"",
-      "lastModified": "Wed, 16 Dec 2026 08:33:49 GMT",
-      "fetchedAt": "2026-12-16T13:56:04.612Z",
+      "etag": "W/\"6b23251c-4d4a\"",
+      "lastModified": "Wed, 16 Dec 2026 23:56:12 GMT",
+      "fetchedAt": "2026-12-17T09:13:23.057Z",
       "changedFromPrevious": false,
       "appHeadings": [
         "Start a browser task",
@@ -343,9 +336,9 @@
       "role": "application",
       "bytes": 13990,
       "sha256": "8d046999450423f69e988efe2ffd92ae6e1738a5797cfe5b37f396f81730c8bc",
-      "etag": "W/\"6b224ced-36a6\"",
-      "lastModified": "Wed, 16 Dec 2026 08:33:49 GMT",
-      "fetchedAt": "2026-12-16T13:56:04.612Z",
+      "etag": "W/\"6b23251d-36a6\"",
+      "lastModified": "Wed, 16 Dec 2026 23:56:13 GMT",
+      "fetchedAt": "2026-12-17T09:13:23.057Z",
       "changedFromPrevious": false,
       "appHeadings": [
         "Antigravity App",
@@ -363,9 +356,9 @@
       "role": "voice",
       "bytes": 23773,
       "sha256": "22eae0b1856b7adb319b2c03a60e553075a8d0df733278b49c93e96f9490c20b",
-      "etag": "W/\"6b224cee-5cdd\"",
-      "lastModified": "Wed, 16 Dec 2026 08:33:50 GMT",
-      "fetchedAt": "2026-12-16T13:56:04.612Z",
+      "etag": "W/\"6b23251d-5cdd\"",
+      "lastModified": "Wed, 16 Dec 2026 23:56:13 GMT",
+      "fetchedAt": "2026-12-17T09:13:23.057Z",
       "changedFromPrevious": false,
       "appHeadings": [
         "Antigravity App"
@@ -379,10 +372,10 @@
       "role": "projects",
       "bytes": 6692,
       "sha256": "ae2537ed1ba67d8cd5cc58bea19d0637f5de8ca2eff8426518f5f98f5a8dd115",
-      "etag": "W/\"6b224ced-1a24\"",
-      "lastModified": "Wed, 16 Dec 2026 08:33:49 GMT",
-      "fetchedAt": "2026-12-16T13:56:04.612Z",
-      "changedFromPrevious": true,
+      "etag": "W/\"6b23251d-1a24\"",
+      "lastModified": "Wed, 16 Dec 2026 23:56:13 GMT",
+      "fetchedAt": "2026-12-17T09:13:23.057Z",
+      "changedFromPrevious": false,
       "appHeadings": [
         "Antigravity App",
         "What is a project?",
@@ -402,9 +395,9 @@
       "role": "projects",
       "bytes": 9988,
       "sha256": "09c8fd43affcf6d27f6944ec901d218a3e4275b0163b5f619311db12657fba73",
-      "etag": "W/\"6b224ced-2704\"",
-      "lastModified": "Wed, 16 Dec 2026 08:33:49 GMT",
-      "fetchedAt": "2026-12-16T13:56:04.612Z",
+      "etag": "W/\"6b23251d-2704\"",
+      "lastModified": "Wed, 16 Dec 2026 23:56:13 GMT",
+      "fetchedAt": "2026-12-17T09:13:23.057Z",
       "changedFromPrevious": false,
       "appHeadings": [
         "Choose how to work remotely",
@@ -424,21 +417,21 @@
       "url": "https://antigravity.google/docs/changelog.md",
       "htmlUrl": "https://antigravity.google/docs/changelog",
       "role": "changelog",
-      "bytes": 812890,
-      "sha256": "1bf430dab89b47505f5ab3bd71453e66249fa9ee35b79a428af0979a852d2aa3",
-      "etag": "W/\"6b224ced-c675a\"",
-      "lastModified": "Wed, 16 Dec 2026 08:33:49 GMT",
-      "fetchedAt": "2026-12-16T13:56:04.612Z",
-      "changedFromPrevious": false,
+      "bytes": 813271,
+      "sha256": "d00bb0aafee53dfb9edc3347fef1ede2daac4084419e93f13fc653de1829a263",
+      "etag": "W/\"6b23251c-c68d7\"",
+      "lastModified": "Wed, 16 Dec 2026 23:56:12 GMT",
+      "fetchedAt": "2026-12-17T09:13:23.057Z",
+      "changedFromPrevious": true,
       "appHeadings": [
+        "v2.41.2",
         "v2.41.1",
         "v2.40.1",
         "v2.40.0",
         "v2.39.0",
         "v2.38.0",
         "v2.37.0",
-        "v2.36.0",
-        "v2.35.2"
+        "v2.36.0"
       ]
     }
   }
